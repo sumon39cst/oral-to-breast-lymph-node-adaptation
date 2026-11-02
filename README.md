@@ -9,6 +9,7 @@ Detection: A Controlled Evaluation of Text-Anchored Co-Training and Target-Pool 
 |:--|:--|
 | `code/study` | Feature caching, comparators and the original TACT implementation |
 | `code/revision1` | Revised pipeline: components (`r1`), selection (`r2`, `protocol.py`), evaluation and bootstrap statistics (`r3`), repeated draws (`r4`), audits (`r5`), figures; `run_all.sh` runs everything |
+| `code/revision4` | Fourth revision: audit of every reported interval against the final exports (`r16_audit_numbers.py`; output in `results/revision4/number_audit.txt`) |
 | `code/revision3` | Third revision: fresh confirmation without the duplicated slide 049 (`r11`), reference cross-validation with the scaler fitted within folds (`r12`, `r13`), text edits (`r14`), this update (`r15`) |
 | `code/revision2` | Second revision: 2 x 2 repeated-draw analysis (`r8`), Figure 2 with the corrected objective (`r7`), this repository (`r10`) |
 | `code/upstream_feature_extraction` | Image preparation and Phikon-v2 / PLIP embedding scripts from the earlier study |
@@ -35,6 +36,6 @@ Paired statistics use a slide-cluster bootstrap with B = 2,000 (`code/revision1/
 
 ## Version
 
-The manuscript's third revision refers to the git tag `revision-3` of this repository. Results in
+The manuscript's fourth revision refers to the git tag `revision-4` of this repository (earlier submissions: `revision-3`, `revision-2`). No analysis changed between `revision-3` and `revision-4`; the fourth revision corrected rounding in the manuscript text and added the audit script. Results in
 `results/revision3` supersede the reference rows of `results/revision2` (the reference's cross-validation now fits
 the scaler within each fold; all other values are unchanged).
