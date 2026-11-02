@@ -127,7 +127,7 @@ The fresh split's metadata do not distinguish normal from tumour slides, so its 
 
 # Table S7. Repeated validation draws
 
-Provided as a separate file (Table_S7_repeated_draws.csv): for each budget (25, 50, 100, 200, 500), draw (20 per budget, 100 overall) and method, the AUROC on the drawn labels, the evaluation-pool AUROC and the selected setting. The second revision added two variants to complete the 2 × 2 design of DANN-seeded retraining (one or two views, with or without the text anchor): C2, DANN-seeded two-view retraining without text, and the dual anchor with single-view retraining. They were obtained by re-running the same 100 draws (same seeds, same frozen components); every row of the first revision was reproduced exactly. The drawn indices (repeated_draw_indices.json) and the composition of each draw (class counts, overlap with the original 500-patch fold, cross-validation folds of the reference; repeated_draws_meta.csv) are in the repository. Summary in Table 7 and Figure 7 of the manuscript; per-draw contrasts of the 2 × 2 design in Table S10.
+Provided as a separate file (Table_S7_repeated_draws.csv): for each budget (25, 50, 100, 200, 500), draw (20 per budget, 100 overall) and method, the AUROC on the drawn labels, the evaluation-pool AUROC and the selected setting. The second revision added two variants to complete the 2 × 2 design of DANN-seeded retraining (one or two views, with or without the text anchor): C2, DANN-seeded two-view retraining without text, and the dual anchor with single-view retraining. They were obtained by re-running the same 100 draws (same seeds, same frozen components); every row of the first revision was reproduced exactly. The drawn indices (repeated_draw_indices.json) and the composition of each draw (class counts, overlap with the original 500-patch fold, cross-validation folds of the reference; repeated_draws_meta.csv) are in the repository. Summary in Table 8 and Figure 7 of the manuscript; per-draw contrasts of the 2 × 2 design in Table S10.
 
 # Table S8. Confusion matrices at the validation threshold (Youden point)
 
@@ -169,7 +169,7 @@ Within each set, PatchCamelyon contains pixel-identical repeated patches: 877 ex
 
 # Table S10. Per-draw contrasts of the 2 × 2 repeated-draw design
 
-Differences in evaluation-pool AUROC computed within each draw (same drawn labels for both variants), summarised over the 20 draws of each budget: mean ± standard deviation [minimum, maximum] (number of draws with a positive difference). These contrasts are descriptive; the draws share one set of DANN runs and are scored on the evaluation pool.
+Differences in evaluation-pool AUROC computed within each draw (same drawn labels for both variants), summarised over the 20 draws of each budget (reference with the scaler fitted within cross-validation folds, Table S12): mean ± standard deviation [minimum, maximum] (number of draws with a positive difference). These contrasts are descriptive; the draws share one set of DANN runs and are scored on the evaluation pool.
 
 | Contrast | n = 25 | n = 50 | n = 100 | n = 200 | n = 500 |
 |:--|--:|--:|--:|--:|--:|
@@ -178,7 +178,7 @@ Differences in evaluation-pool AUROC computed within each draw (same drawn label
 | Second view, with text: TACT − dual-anchor single-view | -0.002 ± 0.006 [-0.014, +0.009] (8/20) | -0.003 ± 0.005 [-0.013, +0.007] (5/20) | -0.003 ± 0.003 [-0.008, +0.003] (5/20) | -0.003 ± 0.001 [-0.006, +0.000] (1/20) | -0.002 ± 0.002 [-0.006, +0.001] (2/20) |
 | Second view, no text: C2 − C1 | +0.004 ± 0.009 [-0.010, +0.023] (11/20) | +0.006 ± 0.009 [-0.006, +0.030] (15/20) | +0.007 ± 0.011 [-0.025, +0.026] (18/20) | +0.008 ± 0.006 [+0.001, +0.019] (20/20) | +0.007 ± 0.007 [-0.002, +0.019] (18/20) |
 | TACT − C1 | +0.024 ± 0.051 [-0.113, +0.113] (15/20) | +0.019 ± 0.028 [-0.029, +0.082] (16/20) | +0.039 ± 0.028 [-0.004, +0.099] (18/20) | +0.023 ± 0.021 [-0.027, +0.062] (18/20) | +0.026 ± 0.021 [-0.001, +0.063] (18/20) |
-| Logistic regression on the n labels − TACT | -0.006 ± 0.073 [-0.157, +0.164] (8/20) | +0.033 ± 0.019 [+0.006, +0.083] (20/20) | +0.047 ± 0.020 [+0.009, +0.092] (20/20) | +0.051 ± 0.011 [+0.034, +0.082] (20/20) | +0.054 ± 0.007 [+0.044, +0.066] (20/20) |
+| Logistic regression on the n labels − TACT | -0.005 ± 0.074 [-0.157, +0.164] (8/20) | +0.033 ± 0.020 [-0.009, +0.083] (19/20) | +0.047 ± 0.020 [+0.009, +0.092] (20/20) | +0.051 ± 0.011 [+0.034, +0.082] (20/20) | +0.054 ± 0.007 [+0.044, +0.066] (20/20) |
 
 Standard deviation of evaluation-pool AUROC across the 20 draws:
 
@@ -190,9 +190,67 @@ Standard deviation of evaluation-pool AUROC across the 20 draws:
 | C1 (no text, one view) | 0.052 | 0.034 | 0.039 | 0.024 | 0.027 |
 | DANN (Phikon-v2) | 0.041 | 0.027 | 0.032 | 0.017 | 0.019 |
 
+# Table S11. Fresh confirmation without CAMELYON16 test slide 049, all methods
+
+Complete split: 32,768 patches, 129 slides. Without test slide 049 (duplicate of adaptation-pool slide tumour 036): 32,325 patches (16,108 metastatic), 128 slides. Same frozen models, validation thresholds and slide-cluster bootstrap (B = 2,000). Δ: TACT minus the method, paired, without slide 049; *p*: unadjusted, Holm-adjusted within its family in brackets. Full results: results/revision3/fresh_overlap_excluded_*.csv in the repository.
+
+| Method | AUROC, complete | AUROC without slide 049 | BA without slide 049 | Δ without slide 049 [95% CI] | *p* (Holm) |
+|:--|--:|--:|--:|:--|:--|
+| TACT (full) | 0.9219 | 0.9224 | 0.850 | — | — |
+| Direct transfer (Phikon-v2) | 0.6440 | 0.6425 | 0.621 | 0.280 [0.234, 0.331] | 0.001 (0.013) |
+| Direct transfer (PLIP) | 0.5481 | 0.5490 | 0.606 | 0.373 [0.331, 0.420] | 0.001 (0.013) |
+| Target standardisation (Phikon-v2) | 0.6219 | 0.6203 | 0.606 | 0.302 [0.254, 0.355] | 0.001 (0.013) |
+| Target standardisation (PLIP) | 0.6188 | 0.6198 | 0.618 | 0.303 [0.260, 0.350] | 0.001 (0.013) |
+| CORAL (Phikon-v2) | 0.6675 | 0.6658 | 0.622 | 0.257 [0.208, 0.313] | 0.001 (0.013) |
+| CORAL (PLIP) | 0.6406 | 0.6411 | 0.558 | 0.281 [0.239, 0.329] | 0.001 (0.013) |
+| Self-training (Phikon-v2) | 0.5592 | 0.5587 | 0.544 | 0.364 [0.306, 0.425] | 0.001 (0.013) |
+| Self-training (PLIP) | 0.6359 | 0.6368 | 0.622 | 0.286 [0.238, 0.337] | 0.001 (0.013) |
+| DANN (Phikon-v2) | 0.8857 | 0.8864 | 0.806 | 0.036 [0.018, 0.056] | 0.001 (0.013) |
+| DANN (PLIP) | 0.8365 | 0.8370 | 0.768 | 0.085 [0.063, 0.111] | 0.001 (0.013) |
+| SHOT-IM (Phikon-v2) | 0.6126 | 0.6107 | 0.593 | 0.312 [0.263, 0.361] | 0.001 (0.013) |
+| SHOT-IM (PLIP) | 0.5717 | 0.5738 | 0.633 | 0.349 [0.308, 0.392] | 0.001 (0.013) |
+| PLIP zero-shot | 0.8090 | 0.8094 | 0.734 | 0.113 [0.083, 0.144] | 0.001 (0.013) |
+| Reference: LR on the 500 validation labels (Phikon-v2) | 0.9403 | 0.9400 | 0.865 | — | — |
+| Reference: LR on the 500 validation labels (PLIP) | 0.9259 | 0.9260 | 0.850 | — | — |
+| Text anchor (PLIP prompts) | 0.8090 | 0.8094 | 0.734 | 0.113 [0.083, 0.144] | 0.001 (0.014) |
+| Oral-refined text anchor | 0.8337 | 0.8346 | 0.760 | 0.088 [0.066, 0.110] | 0.001 (0.014) |
+| Dual anchor (refined text + DANN), no iteration | 0.9005 | 0.9010 | 0.812 | 0.021 [0.015, 0.029] | 0.001 (0.014) |
+| Co-training from the unrefined text anchor only | 0.8713 | 0.8718 | 0.794 | 0.051 [0.034, 0.068] | 0.001 (0.014) |
+| Co-training from the refined text anchor only | 0.8823 | 0.8829 | 0.810 | 0.039 [0.024, 0.056] | 0.001 (0.014) |
+| Dual anchor, single-view co-training (Phikon-v2) | 0.9230 | 0.9234 | 0.841 | −0.001 [−0.004, 0.002] | 0.541 (1.000) |
+| TACT: Phikon-v2 student alone | 0.9263 | 0.9266 | 0.852 | −0.004 [−0.010, 0.001] | 0.140 (0.840) |
+| TACT: PLIP student alone | 0.9126 | 0.9133 | 0.839 | 0.009 [0.004, 0.014] | 0.001 (0.014) |
+| Control: DANN-seeded self-training (Phikon-v2) | 0.9149 | 0.9155 | 0.832 | 0.007 [−0.007, 0.021] | 0.280 (1.000) |
+| Control: DANN-seeded self-training, student alone | 0.9269 | 0.9275 | 0.852 | −0.005 [−0.015, 0.004] | 0.321 (1.000) |
+| Control: DANN-seeded two-view training, no text | 0.9198 | 0.9203 | 0.849 | 0.002 [−0.009, 0.014] | 0.691 (1.000) |
+| Ensemble: unrefined text + DANN, no iteration | 0.8947 | 0.8949 | 0.819 | 0.027 [0.016, 0.040] | 0.001 (0.014) |
+| Control: unrefined text + DANN, TACT procedure | 0.9171 | 0.9174 | 0.847 | 0.005 [−0.001, 0.011] | 0.093 (0.651) |
+| Control: unrefined text + DANN, single view (Phikon-v2) | 0.9173 | 0.9175 | 0.845 | 0.005 [−0.002, 0.013] | 0.218 (1.000) |
+
+Reference (Phikon−v2) minus TACT without slide 049: 0.018 [−0.010, 0.041], unadjusted *p* = 0.181.
+
+# Table S12. Reference cross-validation with the scaler fitted within folds
+
+Revisions 1–2 standardised the labelled patches once and then chose C by stratified k-fold cross-validation. The corrected procedure fits a StandardScaler + LogisticRegression pipeline within each training fold (same folds, no shuffling). The final model is fitted on all labelled patches in both cases.
+
+| Analysis | C, original procedure | C, corrected | Evaluation AUROC (corrected) | Fresh AUROC (corrected) |
+|:--|--:|--:|--:|--:|
+| Main fold, Phikon-v2 | 0.01 | 0.01 | 0.9591 | 0.9403 |
+| Main fold, PLIP | 0.1 | 0.1 | 0.9345 | 0.9259 |
+
+Repeated draws (Phikon-v2):
+
+| Budget | Draws with changed C | Mean evaluation AUROC, original | Mean evaluation AUROC, corrected |
+|--:|--:|--:|--:|
+| 25 | 3 of 20 | 0.8634 | 0.8642 |
+| 50 | 5 of 20 | 0.9218 | 0.9209 |
+| 100 | 1 of 20 | 0.9478 | 0.9477 |
+| 200 | 1 of 20 | 0.9597 | 0.9596 |
+| 500 | 2 of 20 | 0.9641 | 0.9641 |
+
 # File S1. Reviewer repository
 
-https://github.com/sumon39cst/TACT-oral-to-lymph-node contains: all analysis code (study, first and second revision, and the upstream feature-extraction scripts); patch manifests of the three PatchCamelyon sets with slide identifiers and labels; the validation-fold indices; the slide- and pixel-level overlap checks (Table S9); the indices, composition and results of all 100 repeated draws (Tables S7 and S10); per-patch scores of every method and variant on every set with the validation thresholds; all result tables; and the supplementary tables. Images and embeddings are not redistributed; all datasets are public.
+https://github.com/sumon39cst/TACT-oral-to-lymph-node (git tag revision-3 identifies the exact version behind this revision; revision-2 that behind the previous one) contains: all analysis code (study, first and second revision, and the upstream feature-extraction scripts); patch manifests of the three PatchCamelyon sets with slide identifiers and labels; the validation-fold indices; the slide- and pixel-level overlap checks (Table S9); the indices, composition and results of all 100 repeated draws (Tables S7 and S10); per-patch scores of every method and variant on every set with the validation thresholds; the overlap-excluded confirmation and the corrected reference (results/revision3); all result tables; and the supplementary tables. Images and embeddings are not redistributed; all datasets are public.
 
 # File S2. Fresh-split analysis plan and frozen configuration
 

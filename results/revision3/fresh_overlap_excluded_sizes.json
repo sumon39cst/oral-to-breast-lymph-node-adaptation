@@ -1,0 +1,12 @@
+{
+ "fresh split, complete": {
+  "patches": 32768,
+  "slides": 129,
+  "positives": 16377
+ },
+ "fresh split, without test slide 049": {
+  "patches": 32325,
+  "slides": 128,
+  "positives": 16108
+ }
+}
