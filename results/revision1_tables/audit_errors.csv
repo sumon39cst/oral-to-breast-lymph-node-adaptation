@@ -1,0 +1,25 @@
+set,method,group,n,called_positive
+evaluation pool,TACT (full),negatives from normal slides,6075,0.1848559670781893
+evaluation pool,TACT (full),"negatives from tumour slides, no tumour in patch",3794,0.20901423299947286
+evaluation pool,TACT (full),negatives with tumour outside the central region,64,0.71875
+evaluation pool,TACT (full),positives,10067,0.8799046389192411
+evaluation pool,DANN (Phikon-v2),negatives from normal slides,6075,0.17069958847736624
+evaluation pool,DANN (Phikon-v2),"negatives from tumour slides, no tumour in patch",3794,0.20216130732735899
+evaluation pool,DANN (Phikon-v2),negatives with tumour outside the central region,64,0.5625
+evaluation pool,DANN (Phikon-v2),positives,10067,0.8291447303069435
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),negatives from normal slides,6075,0.24246913580246915
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),"negatives from tumour slides, no tumour in patch",3794,0.2822878228782288
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),negatives with tumour outside the central region,64,0.75
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),positives,10067,0.9073209496374293
+fresh test split,TACT (full),negatives from normal slides,0,
+fresh test split,TACT (full),"negatives from tumour slides, no tumour in patch",16294,0.1615932244998159
+fresh test split,TACT (full),negatives with tumour outside the central region,97,0.6082474226804123
+fresh test split,TACT (full),positives,16377,0.8631617512364902
+fresh test split,DANN (Phikon-v2),negatives from normal slides,0,
+fresh test split,DANN (Phikon-v2),"negatives from tumour slides, no tumour in patch",16294,0.15128268074137718
+fresh test split,DANN (Phikon-v2),negatives with tumour outside the central region,97,0.6288659793814433
+fresh test split,DANN (Phikon-v2),positives,16377,0.7634487390853025
+fresh test split,Control: DANN-seeded self-training (Phikon-v2),negatives from normal slides,0,
+fresh test split,Control: DANN-seeded self-training (Phikon-v2),"negatives from tumour slides, no tumour in patch",16294,0.22407020989321222
+fresh test split,Control: DANN-seeded self-training (Phikon-v2),negatives with tumour outside the central region,97,0.7216494845360825
+fresh test split,Control: DANN-seeded self-training (Phikon-v2),positives,16377,0.8902729437625939

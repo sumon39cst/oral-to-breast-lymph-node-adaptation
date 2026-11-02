@@ -1,0 +1,88 @@
+stage,setting,val_auroc
+anchor,text only|pair 0|center=False,0.6236531513448414
+anchor,oral-refined|pair 0|center=False|lam=0.01,0.526824568446407
+anchor,oral-refined|pair 0|center=False|lam=0.1,0.5328301886792453
+anchor,oral-refined|pair 0|center=False|lam=1.0,0.7336170212765957
+anchor,oral-refined|pair 0|center=False|lam=10.0,0.6236531513448414
+anchor,text only|pair 1|center=False,0.7861260537936571
+anchor,oral-refined|pair 1|center=False|lam=0.01,0.5258610999598554
+anchor,oral-refined|pair 1|center=False|lam=0.1,0.5302930549979927
+anchor,oral-refined|pair 1|center=False|lam=1.0,0.7393496587715778
+anchor,oral-refined|pair 1|center=False|lam=10.0,0.786527498996387
+anchor,text only|pair 2|center=False,0.7206101967081493
+anchor,oral-refined|pair 2|center=False|lam=0.01,0.5296025692492975
+anchor,oral-refined|pair 2|center=False|lam=0.1,0.5557446808510638
+anchor,oral-refined|pair 2|center=False|lam=1.0,0.6803211561621839
+anchor,oral-refined|pair 2|center=False|lam=10.0,0.7385949417904456
+anchor,text only|pair 3|center=False,0.6724528301886793
+anchor,oral-refined|pair 3|center=False|lam=0.01,0.5207386591730229
+anchor,oral-refined|pair 3|center=False|lam=0.1,0.5088077077478925
+anchor,oral-refined|pair 3|center=False|lam=1.0,0.6665435568044963
+anchor,oral-refined|pair 3|center=False|lam=10.0,0.6889923725411481
+anchor,text only|pair 4|center=False,0.764496186270574
+anchor,oral-refined|pair 4|center=False|lam=0.01,0.5107507025291048
+anchor,oral-refined|pair 4|center=False|lam=0.1,0.5041348855881171
+anchor,oral-refined|pair 4|center=False|lam=1.0,0.800016057808109
+anchor,oral-refined|pair 4|center=False|lam=10.0,0.7746607788036932
+anchor,text only|all five pairs|center=False,0.7553271778402249
+anchor,oral-refined|all five pairs|center=False|lam=0.01,0.5243516659975913
+anchor,oral-refined|all five pairs|center=False|lam=0.1,0.5242553191489361
+anchor,oral-refined|all five pairs|center=False|lam=1.0,0.8000160578081092
+anchor,oral-refined|all five pairs|center=False|lam=10.0,0.7625853071055801
+anchor,text only|pair 0|center=True,0.6387796065837013
+anchor,oral-refined|pair 0|center=True|lam=0.01,0.5243998394219189
+anchor,oral-refined|pair 0|center=True|lam=0.1,0.5346607788036933
+anchor,oral-refined|pair 0|center=True|lam=1.0,0.7278362103572862
+anchor,oral-refined|pair 0|center=True|lam=10.0,0.6387796065837013
+anchor,text only|pair 1|center=True,0.782368526696106
+anchor,oral-refined|pair 1|center=True|lam=0.01,0.5270333199518266
+anchor,oral-refined|pair 1|center=True|lam=0.1,0.5329265355279004
+anchor,oral-refined|pair 1|center=True|lam=1.0,0.729393817743878
+anchor,oral-refined|pair 1|center=True|lam=10.0,0.781790445604175
+anchor,text only|pair 2|center=True,0.7112324367723806
+anchor,oral-refined|pair 2|center=True|lam=0.01,0.528478522681654
+anchor,oral-refined|pair 2|center=True|lam=0.1,0.561750301083902
+anchor,oral-refined|pair 2|center=True|lam=1.0,0.6726294660778804
+anchor,oral-refined|pair 2|center=True|lam=10.0,0.7257968687274188
+anchor,text only|pair 3|center=True,0.6768847852268165
+anchor,oral-refined|pair 3|center=True|lam=0.01,0.5207226013649137
+anchor,oral-refined|pair 3|center=True|lam=0.1,0.5099799277398636
+anchor,oral-refined|pair 3|center=True|lam=1.0,0.6600883179446007
+anchor,oral-refined|pair 3|center=True|lam=10.0,0.6928141308711361
+anchor,text only|pair 4|center=True,0.7640947410678441
+anchor,oral-refined|pair 4|center=True|lam=0.01,0.5207226013649137
+anchor,oral-refined|pair 4|center=True|lam=0.1,0.5032195905258933
+anchor,oral-refined|pair 4|center=True|lam=1.0,0.7864311521477317
+anchor,oral-refined|pair 4|center=True|lam=10.0,0.7709995985547973
+anchor,text only|all five pairs|center=True,0.7636451224407869
+anchor,oral-refined|all five pairs|center=True|lam=0.01,0.5244640706543557
+anchor,oral-refined|all five pairs|center=True|lam=0.1,0.5260377358490566
+anchor,oral-refined|all five pairs|center=True|lam=1.0,0.7925652348454435
+anchor,oral-refined|all five pairs|center=True|lam=10.0,0.7687675632276193
+retraining from the dual anchor,"frac=0.1,rounds=1,C=0.001",0.9018867924528302
+retraining from the dual anchor,"frac=0.1,rounds=2,C=0.001",0.902047370533922
+retraining from the dual anchor,"frac=0.1,rounds=3,C=0.001",0.9019349658771578
+retraining from the dual anchor,"frac=0.1,rounds=1,C=0.01",0.9005861099959854
+retraining from the dual anchor,"frac=0.1,rounds=2,C=0.01",0.9024006423123244
+retraining from the dual anchor,"frac=0.1,rounds=3,C=0.01",0.9017904456041752
+retraining from the dual anchor,"frac=0.1,rounds=1,C=0.1",0.9002649538338017
+retraining from the dual anchor,"frac=0.1,rounds=2,C=0.1",0.9027378562826174
+retraining from the dual anchor,"frac=0.1,rounds=3,C=0.1",0.9006503412284222
+retraining from the dual anchor,"frac=0.2,rounds=1,C=0.001",0.8997029305499797
+retraining from the dual anchor,"frac=0.2,rounds=2,C=0.001",0.9017101565636292
+retraining from the dual anchor,"frac=0.2,rounds=3,C=0.001",0.9014371738257728
+retraining from the dual anchor,"frac=0.2,rounds=1,C=0.01",0.8964271376957045
+retraining from the dual anchor,"frac=0.2,rounds=2,C=0.01",0.89870734644721
+retraining from the dual anchor,"frac=0.2,rounds=3,C=0.01",0.898129265355279
+retraining from the dual anchor,"frac=0.2,rounds=1,C=0.1",0.8957366519470092
+retraining from the dual anchor,"frac=0.2,rounds=2,C=0.1",0.897294259333601
+retraining from the dual anchor,"frac=0.2,rounds=3,C=0.1",0.8963950220794863
+retraining from the dual anchor,"frac=0.3,rounds=1,C=0.001",0.8974869530309113
+retraining from the dual anchor,"frac=0.3,rounds=2,C=0.001",0.899285427539141
+retraining from the dual anchor,"frac=0.3,rounds=3,C=0.001",0.8993496587715776
+retraining from the dual anchor,"frac=0.3,rounds=1,C=0.01",0.8937133681252508
+retraining from the dual anchor,"frac=0.3,rounds=2,C=0.01",0.895287033319952
+retraining from the dual anchor,"frac=0.3,rounds=3,C=0.01",0.8951264552388599
+retraining from the dual anchor,"frac=0.3,rounds=1,C=0.1",0.8923323966278603
+retraining from the dual anchor,"frac=0.3,rounds=2,C=0.1",0.8930710558008831
+retraining from the dual anchor,"frac=0.3,rounds=3,C=0.1",0.8929265355279005

@@ -1,0 +1,38 @@
+{
+ "oral_training_images": 19101,
+ "near_duplicate_pairs_in_training": 851,
+ "images_involved": 1218,
+ "pairs_with_conflicting_labels": 16,
+ "cross_collection_pairs": 150,
+ "exact_hash_pairs": 255,
+ "images_removed_for_dedup": 644,
+ "collection_accuracy_on_oral_validation": 0.9941069809610155,
+ "auroc_collection_prior_only_oral_validation": 0.7183253778528769,
+ "oral_classifier_auroc_oral_validation_pooled": 0.9858923245836027,
+ "oral_classifier_auroc_oral_validation_ds1": 0.9114906832298136,
+ "oral_classifier_auroc_oral_validation_ds2": 0.968472,
+ "oral_classifier_auroc_oral_validation_ds3": 0.9993053458169737,
+ "lymph_node_eval_auroc_of_p(ds1)": 0.5629486507649328,
+ "lymph_node_eval_share_assigned_ds1": 0.01595,
+ "lymph_node_eval_auroc_of_p(ds2)": 0.4484973080441581,
+ "lymph_node_eval_share_assigned_ds2": 0.98405,
+ "lymph_node_eval_auroc_of_p(ds3)": 0.5163418085837873,
+ "lymph_node_eval_share_assigned_ds3": 0.0,
+ "dedup_sensitivity": {
+  "DANN (Phikon-v2), deduplicated oral data": {
+   "val_auroc": 0.8579686872741872,
+   "eval_auroc": 0.8640372716331237,
+   "fresh_auroc": 0.8578561582973293
+  },
+  "TACT (full), deduplicated oral data": {
+   "val_auroc": 0.8992533119229223,
+   "eval_auroc": 0.9107004813446076,
+   "fresh_auroc": 0.9201774060304942
+  },
+  "dedup_dann_epochs": [
+   15,
+   7,
+   10
+  ]
+ }
+}

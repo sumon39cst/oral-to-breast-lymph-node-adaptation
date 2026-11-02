@@ -1,0 +1,33 @@
+# TACT: oral-to-lymph-node transfer — code, splits and predictions
+
+Reviewer repository for the manuscript *"Transferring Oral Cancer Histopathology Models to Lymph Node Metastasis
+Detection: A Controlled Evaluation of Text-Anchored Co-Training and Target-Pool Retraining"*.
+
+## Contents
+
+| Folder | What it holds |
+|:--|:--|
+| `code/study` | Feature caching, comparators and the original TACT implementation |
+| `code/revision1` | Revised pipeline: components (`r1`), selection (`r2`, `protocol.py`), evaluation and bootstrap statistics (`r3`), repeated draws (`r4`), audits (`r5`), figures; `run_all.sh` runs everything |
+| `code/revision2` | Second revision: 2 x 2 repeated-draw analysis (`r8`), Figure 2 with the corrected objective (`r7`), this repository (`r10`) |
+| `code/upstream_feature_extraction` | Image preparation and Phikon-v2 / PLIP embedding scripts from the earlier study |
+| `manifests` | Patch lists of the adaptation pool, evaluation pool and fresh split with slide identifiers and labels; validation-fold indices; slide- and pixel-level overlap checks; indices and composition of all 100 repeated draws |
+| `fresh_confirmation` | Dated analysis plan and the frozen configuration (selected settings, thresholds, code hashes and file times) |
+| `predictions` | Per-patch scores of all 30 methods and variants on all three sets (raw scores; the validation thresholds are in `validation_thresholds.json`) |
+| `results` | Every result table of revision 1 and the new tables of revision 2 |
+| `supplementary` | Supplementary tables of the manuscript |
+
+## Data
+
+All images are public and are not redistributed here: the oral collections on Kaggle
+(ashenafifasilkebede/dataset; maestroalert/cancer; mohitkumarhalder/oralnew) and PatchCamelyon on Zenodo
+(record 2546921). `pcam_train_index` and `pcam_test_index` refer to rows of the official PatchCamelyon training and test
+files; `row` is the position used in the code and in `predictions`.
+
+## Reproducing
+
+1. Download the datasets and run `code/upstream_feature_extraction` to cache images and embeddings.
+2. Run `code/revision1/run_all.sh` (fresh-split preparation, components, selection, evaluation, draws, audits, figures).
+3. Run `code/revision2/r8_repeated_draws_factorial.py` (optionally one budget per process) for the 2 x 2 draws.
+
+Paired statistics use a slide-cluster bootstrap with B = 2,000 (`code/revision1/r3_evaluate.py`).

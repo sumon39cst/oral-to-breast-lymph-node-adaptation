@@ -1,0 +1,152 @@
+{
+ "DANN (Phikon-v2)": {
+  "youden": 4.8235368728637695,
+  "spec90": 11.16849136352539,
+  "spec95": 19.574806213378906
+ },
+ "Direct transfer (Phikon-v2)": {
+  "youden": 0.8873565196990967,
+  "spec90": 4.92660665512085,
+  "spec95": 5.390473365783691
+ },
+ "Target standardisation (Phikon-v2)": {
+  "youden": -0.61305832862854,
+  "spec90": 3.6489927768707275,
+  "spec95": 4.164496421813965
+ },
+ "CORAL (Phikon-v2)": {
+  "youden": 1.0160859433515699,
+  "spec90": 2.9062893627583346,
+  "spec95": 3.641666601303247
+ },
+ "Self-training (Phikon-v2)": {
+  "youden": -4.026196479797363,
+  "spec90": 12.768856048583984,
+  "spec95": 15.803231239318848
+ },
+ "SHOT-IM (Phikon-v2)": {
+  "youden": -2.5638339519500732,
+  "spec90": 18.604717254638672,
+  "spec95": 20.598173141479492
+ },
+ "DANN (PLIP)": {
+  "youden": 2.3626902103424072,
+  "spec90": 7.293292999267578,
+  "spec95": 12.01184368133545
+ },
+ "Direct transfer (PLIP)": {
+  "youden": -0.4307372570037842,
+  "spec90": 14.465839385986328,
+  "spec95": 15.339734077453613
+ },
+ "Target standardisation (PLIP)": {
+  "youden": -5.324756622314453,
+  "spec90": 10.726934432983398,
+  "spec95": 12.209670066833496
+ },
+ "CORAL (PLIP)": {
+  "youden": 6.639646330239741,
+  "spec90": 7.520192477406562,
+  "spec95": 9.301889415651123
+ },
+ "Self-training (PLIP)": {
+  "youden": -10.925912857055664,
+  "spec90": 11.617691040039062,
+  "spec95": 13.45995044708252
+ },
+ "SHOT-IM (PLIP)": {
+  "youden": -9.260180473327637,
+  "spec90": 43.56632614135742,
+  "spec95": 49.30705261230469
+ },
+ "PLIP zero-shot": {
+  "youden": 0.01090099848806858,
+  "spec90": 0.017295634374022484,
+  "spec95": 0.024650953710079193
+ },
+ "Text anchor (PLIP prompts)": {
+  "youden": 0.01090099848806858,
+  "spec90": 0.017295634374022484,
+  "spec95": 0.024650953710079193
+ },
+ "Oral-refined text anchor": {
+  "youden": 0.005914000794291496,
+  "spec90": 0.023435378447175026,
+  "spec95": 0.029946250841021538
+ },
+ "Dual anchor (refined text + DANN), no iteration": {
+  "youden": -0.2407621592283249,
+  "spec90": 0.26411354541778564,
+  "spec95": 0.49814239144325256
+ },
+ "Ensemble: unrefined text + DANN, no iteration": {
+  "youden": -0.04124472290277481,
+  "spec90": 0.2374439686536789,
+  "spec95": 0.4722265303134918
+ },
+ "TACT (full)": {
+  "youden": -0.1376756876707077,
+  "spec90": 0.2490658313035965,
+  "spec95": 0.49748173356056213
+ },
+ "TACT: Phikon-v2 student alone": {
+  "youden": -0.9537351727485657,
+  "spec90": 1.3399827480316162,
+  "spec95": 3.5827178955078125
+ },
+ "TACT: PLIP student alone": {
+  "youden": 0.014826677739620209,
+  "spec90": 2.0355024337768555,
+  "spec95": 5.203761100769043
+ },
+ "Co-training from the refined text anchor only": {
+  "youden": 0.06133514270186424,
+  "spec90": 0.3296239972114563,
+  "spec95": 0.6351598501205444
+ },
+ "Co-training from the unrefined text anchor only": {
+  "youden": 0.0672343298792839,
+  "spec90": 0.3082563877105713,
+  "spec95": 0.7867134213447571
+ },
+ "Dual anchor, single-view co-training (Phikon-v2)": {
+  "youden": -0.2886089086532593,
+  "spec90": 0.16846267879009247,
+  "spec95": 0.4760037660598755
+ },
+ "Control: DANN-seeded self-training (Phikon-v2)": {
+  "youden": -0.23978345096111298,
+  "spec90": 0.31038081645965576,
+  "spec95": 0.5404081344604492
+ },
+ "Control: DANN-seeded self-training, student alone": {
+  "youden": 0.518232524394989,
+  "spec90": 1.9078737497329712,
+  "spec95": 3.8396081924438477
+ },
+ "Control: DANN-seeded two-view training, no text": {
+  "youden": -0.09598603844642639,
+  "spec90": 0.2880822420120239,
+  "spec95": 0.5118744969367981
+ },
+ "Control: unrefined text + DANN, TACT procedure": {
+  "youden": -0.041133325546979904,
+  "spec90": 0.27140092849731445,
+  "spec95": 0.5767138600349426
+ },
+ "Control: unrefined text + DANN, single view (Phikon-v2)": {
+  "youden": -0.1511693298816681,
+  "spec90": 0.21782001852989197,
+  "spec95": 0.5186898708343506
+ },
+ "Reference: LR on the 500 validation labels (Phikon-v2)": {
+  "youden": -0.24971795082092285,
+  "spec90": -1.3730486631393433,
+  "spec95": -1.01667320728302
+ },
+ "Reference: LR on the 500 validation labels (PLIP)": {
+  "youden": 0.0627821683883667,
+  "spec90": -1.0140676498413086,
+  "spec95": -0.5136886835098267
+ }
+}

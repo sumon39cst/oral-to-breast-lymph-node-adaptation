@@ -1,0 +1,31 @@
+method,setting,val_auroc
+DANN (Phikon-v2),"epochs (1-based) per seed [30, 8, 4]",0.8804496186270574
+Direct transfer (Phikon-v2),C=0.001,0.6338177438779607
+Target standardisation (Phikon-v2),C=0.001,0.6233480529907668
+CORAL (Phikon-v2),"eps=10.0,C=0.001",0.6379606583701325
+Self-training (Phikon-v2),"C=1.0,frac=0.3,rounds=1",0.6153352067442793
+SHOT-IM (Phikon-v2),"adaptation epochs per seed [0, 0, 0] (0 = source model)",0.6293536732236049
+DANN (PLIP),"epochs (1-based) per seed [2, 30, 2]",0.8401124046567643
+Direct transfer (PLIP),C=1.0,0.5147169811320755
+Target standardisation (PLIP),C=1.0,0.5932878362103573
+CORAL (PLIP),"eps=10.0,C=1.0",0.6142272179847451
+Self-training (PLIP),"C=1.0,frac=0.2,rounds=1",0.5944279405861099
+SHOT-IM (PLIP),"adaptation epochs per seed [0, 1, 0] (0 = source model)",0.5335849056603774
+PLIP zero-shot,pair 1,0.7861260537936571
+Text anchor (PLIP prompts),text only|pair 1|center=False,0.7861260537936571
+Oral-refined text anchor,oral-refined|all five pairs|center=False|lam=1.0,0.8000160578081092
+"Dual anchor (refined text + DANN), no iteration",mean of z-scores,0.8836290646326777
+"Ensemble: unrefined text + DANN, no iteration",mean of z-scores,0.8778964271376957
+TACT (full),"dual anchor, frac=0.1,rounds=2,C=0.1",0.9027378562826174
+TACT: Phikon-v2 student alone,student of the selected TACT run,0.9138177438779607
+TACT: PLIP student alone,student of the selected TACT run,0.8917382577278202
+Co-training from the refined text anchor only,"frac=0.1,rounds=3,C=0.001",0.869755118426335
+Co-training from the unrefined text anchor only,"frac=0.1,rounds=3,C=0.001",0.8543396226415094
+"Dual anchor, single-view co-training (Phikon-v2)","frac=0.1,rounds=2,C=0.1",0.9071537535126456
+Control: DANN-seeded self-training (Phikon-v2),"frac=0.1,rounds=2,C=0.1",0.9010036130068245
+"Control: DANN-seeded self-training, student alone","frac=0.1,rounds=2,C=0.1",0.911264552388599
+"Control: DANN-seeded two-view training, no text","frac=0.1,rounds=1,C=0.001",0.9052268165395424
+"Control: unrefined text + DANN, TACT procedure","frac=0.1,rounds=3,C=0.001",0.9002970694500202
+"Control: unrefined text + DANN, single view (Phikon-v2)","frac=0.1,rounds=3,C=0.001",0.900120433560819
+Reference: LR on the 500 validation labels (Phikon-v2),trained on the validation labels,
+Reference: LR on the 500 validation labels (PLIP),trained on the validation labels,

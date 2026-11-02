@@ -1,0 +1,64 @@
+{
+ "adaptation_patches": 20000,
+ "evaluation_patches": 20000,
+ "fresh_patches": 32768,
+ "identical_pixels_fresh_vs_adaptation": 4,
+ "identical_pixels_fresh_vs_evaluation": 0,
+ "identical_pixels_adaptation_vs_evaluation": 0,
+ "unique_fresh": 29383,
+ "unique_adapt": 18237,
+ "unique_eval": 19123,
+ "fresh_adaptation_identical_pairs": [
+  {
+   "fresh_index": 4960,
+   "fresh_slide": "camelyon16_test_049",
+   "adaptation_index": 16647,
+   "adaptation_slide": "camelyon16_train_tumor_036",
+   "in_original_validation_fold": false
+  },
+  {
+   "fresh_index": 10014,
+   "fresh_slide": "camelyon16_test_049",
+   "adaptation_index": 11444,
+   "adaptation_slide": "camelyon16_train_tumor_036",
+   "in_original_validation_fold": false
+  },
+  {
+   "fresh_index": 20008,
+   "fresh_slide": "camelyon16_test_049",
+   "adaptation_index": 17455,
+   "adaptation_slide": "camelyon16_train_tumor_036",
+   "in_original_validation_fold": false
+  },
+  {
+   "fresh_index": 22010,
+   "fresh_slide": "camelyon16_test_049",
+   "adaptation_index": 12174,
+   "adaptation_slide": "camelyon16_train_tumor_036",
+   "in_original_validation_fold": false
+  }
+ ],
+ "duplicate_slide_note": "CAMELYON16 test_049 and train tumor_036 share pixel-identical patches (a known duplicate slide pair); fresh patches from test_049: 443; adaptation-pool patches from tumor_036: 381 (unlabelled; none in the 500-patch fold); evaluation-pool patches: 0",
+ "fresh_auroc_all_vs_without_test_049": {
+  "TACT (full)": [
+   0.9219,
+   0.9224
+  ],
+  "DANN (Phikon-v2)": [
+   0.8857,
+   0.8864
+  ],
+  "Control: DANN-seeded self-training (Phikon-v2)": [
+   0.9149,
+   0.9155
+  ],
+  "Control: DANN-seeded two-view training, no text": [
+   0.9198,
+   0.9203
+  ],
+  "Reference: LR on the 500 validation labels (Phikon-v2)": [
+   0.9403,
+   0.94
+  ]
+ }
+}

@@ -1,0 +1,360 @@
+{
+ "note": "Record of the configuration frozen before the fresh split was scored. File times are local modification times on the analysis workstation; hashes are of the files as deposited.",
+ "analysis_plan": {
+  "file": "analysis_plan_2026-11-02.md",
+  "modified": "2026-11-02T15:30:47"
+ },
+ "fresh_split_feature_files": {
+  "fresh_phikon_v2.npy": "2026-11-02T16:04:36",
+  "fresh_plip.npy": "2026-11-02T16:20:54",
+  "fresh_x.npy": "2026-11-02T16:00:41"
+ },
+ "fresh_split_scored": "2026-11-02T16:28:10",
+ "analysis_code": {
+  "protocol.py": {
+   "sha256": "fb90e9314ca7f0ffceee43eb9be6b864a5ea0a66d3e4067eb0d2579bfa2a320e",
+   "modified": "2026-11-02T15:09:34"
+  },
+  "rcfg.py": {
+   "sha256": "9311a2c6dc08909f4d0792949d19450f4a0ca8ae48fdfe18aeb5689a5f7b08ca",
+   "modified": "2026-11-02T15:12:21"
+  },
+  "r0_fresh.py": {
+   "sha256": "fd1e9aa01d65debc166b3456b69d6dbbd1681a2ca039db73a06ff01f7e958002",
+   "modified": "2026-11-02T15:47:16"
+  },
+  "r0_fresh_plip.py": {
+   "sha256": "3519fca20a6156a6daaa141f58435a48902634cca171756ecfedda0c6ca1bbeb",
+   "modified": "2026-11-02T15:07:36"
+  },
+  "r1_components.py": {
+   "sha256": "b87f764dcee4527ad9c6749005af3444e7b0965607ee9430317b01bf499ea790",
+   "modified": "2026-11-02T15:17:31"
+  },
+  "r2_select_main.py": {
+   "sha256": "9897a0f9588c0a9876a08233c9d4ee56ebcbebed27a782e9981db0d6520af04d",
+   "modified": "2026-11-02T15:09:43"
+  },
+  "r3_evaluate.py": {
+   "sha256": "26647e4ad7840bb2aaa5582ce53fc1fedba4e55f33d8bdac18cca125f97f9fb0",
+   "modified": "2026-11-02T15:17:39"
+  },
+  "r4_repeated_draws.py": {
+   "sha256": "46716674ded06aaaa0f149f40cd765423e52c767218c8c93ed44da05794f3093",
+   "modified": "2026-11-02T15:18:31"
+  },
+  "r5_audits.py": {
+   "sha256": "444ad71b8c9f12f51a5186ab5ee2ca466f6f78a0885bbe6a92a1587545c514c6",
+   "modified": "2026-11-02T15:12:00"
+  }
+ },
+ "validation_fold": {
+  "seed": 2026,
+  "size": 500,
+  "sha256_of_sorted_indices": "2b14e43a2cbe9960945bf08acd3c3632267016ee346879bc590cd852b4679cee"
+ },
+ "selected_settings": [
+  {
+   "method": "DANN (Phikon-v2)",
+   "setting": "epochs (1-based) per seed [30, 8, 4]",
+   "val_auroc": 0.8804496186270574
+  },
+  {
+   "method": "Direct transfer (Phikon-v2)",
+   "setting": "C=0.001",
+   "val_auroc": 0.6338177438779607
+  },
+  {
+   "method": "Target standardisation (Phikon-v2)",
+   "setting": "C=0.001",
+   "val_auroc": 0.6233480529907668
+  },
+  {
+   "method": "CORAL (Phikon-v2)",
+   "setting": "eps=10.0,C=0.001",
+   "val_auroc": 0.6379606583701325
+  },
+  {
+   "method": "Self-training (Phikon-v2)",
+   "setting": "C=1.0,frac=0.3,rounds=1",
+   "val_auroc": 0.6153352067442793
+  },
+  {
+   "method": "SHOT-IM (Phikon-v2)",
+   "setting": "adaptation epochs per seed [0, 0, 0] (0 = source model)",
+   "val_auroc": 0.6293536732236049
+  },
+  {
+   "method": "DANN (PLIP)",
+   "setting": "epochs (1-based) per seed [2, 30, 2]",
+   "val_auroc": 0.8401124046567643
+  },
+  {
+   "method": "Direct transfer (PLIP)",
+   "setting": "C=1.0",
+   "val_auroc": 0.5147169811320755
+  },
+  {
+   "method": "Target standardisation (PLIP)",
+   "setting": "C=1.0",
+   "val_auroc": 0.5932878362103573
+  },
+  {
+   "method": "CORAL (PLIP)",
+   "setting": "eps=10.0,C=1.0",
+   "val_auroc": 0.6142272179847451
+  },
+  {
+   "method": "Self-training (PLIP)",
+   "setting": "C=1.0,frac=0.2,rounds=1",
+   "val_auroc": 0.5944279405861099
+  },
+  {
+   "method": "SHOT-IM (PLIP)",
+   "setting": "adaptation epochs per seed [0, 1, 0] (0 = source model)",
+   "val_auroc": 0.5335849056603774
+  },
+  {
+   "method": "PLIP zero-shot",
+   "setting": "pair 1",
+   "val_auroc": 0.7861260537936571
+  },
+  {
+   "method": "Text anchor (PLIP prompts)",
+   "setting": "text only|pair 1|center=False",
+   "val_auroc": 0.7861260537936571
+  },
+  {
+   "method": "Oral-refined text anchor",
+   "setting": "oral-refined|all five pairs|center=False|lam=1.0",
+   "val_auroc": 0.8000160578081092
+  },
+  {
+   "method": "Dual anchor (refined text + DANN), no iteration",
+   "setting": "mean of z-scores",
+   "val_auroc": 0.8836290646326777
+  },
+  {
+   "method": "Ensemble: unrefined text + DANN, no iteration",
+   "setting": "mean of z-scores",
+   "val_auroc": 0.8778964271376957
+  },
+  {
+   "method": "TACT (full)",
+   "setting": "dual anchor, frac=0.1,rounds=2,C=0.1",
+   "val_auroc": 0.9027378562826174
+  },
+  {
+   "method": "TACT: Phikon-v2 student alone",
+   "setting": "student of the selected TACT run",
+   "val_auroc": 0.9138177438779608
+  },
+  {
+   "method": "TACT: PLIP student alone",
+   "setting": "student of the selected TACT run",
+   "val_auroc": 0.8917382577278202
+  },
+  {
+   "method": "Co-training from the refined text anchor only",
+   "setting": "frac=0.1,rounds=3,C=0.001",
+   "val_auroc": 0.869755118426335
+  },
+  {
+   "method": "Co-training from the unrefined text anchor only",
+   "setting": "frac=0.1,rounds=3,C=0.001",
+   "val_auroc": 0.8543396226415094
+  },
+  {
+   "method": "Dual anchor, single-view co-training (Phikon-v2)",
+   "setting": "frac=0.1,rounds=2,C=0.1",
+   "val_auroc": 0.9071537535126456
+  },
+  {
+   "method": "Control: DANN-seeded self-training (Phikon-v2)",
+   "setting": "frac=0.1,rounds=2,C=0.1",
+   "val_auroc": 0.9010036130068244
+  },
+  {
+   "method": "Control: DANN-seeded self-training, student alone",
+   "setting": "frac=0.1,rounds=2,C=0.1",
+   "val_auroc": 0.911264552388599
+  },
+  {
+   "method": "Control: DANN-seeded two-view training, no text",
+   "setting": "frac=0.1,rounds=1,C=0.001",
+   "val_auroc": 0.9052268165395424
+  },
+  {
+   "method": "Control: unrefined text + DANN, TACT procedure",
+   "setting": "frac=0.1,rounds=3,C=0.001",
+   "val_auroc": 0.9002970694500202
+  },
+  {
+   "method": "Control: unrefined text + DANN, single view (Phikon-v2)",
+   "setting": "frac=0.1,rounds=3,C=0.001",
+   "val_auroc": 0.900120433560819
+  },
+  {
+   "method": "Reference: LR on the 500 validation labels (Phikon-v2)",
+   "setting": "trained on the validation labels",
+   "val_auroc": NaN
+  },
+  {
+   "method": "Reference: LR on the 500 validation labels (PLIP)",
+   "setting": "trained on the validation labels",
+   "val_auroc": NaN
+  }
+ ],
+ "thresholds": {
+  "DANN (Phikon-v2)": {
+   "youden": 4.8235368728637695,
+   "spec90": 11.16849136352539,
+   "spec95": 19.574806213378906
+  },
+  "Direct transfer (Phikon-v2)": {
+   "youden": 0.8873565196990967,
+   "spec90": 4.92660665512085,
+   "spec95": 5.390473365783691
+  },
+  "Target standardisation (Phikon-v2)": {
+   "youden": -0.61305832862854,
+   "spec90": 3.6489927768707275,
+   "spec95": 4.164496421813965
+  },
+  "CORAL (Phikon-v2)": {
+   "youden": 1.0160859433515699,
+   "spec90": 2.9062893627583346,
+   "spec95": 3.641666601303247
+  },
+  "Self-training (Phikon-v2)": {
+   "youden": -4.026196479797363,
+   "spec90": 12.768856048583984,
+   "spec95": 15.803231239318848
+  },
+  "SHOT-IM (Phikon-v2)": {
+   "youden": -2.5638339519500732,
+   "spec90": 18.604717254638672,
+   "spec95": 20.598173141479492
+  },
+  "DANN (PLIP)": {
+   "youden": 2.3626902103424072,
+   "spec90": 7.293292999267578,
+   "spec95": 12.01184368133545
+  },
+  "Direct transfer (PLIP)": {
+   "youden": -0.4307372570037842,
+   "spec90": 14.465839385986328,
+   "spec95": 15.339734077453613
+  },
+  "Target standardisation (PLIP)": {
+   "youden": -5.324756622314453,
+   "spec90": 10.726934432983398,
+   "spec95": 12.209670066833496
+  },
+  "CORAL (PLIP)": {
+   "youden": 6.639646330239741,
+   "spec90": 7.520192477406562,
+   "spec95": 9.301889415651123
+  },
+  "Self-training (PLIP)": {
+   "youden": -10.925912857055664,
+   "spec90": 11.617691040039062,
+   "spec95": 13.45995044708252
+  },
+  "SHOT-IM (PLIP)": {
+   "youden": -9.260180473327637,
+   "spec90": 43.56632614135742,
+   "spec95": 49.30705261230469
+  },
+  "PLIP zero-shot": {
+   "youden": 0.01090099848806858,
+   "spec90": 0.017295634374022484,
+   "spec95": 0.024650953710079193
+  },
+  "Text anchor (PLIP prompts)": {
+   "youden": 0.01090099848806858,
+   "spec90": 0.017295634374022484,
+   "spec95": 0.024650953710079193
+  },
+  "Oral-refined text anchor": {
+   "youden": 0.005914000794291496,
+   "spec90": 0.023435378447175026,
+   "spec95": 0.029946250841021538
+  },
+  "Dual anchor (refined text + DANN), no iteration": {
+   "youden": -0.2407621592283249,
+   "spec90": 0.26411354541778564,
+   "spec95": 0.49814239144325256
+  },
+  "Ensemble: unrefined text + DANN, no iteration": {
+   "youden": -0.04124472290277481,
+   "spec90": 0.2374439686536789,
+   "spec95": 0.4722265303134918
+  },
+  "TACT (full)": {
+   "youden": -0.1376756876707077,
+   "spec90": 0.2490658313035965,
+   "spec95": 0.49748173356056213
+  },
+  "TACT: Phikon-v2 student alone": {
+   "youden": -0.9537351727485657,
+   "spec90": 1.3399827480316162,
+   "spec95": 3.5827178955078125
+  },
+  "TACT: PLIP student alone": {
+   "youden": 0.014826677739620209,
+   "spec90": 2.0355024337768555,
+   "spec95": 5.203761100769043
+  },
+  "Co-training from the refined text anchor only": {
+   "youden": 0.06133514270186424,
+   "spec90": 0.3296239972114563,
+   "spec95": 0.6351598501205444
+  },
+  "Co-training from the unrefined text anchor only": {
+   "youden": 0.0672343298792839,
+   "spec90": 0.3082563877105713,
+   "spec95": 0.7867134213447571
+  },
+  "Dual anchor, single-view co-training (Phikon-v2)": {
+   "youden": -0.2886089086532593,
+   "spec90": 0.16846267879009247,
+   "spec95": 0.4760037660598755
+  },
+  "Control: DANN-seeded self-training (Phikon-v2)": {
+   "youden": -0.23978345096111298,
+   "spec90": 0.31038081645965576,
+   "spec95": 0.5404081344604492
+  },
+  "Control: DANN-seeded self-training, student alone": {
+   "youden": 0.518232524394989,
+   "spec90": 1.9078737497329712,
+   "spec95": 3.8396081924438477
+  },
+  "Control: DANN-seeded two-view training, no text": {
+   "youden": -0.09598603844642639,
+   "spec90": 0.2880822420120239,
+   "spec95": 0.5118744969367981
+  },
+  "Control: unrefined text + DANN, TACT procedure": {
+   "youden": -0.041133325546979904,
+   "spec90": 0.27140092849731445,
+   "spec95": 0.5767138600349426
+  },
+  "Control: unrefined text + DANN, single view (Phikon-v2)": {
+   "youden": -0.1511693298816681,
+   "spec90": 0.21782001852989197,
+   "spec95": 0.5186898708343506
+  },
+  "Reference: LR on the 500 validation labels (Phikon-v2)": {
+   "youden": -0.24971795082092285,
+   "spec90": -1.3730486631393433,
+   "spec95": -1.01667320728302
+  },
+  "Reference: LR on the 500 validation labels (PLIP)": {
+   "youden": 0.0627821683883667,
+   "spec90": -1.0140676498413086,
+   "spec95": -0.5136886835098267
+  }
+ }
+}

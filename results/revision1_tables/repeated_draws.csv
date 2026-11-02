@@ -1,0 +1,1001 @@
+budget,draw,method,val_auroc,eval_auroc,setting
+25,0,DANN (Phikon-v2),0.9930555555555555,0.8270582866464875,"epochs (1-based) per seed [23, 18, 17]"
+25,0,PLIP zero-shot,0.8819444444444444,0.8068890962515307,pair 1
+25,0,Text anchor (PLIP prompts),0.8819444444444444,0.8068890962515307,text only|pair 1|center=False
+25,0,Oral-refined text anchor,0.8402777777777778,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,0,"Dual anchor (refined text + DANN), no iteration",0.9583333333333333,0.8685652498940677,mean of z-scores
+25,0,"Ensemble: unrefined text + DANN, no iteration",0.9583333333333333,0.8691267450995874,mean of z-scores
+25,0,TACT (full),0.9583333333333334,0.8965606166060794,"dual anchor, frac=0.3,rounds=3,C=0.01"
+25,0,TACT: Phikon-v2 student alone,0.9583333333333333,0.9032320110849776,student of the selected TACT run
+25,0,Control: DANN-seeded self-training (Phikon-v2),0.986111111111111,0.859547915105909,"frac=0.1,rounds=1,C=0.1"
+25,0,Control: logistic regression on the validation labels,1.0,0.8507414347830075,C by 5-fold CV
+25,1,DANN (Phikon-v2),0.9545454545454545,0.8558330283446425,"epochs (1-based) per seed [28, 15, 15]"
+25,1,PLIP zero-shot,0.6558441558441559,0.8068890962515307,pair 1
+25,1,Text anchor (PLIP prompts),0.6558441558441559,0.8068890962515307,text only|pair 1|center=False
+25,1,Oral-refined text anchor,0.7792207792207793,0.5738377745777008,oral-refined|pair 2|center=True|lam=0.1
+25,1,"Dual anchor (refined text + DANN), no iteration",0.9155844155844155,0.7611437077410406,mean of z-scores
+25,1,"Ensemble: unrefined text + DANN, no iteration",0.8831168831168831,0.8806679331835205,mean of z-scores
+25,1,TACT (full),0.8961038961038961,0.7660287920324743,"dual anchor, frac=0.2,rounds=1,C=0.1"
+25,1,TACT: Phikon-v2 student alone,0.8701298701298701,0.7621419425518011,student of the selected TACT run
+25,1,Control: DANN-seeded self-training (Phikon-v2),0.9805194805194806,0.8791539352201522,"frac=0.1,rounds=2,C=0.001"
+25,1,Control: logistic regression on the validation labels,1.0,0.9304900246972087,C by 5-fold CV
+25,2,DANN (Phikon-v2),0.8076923076923076,0.8709482118652306,"epochs (1-based) per seed [8, 8, 4]"
+25,2,PLIP zero-shot,0.8333333333333334,0.8068890962515307,pair 1
+25,2,Text anchor (PLIP prompts),0.8333333333333334,0.8068890962515307,text only|pair 1|center=False
+25,2,Oral-refined text anchor,0.8910256410256411,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+25,2,"Dual anchor (refined text + DANN), no iteration",0.8782051282051282,0.8936051239340134,mean of z-scores
+25,2,"Ensemble: unrefined text + DANN, no iteration",0.8717948717948718,0.890536336176131,mean of z-scores
+25,2,TACT (full),0.9038461538461539,0.9172628659300517,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,2,TACT: Phikon-v2 student alone,0.8717948717948718,0.9311735503806766,student of the selected TACT run
+25,2,Control: DANN-seeded self-training (Phikon-v2),0.8717948717948718,0.9049242670503479,"frac=0.1,rounds=3,C=0.001"
+25,2,Control: logistic regression on the validation labels,1.0,0.853670316260497,C by 5-fold CV
+25,3,DANN (Phikon-v2),0.8888888888888888,0.831589550054902,"epochs (1-based) per seed [28, 15, 8]"
+25,3,PLIP zero-shot,0.7638888888888888,0.8068890962515307,pair 1
+25,3,Text anchor (PLIP prompts),0.7777777777777778,0.7001579150888083,text only|pair 2|center=True
+25,3,Oral-refined text anchor,0.7986111111111112,0.7110715850034509,oral-refined|pair 2|center=True|lam=10.0
+25,3,"Dual anchor (refined text + DANN), no iteration",0.9513888888888888,0.8357084649529918,mean of z-scores
+25,3,"Ensemble: unrefined text + DANN, no iteration",0.9652777777777778,0.8338968286286371,mean of z-scores
+25,3,TACT (full),0.9722222222222222,0.891040503808216,"dual anchor, frac=0.1,rounds=2,C=0.001"
+25,3,TACT: Phikon-v2 student alone,0.9513888888888888,0.9089579531225156,student of the selected TACT run
+25,3,Control: DANN-seeded self-training (Phikon-v2),0.9166666666666666,0.842827969547553,"frac=0.2,rounds=3,C=0.001"
+25,3,Control: logistic regression on the validation labels,1.0,0.9216139162487004,C by 5-fold CV
+25,4,DANN (Phikon-v2),0.9415584415584415,0.8067409646019009,"epochs (1-based) per seed [11, 13, 2]"
+25,4,PLIP zero-shot,0.7727272727272727,0.6310756539861073,pair 0
+25,4,Text anchor (PLIP prompts),0.7727272727272727,0.6310756539861073,text only|pair 0|center=False
+25,4,Oral-refined text anchor,0.8051948051948052,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+25,4,"Dual anchor (refined text + DANN), no iteration",0.948051948051948,0.8587507793224838,mean of z-scores
+25,4,"Ensemble: unrefined text + DANN, no iteration",0.9090909090909091,0.7459507107274046,mean of z-scores
+25,4,TACT (full),0.9740259740259741,0.8806903891915707,"dual anchor, frac=0.3,rounds=3,C=0.1"
+25,4,TACT: Phikon-v2 student alone,0.9675324675324675,0.885199576608994,student of the selected TACT run
+25,4,Control: DANN-seeded self-training (Phikon-v2),0.9545454545454545,0.7921157430757066,"frac=0.1,rounds=1,C=0.001"
+25,4,Control: logistic regression on the validation labels,0.987012987012987,0.7365827401992076,C by 5-fold CV
+25,5,DANN (Phikon-v2),0.8529411764705882,0.830324258255953,"epochs (1-based) per seed [22, 8, 11]"
+25,5,PLIP zero-shot,0.786764705882353,0.8068890962515307,pair 1
+25,5,Text anchor (PLIP prompts),0.786764705882353,0.8068890962515307,text only|pair 1|center=False
+25,5,Oral-refined text anchor,0.8014705882352942,0.7760028397674772,oral-refined|pair 0|center=False|lam=1.0
+25,5,"Dual anchor (refined text + DANN), no iteration",0.875,0.84908101024655,mean of z-scores
+25,5,"Ensemble: unrefined text + DANN, no iteration",0.8602941176470589,0.8819432004302673,mean of z-scores
+25,5,TACT (full),0.9338235294117647,0.8734841757046473,"dual anchor, frac=0.2,rounds=2,C=0.1"
+25,5,TACT: Phikon-v2 student alone,0.9338235294117647,0.8792611800343718,student of the selected TACT run
+25,5,Control: DANN-seeded self-training (Phikon-v2),0.8897058823529411,0.834338708464623,"frac=0.1,rounds=1,C=0.01"
+25,5,Control: logistic regression on the validation labels,1.0,0.8535458056712166,C by 5-fold CV
+25,6,DANN (Phikon-v2),0.7573529411764706,0.8445350911802431,"epochs (1-based) per seed [18, 21, 16]"
+25,6,PLIP zero-shot,0.9264705882352942,0.7068285845351597,pair 2
+25,6,Text anchor (PLIP prompts),0.9264705882352942,0.7068285845351597,text only|pair 2|center=False
+25,6,Oral-refined text anchor,0.9411764705882353,0.721350631429845,oral-refined|pair 2|center=False|lam=10.0
+25,6,"Dual anchor (refined text + DANN), no iteration",0.9191176470588236,0.8277190563084378,mean of z-scores
+25,6,"Ensemble: unrefined text + DANN, no iteration",0.8970588235294118,0.8212221796636451,mean of z-scores
+25,6,TACT (full),0.926470588235294,0.8752555452214249,"dual anchor, frac=0.2,rounds=2,C=0.001"
+25,6,TACT: Phikon-v2 student alone,0.8823529411764706,0.8942713088390537,student of the selected TACT run
+25,6,Control: DANN-seeded self-training (Phikon-v2),0.8602941176470588,0.8864348320596112,"frac=0.1,rounds=2,C=0.001"
+25,6,Control: logistic regression on the validation labels,1.0,0.9179991189804512,C by 5-fold CV
+25,7,DANN (Phikon-v2),0.9,0.7755709503799625,"epochs (1-based) per seed [8, 15, 8]"
+25,7,PLIP zero-shot,0.8133333333333332,0.8068890962515307,pair 1
+25,7,Text anchor (PLIP prompts),0.8133333333333332,0.8068890962515307,text only|pair 1|center=False
+25,7,Oral-refined text anchor,0.8266666666666667,0.7636192288671839,oral-refined|pair 1|center=False|lam=1.0
+25,7,"Dual anchor (refined text + DANN), no iteration",0.8800000000000001,0.8042625683466931,mean of z-scores
+25,7,"Ensemble: unrefined text + DANN, no iteration",0.8866666666666667,0.8595521052940066,mean of z-scores
+25,7,TACT (full),0.9000000000000001,0.8141199958466135,"dual anchor, frac=0.3,rounds=1,C=0.001"
+25,7,TACT: Phikon-v2 student alone,0.9,0.818790340498385,student of the selected TACT run
+25,7,Control: DANN-seeded self-training (Phikon-v2),0.9466666666666668,0.7777313823617542,"frac=0.2,rounds=3,C=0.1"
+25,7,Control: logistic regression on the validation labels,1.0,0.9173550150666263,C by 5-fold CV
+25,8,DANN (Phikon-v2),0.909090909090909,0.8554866277947217,"epochs (1-based) per seed [9, 8, 2]"
+25,8,PLIP zero-shot,0.7467532467532467,0.7019453503267762,pair 3
+25,8,Text anchor (PLIP prompts),0.7467532467532467,0.7019453503267762,text only|pair 3|center=False
+25,8,Oral-refined text anchor,0.7467532467532467,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+25,8,"Dual anchor (refined text + DANN), no iteration",0.8961038961038961,0.8448027781967132,mean of z-scores
+25,8,"Ensemble: unrefined text + DANN, no iteration",0.8831168831168831,0.8376850936838555,mean of z-scores
+25,8,TACT (full),0.8961038961038961,0.8599985953369447,"dual anchor, frac=0.3,rounds=1,C=0.1"
+25,8,TACT: Phikon-v2 student alone,0.8831168831168831,0.8651498265757148,student of the selected TACT run
+25,8,Control: DANN-seeded self-training (Phikon-v2),0.9155844155844155,0.8883833795299071,"frac=0.1,rounds=1,C=0.1"
+25,8,Control: logistic regression on the validation labels,1.0,0.8572754780962117,C by 5-fold CV
+25,9,DANN (Phikon-v2),0.9191176470588236,0.848714913812481,"epochs (1-based) per seed [9, 7, 2]"
+25,9,PLIP zero-shot,0.9191176470588235,0.7722921081927367,all five pairs
+25,9,Text anchor (PLIP prompts),0.926470588235294,0.78257727489387,text only|all five pairs|center=True
+25,9,Oral-refined text anchor,0.926470588235294,0.7877332613461017,oral-refined|all five pairs|center=True|lam=10.0
+25,9,"Dual anchor (refined text + DANN), no iteration",0.9705882352941176,0.8594489356627218,mean of z-scores
+25,9,"Ensemble: unrefined text + DANN, no iteration",0.9705882352941176,0.8570627985490268,mean of z-scores
+25,9,TACT (full),1.0,0.8475687373606201,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,9,TACT: Phikon-v2 student alone,1.0,0.837136284047791,student of the selected TACT run
+25,9,Control: DANN-seeded self-training (Phikon-v2),0.9926470588235294,0.8728799735820142,"frac=0.1,rounds=1,C=0.001"
+25,9,Control: logistic regression on the validation labels,1.0,0.8641614122057939,C by 5-fold CV
+25,10,DANN (Phikon-v2),0.8333333333333334,0.7925969796784178,"epochs (1-based) per seed [18, 19, 2]"
+25,10,PLIP zero-shot,0.74,0.8068890962515307,pair 1
+25,10,Text anchor (PLIP prompts),0.7466666666666666,0.806088380307392,text only|pair 1|center=True
+25,10,Oral-refined text anchor,0.7266666666666667,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,10,"Dual anchor (refined text + DANN), no iteration",0.8400000000000001,0.8452754544151486,mean of z-scores
+25,10,"Ensemble: unrefined text + DANN, no iteration",0.86,0.8397120846754811,mean of z-scores
+25,10,TACT (full),0.8666666666666667,0.8787270260561997,"dual anchor, frac=0.1,rounds=3,C=0.001"
+25,10,TACT: Phikon-v2 student alone,0.8933333333333333,0.8853494683376337,student of the selected TACT run
+25,10,Control: DANN-seeded self-training (Phikon-v2),0.8533333333333335,0.7934383824489881,"frac=0.3,rounds=3,C=0.001"
+25,10,Control: logistic regression on the validation labels,1.0,0.8581134557130269,C by 5-fold CV
+25,11,DANN (Phikon-v2),0.9545454545454546,0.8734419188077354,"epochs (1-based) per seed [18, 9, 7]"
+25,11,PLIP zero-shot,0.922077922077922,0.8068890962515307,pair 1
+25,11,Text anchor (PLIP prompts),0.935064935064935,0.806088380307392,text only|pair 1|center=True
+25,11,Oral-refined text anchor,0.935064935064935,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,11,"Dual anchor (refined text + DANN), no iteration",0.9610389610389611,0.8872357380122793,mean of z-scores
+25,11,"Ensemble: unrefined text + DANN, no iteration",0.9610389610389611,0.8877698619891046,mean of z-scores
+25,11,TACT (full),0.9805194805194806,0.9072391509654869,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,11,TACT: Phikon-v2 student alone,0.9805194805194806,0.9201875772203415,student of the selected TACT run
+25,11,Control: DANN-seeded self-training (Phikon-v2),0.9740259740259741,0.8940983360743064,"frac=0.1,rounds=3,C=0.001"
+25,11,Control: logistic regression on the validation labels,1.0,0.9391869751033124,C by 5-fold CV
+25,12,DANN (Phikon-v2),0.9375,0.7979637355920908,"epochs (1-based) per seed [18, 22, 2]"
+25,12,PLIP zero-shot,0.9583333333333333,0.7722921081927367,all five pairs
+25,12,Text anchor (PLIP prompts),0.9722222222222222,0.78257727489387,text only|all five pairs|center=True
+25,12,Oral-refined text anchor,0.9652777777777779,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+25,12,"Dual anchor (refined text + DANN), no iteration",1.0,0.7931657202091802,mean of z-scores
+25,12,"Ensemble: unrefined text + DANN, no iteration",0.9722222222222222,0.8138668194815266,mean of z-scores
+25,12,TACT (full),1.0,0.8019439692647803,"dual anchor, frac=0.2,rounds=1,C=0.001"
+25,12,TACT: Phikon-v2 student alone,1.0,0.8081766740508982,student of the selected TACT run
+25,12,Control: DANN-seeded self-training (Phikon-v2),0.9722222222222222,0.7910125485533046,"frac=0.1,rounds=2,C=0.001"
+25,12,Control: logistic regression on the validation labels,1.0,0.8180402218255577,C by 5-fold CV
+25,13,DANN (Phikon-v2),0.8205128205128205,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+25,13,PLIP zero-shot,0.7564102564102564,0.8068890962515307,pair 1
+25,13,Text anchor (PLIP prompts),0.7564102564102564,0.8068890962515307,text only|pair 1|center=False
+25,13,Oral-refined text anchor,0.8333333333333334,0.7760028397674772,oral-refined|pair 0|center=False|lam=1.0
+25,13,"Dual anchor (refined text + DANN), no iteration",0.9230769230769231,0.8660678277847893,mean of z-scores
+25,13,"Ensemble: unrefined text + DANN, no iteration",0.8974358974358975,0.8827321658469249,mean of z-scores
+25,13,TACT (full),0.9423076923076923,0.9002429119043154,"dual anchor, frac=0.1,rounds=1,C=0.1"
+25,13,TACT: Phikon-v2 student alone,0.9230769230769231,0.920808270083244,student of the selected TACT run
+25,13,Control: DANN-seeded self-training (Phikon-v2),0.8525641025641026,0.8837388560372474,"frac=0.1,rounds=3,C=0.01"
+25,13,Control: logistic regression on the validation labels,0.9935897435897436,0.8944088850148483,C by 5-fold CV
+25,14,DANN (Phikon-v2),0.922077922077922,0.8833636591946612,"epochs (1-based) per seed [9, 8, 4]"
+25,14,PLIP zero-shot,0.8636363636363635,0.7623806982695454,pair 4
+25,14,Text anchor (PLIP prompts),0.8766233766233766,0.7658415736282402,text only|pair 4|center=True
+25,14,Oral-refined text anchor,0.8896103896103896,0.7728482131562886,oral-refined|pair 4|center=True|lam=10.0
+25,14,"Dual anchor (refined text + DANN), no iteration",0.9415584415584415,0.8771270442330156,mean of z-scores
+25,14,"Ensemble: unrefined text + DANN, no iteration",0.9415584415584415,0.8749620170449451,mean of z-scores
+25,14,TACT (full),0.974025974025974,0.8964027745205482,"dual anchor, frac=0.2,rounds=1,C=0.001"
+25,14,TACT: Phikon-v2 student alone,0.948051948051948,0.9063282850767171,student of the selected TACT run
+25,14,Control: DANN-seeded self-training (Phikon-v2),0.961038961038961,0.9130236606321258,"frac=0.1,rounds=1,C=0.001"
+25,14,Control: logistic regression on the validation labels,1.0,0.9434168799837426,C by 5-fold CV
+25,15,DANN (Phikon-v2),0.8866666666666667,0.7052565039644629,"epochs (1-based) per seed [22, 1, 11]"
+25,15,PLIP zero-shot,0.76,0.8068890962515307,pair 1
+25,15,Text anchor (PLIP prompts),0.7666666666666667,0.806088380307392,text only|pair 1|center=True
+25,15,Oral-refined text anchor,0.9133333333333333,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+25,15,"Dual anchor (refined text + DANN), no iteration",0.9466666666666668,0.7991789651437453,mean of z-scores
+25,15,"Ensemble: unrefined text + DANN, no iteration",0.9266666666666667,0.8384348423400727,mean of z-scores
+25,15,TACT (full),0.9666666666666666,0.8271481906822796,"dual anchor, frac=0.1,rounds=1,C=0.1"
+25,15,TACT: Phikon-v2 student alone,0.9466666666666665,0.8291748766602132,student of the selected TACT run
+25,15,Control: DANN-seeded self-training (Phikon-v2),0.9066666666666667,0.7136630763354967,"frac=0.1,rounds=1,C=0.1"
+25,15,Control: logistic regression on the validation labels,1.0,0.7599229579415819,C by 5-fold CV
+25,16,DANN (Phikon-v2),0.8194444444444444,0.8079497188628797,"epochs (1-based) per seed [26, 15, 9]"
+25,16,PLIP zero-shot,0.8055555555555556,0.7722921081927367,all five pairs
+25,16,Text anchor (PLIP prompts),0.8055555555555556,0.7722921081927367,text only|all five pairs|center=False
+25,16,Oral-refined text anchor,0.8194444444444444,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+25,16,"Dual anchor (refined text + DANN), no iteration",0.8472222222222222,0.8567294735860693,mean of z-scores
+25,16,"Ensemble: unrefined text + DANN, no iteration",0.8194444444444444,0.840581198690009,mean of z-scores
+25,16,TACT (full),0.8611111111111112,0.8910194478630146,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,16,TACT: Phikon-v2 student alone,0.8888888888888888,0.9027042623943388,student of the selected TACT run
+25,16,Control: DANN-seeded self-training (Phikon-v2),0.8402777777777778,0.811382242948886,"frac=0.2,rounds=3,C=0.001"
+25,16,Control: logistic regression on the validation labels,1.0,0.8753402040217585,C by 5-fold CV
+25,17,DANN (Phikon-v2),0.8974358974358976,0.8507580255277659,"epochs (1-based) per seed [18, 12, 16]"
+25,17,PLIP zero-shot,0.8012820512820512,0.8068890962515307,pair 1
+25,17,Text anchor (PLIP prompts),0.8076923076923076,0.806088380307392,text only|pair 1|center=True
+25,17,Oral-refined text anchor,0.8141025641025641,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+25,17,"Dual anchor (refined text + DANN), no iteration",0.9230769230769231,0.8713652555863232,mean of z-scores
+25,17,"Ensemble: unrefined text + DANN, no iteration",0.9358974358974359,0.8681161797353083,mean of z-scores
+25,17,TACT (full),0.9551282051282052,0.8912796895452637,"dual anchor, frac=0.3,rounds=2,C=0.01"
+25,17,TACT: Phikon-v2 student alone,0.9487179487179487,0.8963828086242791,student of the selected TACT run
+25,17,Control: DANN-seeded self-training (Phikon-v2),0.9166666666666667,0.8780103488845615,"frac=0.1,rounds=2,C=0.01"
+25,17,Control: logistic regression on the validation labels,1.0,0.8712445101660614,C by 5-fold CV
+25,18,DANN (Phikon-v2),0.782051282051282,0.8366869288762373,"epochs (1-based) per seed [26, 15, 4]"
+25,18,PLIP zero-shot,0.7243589743589745,0.7019453503267762,pair 3
+25,18,Text anchor (PLIP prompts),0.7243589743589745,0.7019453503267762,text only|pair 3|center=False
+25,18,Oral-refined text anchor,0.7179487179487181,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+25,18,"Dual anchor (refined text + DANN), no iteration",0.8141025641025641,0.8401743254254682,mean of z-scores
+25,18,"Ensemble: unrefined text + DANN, no iteration",0.826923076923077,0.8322677705002177,mean of z-scores
+25,18,TACT (full),0.8717948717948718,0.8662270949342916,"dual anchor, frac=0.1,rounds=2,C=0.1"
+25,18,TACT: Phikon-v2 student alone,0.8589743589743591,0.8733493746534283,student of the selected TACT run
+25,18,Control: DANN-seeded self-training (Phikon-v2),0.8012820512820514,0.8361189233784705,"frac=0.1,rounds=2,C=0.001"
+25,18,Control: logistic regression on the validation labels,1.0,0.708957570105322,C by 5-fold CV
+25,19,DANN (Phikon-v2),0.8461538461538461,0.8274055072332196,"epochs (1-based) per seed [8, 9, 8]"
+25,19,PLIP zero-shot,0.8974358974358974,0.8068890962515307,pair 1
+25,19,Text anchor (PLIP prompts),0.8974358974358974,0.8068890962515307,text only|pair 1|center=False
+25,19,Oral-refined text anchor,0.8910256410256411,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,19,"Dual anchor (refined text + DANN), no iteration",0.9294871794871795,0.8743013223863619,mean of z-scores
+25,19,"Ensemble: unrefined text + DANN, no iteration",0.9230769230769231,0.8785810245021899,mean of z-scores
+25,19,TACT (full),0.9487179487179488,0.9010081462556855,"dual anchor, frac=0.1,rounds=3,C=0.01"
+25,19,TACT: Phikon-v2 student alone,0.9294871794871795,0.9086883310191795,student of the selected TACT run
+25,19,Control: DANN-seeded self-training (Phikon-v2),0.8205128205128205,0.847064774737738,"frac=0.2,rounds=1,C=0.01"
+25,19,Control: logistic regression on the validation labels,1.0,0.8963610626481022,C by 5-fold CV
+50,0,DANN (Phikon-v2),0.9496753246753247,0.8515179946427794,"epochs (1-based) per seed [9, 9, 8]"
+50,0,PLIP zero-shot,0.8766233766233766,0.8068890962515307,pair 1
+50,0,Text anchor (PLIP prompts),0.8766233766233766,0.8068890962515307,text only|pair 1|center=False
+50,0,Oral-refined text anchor,0.8847402597402597,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+50,0,"Dual anchor (refined text + DANN), no iteration",0.9529220779220778,0.8803522490124582,mean of z-scores
+50,0,"Ensemble: unrefined text + DANN, no iteration",0.9561688311688311,0.8828515962081539,mean of z-scores
+50,0,TACT (full),0.9659090909090909,0.9048658094261851,"dual anchor, frac=0.3,rounds=3,C=0.001"
+50,0,TACT: Phikon-v2 student alone,0.9577922077922078,0.9107602790289256,student of the selected TACT run
+50,0,Control: DANN-seeded self-training (Phikon-v2),0.974025974025974,0.8896521914868758,"frac=0.1,rounds=2,C=0.001"
+50,0,Control: logistic regression on the validation labels,1.0,0.9107645692215124,C by 5-fold CV
+50,1,DANN (Phikon-v2),0.845,0.8813911356480792,"epochs (1-based) per seed [25, 8, 2]"
+50,1,PLIP zero-shot,0.8366666666666667,0.8068890962515307,pair 1
+50,1,Text anchor (PLIP prompts),0.8366666666666667,0.8068890962515307,text only|pair 1|center=False
+50,1,Oral-refined text anchor,0.8683333333333334,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+50,1,"Dual anchor (refined text + DANN), no iteration",0.88,0.8897022737350679,mean of z-scores
+50,1,"Ensemble: unrefined text + DANN, no iteration",0.87,0.8853752544951743,mean of z-scores
+50,1,TACT (full),0.9083333333333334,0.9120722229220869,"dual anchor, frac=0.2,rounds=2,C=0.001"
+50,1,TACT: Phikon-v2 student alone,0.905,0.920639257496269,student of the selected TACT run
+50,1,Control: DANN-seeded self-training (Phikon-v2),0.87,0.9043634518753547,"frac=0.1,rounds=2,C=0.01"
+50,1,Control: logistic regression on the validation labels,1.0,0.926119533505859,C by 5-fold CV
+50,2,DANN (Phikon-v2),0.8466666666666667,0.8833636591946612,"epochs (1-based) per seed [9, 8, 4]"
+50,2,PLIP zero-shot,0.75,0.7623806982695454,pair 4
+50,2,Text anchor (PLIP prompts),0.7516666666666666,0.7658415736282402,text only|pair 4|center=True
+50,2,Oral-refined text anchor,0.7583333333333333,0.7728482131562886,oral-refined|pair 4|center=True|lam=10.0
+50,2,"Dual anchor (refined text + DANN), no iteration",0.89,0.8771270442330156,mean of z-scores
+50,2,"Ensemble: unrefined text + DANN, no iteration",0.8833333333333333,0.8749620170449451,mean of z-scores
+50,2,TACT (full),0.925,0.8965731221674541,"dual anchor, frac=0.1,rounds=2,C=0.1"
+50,2,TACT: Phikon-v2 student alone,0.9533333333333334,0.9032603673578907,student of the selected TACT run
+50,2,Control: DANN-seeded self-training (Phikon-v2),0.915,0.914281252085406,"frac=0.1,rounds=2,C=0.01"
+50,2,Control: logistic regression on the validation labels,1.0,0.9315343915788379,C by 5-fold CV
+50,3,DANN (Phikon-v2),0.8878205128205128,0.8317387767536886,"epochs (1-based) per seed [27, 13, 2]"
+50,3,PLIP zero-shot,0.8269230769230769,0.7623806982695454,pair 4
+50,3,Text anchor (PLIP prompts),0.8285256410256411,0.78257727489387,text only|all five pairs|center=True
+50,3,Oral-refined text anchor,0.8253205128205129,0.7714877570854155,oral-refined|pair 4|center=False|lam=10.0
+50,3,"Dual anchor (refined text + DANN), no iteration",0.9166666666666666,0.8427282050691256,mean of z-scores
+50,3,"Ensemble: unrefined text + DANN, no iteration",0.9102564102564104,0.8439313640789334,mean of z-scores
+50,3,TACT (full),0.9326923076923077,0.8508112179155722,"dual anchor, frac=0.3,rounds=2,C=0.1"
+50,3,TACT: Phikon-v2 student alone,0.9342948717948718,0.850905497147767,student of the selected TACT run
+50,3,Control: DANN-seeded self-training (Phikon-v2),0.9006410256410257,0.8363146621651846,"frac=0.2,rounds=1,C=0.1"
+50,3,Control: logistic regression on the validation labels,1.0,0.8746068060995257,C by 5-fold CV
+50,4,DANN (Phikon-v2),0.8441558441558441,0.8459798060334929,"epochs (1-based) per seed [9, 21, 16]"
+50,4,PLIP zero-shot,0.7191558441558441,0.8068890962515307,pair 1
+50,4,Text anchor (PLIP prompts),0.7240259740259739,0.806088380307392,text only|pair 1|center=True
+50,4,Oral-refined text anchor,0.7207792207792207,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+50,4,"Dual anchor (refined text + DANN), no iteration",0.8441558441558441,0.8741215343156754,mean of z-scores
+50,4,"Ensemble: unrefined text + DANN, no iteration",0.8474025974025974,0.8741395301235072,mean of z-scores
+50,4,TACT (full),0.8879870129870129,0.9083753119677542,"dual anchor, frac=0.1,rounds=2,C=0.001"
+50,4,TACT: Phikon-v2 student alone,0.9172077922077921,0.9192514651982728,student of the selected TACT run
+50,4,Control: DANN-seeded self-training (Phikon-v2),0.8717532467532467,0.8822799855485514,"frac=0.1,rounds=2,C=0.001"
+50,4,Control: logistic regression on the validation labels,0.9967532467532467,0.9329839616500386,C by 5-fold CV
+50,5,DANN (Phikon-v2),0.9407051282051282,0.8652151295071635,"epochs (1-based) per seed [30, 21, 16]"
+50,5,PLIP zero-shot,0.8525641025641026,0.8068890962515307,pair 1
+50,5,Text anchor (PLIP prompts),0.8525641025641026,0.8068890962515307,text only|pair 1|center=False
+50,5,Oral-refined text anchor,0.8493589743589743,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+50,5,"Dual anchor (refined text + DANN), no iteration",0.9262820512820512,0.8812990965164427,mean of z-scores
+50,5,"Ensemble: unrefined text + DANN, no iteration",0.9294871794871795,0.8807434265724187,mean of z-scores
+50,5,TACT (full),0.9519230769230769,0.910263896746325,"dual anchor, frac=0.1,rounds=3,C=0.1"
+50,5,TACT: Phikon-v2 student alone,0.9519230769230769,0.9186185417863408,student of the selected TACT run
+50,5,Control: DANN-seeded self-training (Phikon-v2),0.9439102564102565,0.880280200778213,"frac=0.3,rounds=1,C=0.01"
+50,5,Control: logistic regression on the validation labels,1.0,0.9411933251683668,C by 5-fold CV
+50,6,DANN (Phikon-v2),0.9535256410256411,0.8679472321512511,"epochs (1-based) per seed [26, 21, 16]"
+50,6,PLIP zero-shot,0.842948717948718,0.8068890962515307,pair 1
+50,6,Text anchor (PLIP prompts),0.842948717948718,0.8068890962515307,text only|pair 1|center=False
+50,6,Oral-refined text anchor,0.8605769230769231,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+50,6,"Dual anchor (refined text + DANN), no iteration",0.9583333333333334,0.8841901262947693,mean of z-scores
+50,6,"Ensemble: unrefined text + DANN, no iteration",0.9599358974358974,0.8817221955093564,mean of z-scores
+50,6,TACT (full),0.967948717948718,0.9139926191286727,"dual anchor, frac=0.1,rounds=2,C=0.1"
+50,6,TACT: Phikon-v2 student alone,0.9711538461538463,0.9259639065197636,student of the selected TACT run
+50,6,Control: DANN-seeded self-training (Phikon-v2),0.9839743589743589,0.905214755090356,"frac=0.1,rounds=2,C=0.001"
+50,6,Control: logistic regression on the validation labels,0.9951923076923077,0.932958905525269,C by 5-fold CV
+50,7,DANN (Phikon-v2),0.7532467532467533,0.8162558467249594,"epochs (1-based) per seed [18, 30, 17]"
+50,7,PLIP zero-shot,0.7662337662337663,0.7722921081927367,all five pairs
+50,7,Text anchor (PLIP prompts),0.7662337662337663,0.7722921081927367,text only|all five pairs|center=False
+50,7,Oral-refined text anchor,0.7775974025974026,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+50,7,"Dual anchor (refined text + DANN), no iteration",0.797077922077922,0.8574524010382827,mean of z-scores
+50,7,"Ensemble: unrefined text + DANN, no iteration",0.7873376623376623,0.8267467376610536,mean of z-scores
+50,7,TACT (full),0.8214285714285715,0.8889440646990643,"dual anchor, frac=0.1,rounds=2,C=0.001"
+50,7,TACT: Phikon-v2 student alone,0.831168831168831,0.8991753339807423,student of the selected TACT run
+50,7,Control: DANN-seeded self-training (Phikon-v2),0.7857142857142857,0.8531584282818454,"frac=0.1,rounds=2,C=0.001"
+50,7,Control: logistic regression on the validation labels,1.0,0.9290619855925332,C by 5-fold CV
+50,8,DANN (Phikon-v2),0.8866995073891625,0.8541160262684192,"epochs (1-based) per seed [29, 21, 23]"
+50,8,PLIP zero-shot,0.8243021346469622,0.8068890962515307,pair 1
+50,8,Text anchor (PLIP prompts),0.8308702791461412,0.806088380307392,text only|pair 1|center=True
+50,8,Oral-refined text anchor,0.8259441707717571,0.8043964293557138,oral-refined|pair 1|center=True|lam=10.0
+50,8,"Dual anchor (refined text + DANN), no iteration",0.8949096880131363,0.872875593385387,mean of z-scores
+50,8,"Ensemble: unrefined text + DANN, no iteration",0.90311986863711,0.872585475361989,mean of z-scores
+50,8,TACT (full),0.9507389162561576,0.9060816040032037,"dual anchor, frac=0.1,rounds=2,C=0.1"
+50,8,TACT: Phikon-v2 student alone,0.9540229885057472,0.9170765075644247,student of the selected TACT run
+50,8,Control: DANN-seeded self-training (Phikon-v2),0.9178981937602628,0.8884402870844872,"frac=0.1,rounds=3,C=0.001"
+50,8,Control: logistic regression on the validation labels,1.0,0.9360882260004652,C by 5-fold CV
+50,9,DANN (Phikon-v2),0.8704000000000001,0.8251867926351214,"epochs (1-based) per seed [22, 15, 4]"
+50,9,PLIP zero-shot,0.7008,0.8068890962515307,pair 1
+50,9,Text anchor (PLIP prompts),0.7056,0.806088380307392,text only|pair 1|center=True
+50,9,Oral-refined text anchor,0.744,0.7636192288671839,oral-refined|pair 1|center=False|lam=1.0
+50,9,"Dual anchor (refined text + DANN), no iteration",0.8944000000000001,0.835589449610393,mean of z-scores
+50,9,"Ensemble: unrefined text + DANN, no iteration",0.8672,0.8737423972962146,mean of z-scores
+50,9,TACT (full),0.9152,0.8502442974665133,"dual anchor, frac=0.2,rounds=1,C=0.1"
+50,9,TACT: Phikon-v2 student alone,0.9264,0.8596635302958748,student of the selected TACT run
+50,9,Control: DANN-seeded self-training (Phikon-v2),0.8784000000000001,0.8346939944134092,"frac=0.1,rounds=3,C=0.1"
+50,9,Control: logistic regression on the validation labels,1.0,0.9100250210231937,C by 5-fold CV
+50,10,DANN (Phikon-v2),0.8244766505636071,0.7755709503799625,"epochs (1-based) per seed [8, 15, 8]"
+50,10,PLIP zero-shot,0.7922705314009661,0.8068890962515307,pair 1
+50,10,Text anchor (PLIP prompts),0.7922705314009661,0.8068890962515307,text only|pair 1|center=False
+50,10,Oral-refined text anchor,0.7987117552334944,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+50,10,"Dual anchor (refined text + DANN), no iteration",0.9033816425120772,0.8536297394390034,mean of z-scores
+50,10,"Ensemble: unrefined text + DANN, no iteration",0.9033816425120772,0.8595521052940066,mean of z-scores
+50,10,TACT (full),0.9436392914653784,0.882112533031608,"dual anchor, frac=0.2,rounds=3,C=0.001"
+50,10,TACT: Phikon-v2 student alone,0.9420289855072463,0.8898614208791833,student of the selected TACT run
+50,10,Control: DANN-seeded self-training (Phikon-v2),0.855072463768116,0.7996327405137216,"frac=0.1,rounds=1,C=0.1"
+50,10,Control: logistic regression on the validation labels,1.0,0.9223285883303303,C by 5-fold CV
+50,11,DANN (Phikon-v2),0.900974025974026,0.8463452174368107,"epochs (1-based) per seed [9, 21, 17]"
+50,11,PLIP zero-shot,0.7435064935064936,0.7623806982695454,pair 4
+50,11,Text anchor (PLIP prompts),0.7435064935064936,0.7623806982695454,text only|pair 4|center=False
+50,11,Oral-refined text anchor,0.8181818181818181,0.7834042220155262,oral-refined|pair 4|center=True|lam=1.0
+50,11,"Dual anchor (refined text + DANN), no iteration",0.8928571428571428,0.8552312313299745,mean of z-scores
+50,11,"Ensemble: unrefined text + DANN, no iteration",0.8636363636363636,0.8517906568825875,mean of z-scores
+50,11,TACT (full),0.9253246753246753,0.892036178504053,"dual anchor, frac=0.3,rounds=2,C=0.001"
+50,11,TACT: Phikon-v2 student alone,0.939935064935065,0.9060953846218157,student of the selected TACT run
+50,11,Control: DANN-seeded self-training (Phikon-v2),0.9285714285714285,0.8881592194673619,"frac=0.1,rounds=3,C=0.001"
+50,11,Control: logistic regression on the validation labels,1.0,0.939861640389037,C by 5-fold CV
+50,12,DANN (Phikon-v2),0.9146537842190016,0.8257924298221747,"epochs (1-based) per seed [28, 15, 2]"
+50,12,PLIP zero-shot,0.7069243156199677,0.7623806982695454,pair 4
+50,12,Text anchor (PLIP prompts),0.7101449275362319,0.7658415736282402,text only|pair 4|center=True
+50,12,Oral-refined text anchor,0.7568438003220612,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+50,12,"Dual anchor (refined text + DANN), no iteration",0.893719806763285,0.8633891075370373,mean of z-scores
+50,12,"Ensemble: unrefined text + DANN, no iteration",0.821256038647343,0.8462150865952374,mean of z-scores
+50,12,TACT (full),0.9339774557165862,0.899697462419088,"dual anchor, frac=0.1,rounds=3,C=0.001"
+50,12,TACT: Phikon-v2 student alone,0.9500805152979066,0.910801800892842,student of the selected TACT run
+50,12,Control: DANN-seeded self-training (Phikon-v2),0.9162640901771336,0.8234410442684773,"frac=0.1,rounds=1,C=0.1"
+50,12,Control: logistic regression on the validation labels,1.0,0.914076622899602,C by 5-fold CV
+50,13,DANN (Phikon-v2),0.9210950080515298,0.8564434557467284,"epochs (1-based) per seed [9, 9, 16]"
+50,13,PLIP zero-shot,0.7294685990338164,0.7623806982695454,pair 4
+50,13,Text anchor (PLIP prompts),0.7407407407407406,0.78257727489387,text only|all five pairs|center=True
+50,13,Oral-refined text anchor,0.7665056360708534,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+50,13,"Dual anchor (refined text + DANN), no iteration",0.8856682769726247,0.8828781874018324,mean of z-scores
+50,13,"Ensemble: unrefined text + DANN, no iteration",0.9017713365539451,0.8690450164307876,mean of z-scores
+50,13,TACT (full),0.9130434782608696,0.9096626597567965,"dual anchor, frac=0.3,rounds=2,C=0.001"
+50,13,TACT: Phikon-v2 student alone,0.9468599033816425,0.9186667489503604,student of the selected TACT run
+50,13,Control: DANN-seeded self-training (Phikon-v2),0.9339774557165862,0.879231273691876,"frac=0.3,rounds=2,C=0.001"
+50,13,Control: logistic regression on the validation labels,1.0,0.93633114190496,C by 5-fold CV
+50,14,DANN (Phikon-v2),0.8438030560271648,0.8520360078963944,"epochs (1-based) per seed [9, 21, 2]"
+50,14,PLIP zero-shot,0.7996604414261459,0.7019453503267762,pair 3
+50,14,Text anchor (PLIP prompts),0.7996604414261459,0.7019453503267762,text only|pair 3|center=False
+50,14,Oral-refined text anchor,0.8251273344651953,0.7306745799818954,oral-refined|pair 3|center=True|lam=10.0
+50,14,"Dual anchor (refined text + DANN), no iteration",0.9117147707979627,0.838871706950925,mean of z-scores
+50,14,"Ensemble: unrefined text + DANN, no iteration",0.8896434634974533,0.8259303410130081,mean of z-scores
+50,14,TACT (full),0.9100169779286927,0.863393472732991,"dual anchor, frac=0.3,rounds=2,C=0.001"
+50,14,TACT: Phikon-v2 student alone,0.8930390492359932,0.8676818902400529,student of the selected TACT run
+50,14,Control: DANN-seeded self-training (Phikon-v2),0.8981324278438031,0.8859225640639009,"frac=0.1,rounds=3,C=0.001"
+50,14,Control: logistic regression on the validation labels,1.0,0.946470617066,C by 5-fold CV
+50,15,DANN (Phikon-v2),0.8590831918505941,0.8001485036663296,"epochs (1-based) per seed [8, 15, 4]"
+50,15,PLIP zero-shot,0.7724957555178268,0.8068890962515307,pair 1
+50,15,Text anchor (PLIP prompts),0.7724957555178268,0.8068890962515307,text only|pair 1|center=False
+50,15,Oral-refined text anchor,0.8081494057724958,0.7636192288671839,oral-refined|pair 1|center=False|lam=1.0
+50,15,"Dual anchor (refined text + DANN), no iteration",0.8794567062818336,0.8220493617958511,mean of z-scores
+50,15,"Ensemble: unrefined text + DANN, no iteration",0.8828522920203735,0.867884509335624,mean of z-scores
+50,15,TACT (full),0.8998302207130731,0.838601674829183,"dual anchor, frac=0.1,rounds=3,C=0.1"
+50,15,TACT: Phikon-v2 student alone,0.9151103565365025,0.841955095364231,student of the selected TACT run
+50,15,Control: DANN-seeded self-training (Phikon-v2),0.8947368421052632,0.8040879655087716,"frac=0.1,rounds=1,C=0.01"
+50,15,Control: logistic regression on the validation labels,0.9864176570458404,0.8460262881200736,C by 5-fold CV
+50,16,DANN (Phikon-v2),0.8782467532467533,0.8443716738444389,"epochs (1-based) per seed [30, 9, 6]"
+50,16,PLIP zero-shot,0.7987012987012987,0.7623806982695454,pair 4
+50,16,Text anchor (PLIP prompts),0.7987012987012987,0.7623806982695454,text only|pair 4|center=False
+50,16,Oral-refined text anchor,0.8409090909090909,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+50,16,"Dual anchor (refined text + DANN), no iteration",0.8977272727272728,0.8631430564918059,mean of z-scores
+50,16,"Ensemble: unrefined text + DANN, no iteration",0.8896103896103896,0.8663688262966124,mean of z-scores
+50,16,TACT (full),0.9577922077922078,0.899735154111068,"dual anchor, frac=0.1,rounds=2,C=0.001"
+50,16,TACT: Phikon-v2 student alone,0.9772727272727273,0.9173967319392967,student of the selected TACT run
+50,16,Control: DANN-seeded self-training (Phikon-v2),0.9512987012987013,0.8738736781894139,"frac=0.2,rounds=2,C=0.001"
+50,16,Control: logistic regression on the validation labels,0.9983766233766234,0.9312518138939258,C by 5-fold CV
+50,17,DANN (Phikon-v2),0.7664000000000001,0.8774866203743886,"epochs (1-based) per seed [30, 9, 7]"
+50,17,PLIP zero-shot,0.7536,0.8068890962515307,pair 1
+50,17,Text anchor (PLIP prompts),0.7536,0.8068890962515307,text only|pair 1|center=False
+50,17,Oral-refined text anchor,0.7648,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+50,17,"Dual anchor (refined text + DANN), no iteration",0.8143999999999999,0.8655522396400374,mean of z-scores
+50,17,"Ensemble: unrefined text + DANN, no iteration",0.8224,0.8926193946846275,mean of z-scores
+50,17,TACT (full),0.8432000000000001,0.8852855254672383,"dual anchor, frac=0.3,rounds=3,C=0.1"
+50,17,TACT: Phikon-v2 student alone,0.8448000000000001,0.8889476748611245,student of the selected TACT run
+50,17,Control: DANN-seeded self-training (Phikon-v2),0.8144,0.9142361100589805,"frac=0.1,rounds=3,C=0.001"
+50,17,Control: logistic regression on the validation labels,0.9888,0.9419233179377421,C by 5-fold CV
+50,18,DANN (Phikon-v2),0.7916666666666666,0.8481958605121783,"epochs (1-based) per seed [9, 21, 8]"
+50,18,PLIP zero-shot,0.7233333333333333,0.8068890962515307,pair 1
+50,18,Text anchor (PLIP prompts),0.7366666666666667,0.806088380307392,text only|pair 1|center=True
+50,18,Oral-refined text anchor,0.7883333333333333,0.7636192288671839,oral-refined|pair 1|center=False|lam=1.0
+50,18,"Dual anchor (refined text + DANN), no iteration",0.8116666666666666,0.8442666491298794,mean of z-scores
+50,18,"Ensemble: unrefined text + DANN, no iteration",0.835,0.8753162329456968,mean of z-scores
+50,18,TACT (full),0.85,0.8704732805455637,"dual anchor, frac=0.2,rounds=3,C=0.001"
+50,18,TACT: Phikon-v2 student alone,0.8633333333333333,0.8773065222897856,student of the selected TACT run
+50,18,Control: DANN-seeded self-training (Phikon-v2),0.81,0.8742609755751936,"frac=0.3,rounds=3,C=0.001"
+50,18,Control: logistic regression on the validation labels,1.0,0.9085300239127735,C by 5-fold CV
+50,19,DANN (Phikon-v2),0.8250000000000001,0.8208303520745045,"epochs (1-based) per seed [18, 23, 17]"
+50,19,PLIP zero-shot,0.875,0.8068890962515307,pair 1
+50,19,Text anchor (PLIP prompts),0.8933333333333333,0.806088380307392,text only|pair 1|center=True
+50,19,Oral-refined text anchor,0.8983333333333334,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+50,19,"Dual anchor (refined text + DANN), no iteration",0.8816666666666667,0.8608587939512604,mean of z-scores
+50,19,"Ensemble: unrefined text + DANN, no iteration",0.8833333333333333,0.8557390941279355,mean of z-scores
+50,19,TACT (full),0.915,0.883363864203864,"refined text anchor, frac=0.1,rounds=3,C=0.01"
+50,19,TACT: Phikon-v2 student alone,0.885,0.9059849196630437,student of the selected TACT run
+50,19,Control: DANN-seeded self-training (Phikon-v2),0.8416666666666667,0.8593878979227378,"frac=0.1,rounds=2,C=0.001"
+50,19,Control: logistic regression on the validation labels,0.9766666666666666,0.9241783513661929,C by 5-fold CV
+100,0,DANN (Phikon-v2),0.8986378205128205,0.8622145948131612,"epochs (1-based) per seed [30, 21, 17]"
+100,0,PLIP zero-shot,0.8193108974358975,0.8068890962515307,pair 1
+100,0,Text anchor (PLIP prompts),0.8205128205128205,0.806088380307392,text only|pair 1|center=True
+100,0,Oral-refined text anchor,0.8213141025641025,0.8043964293557138,oral-refined|pair 1|center=True|lam=10.0
+100,0,"Dual anchor (refined text + DANN), no iteration",0.9118589743589743,0.878262140187473,mean of z-scores
+100,0,"Ensemble: unrefined text + DANN, no iteration",0.9102564102564102,0.8785264920542284,mean of z-scores
+100,0,TACT (full),0.9411057692307693,0.912975028449027,"dual anchor, frac=0.2,rounds=3,C=0.001"
+100,0,TACT: Phikon-v2 student alone,0.9499198717948718,0.9231718311835018,student of the selected TACT run
+100,0,Control: DANN-seeded self-training (Phikon-v2),0.9342948717948718,0.8997683906030542,"frac=0.1,rounds=3,C=0.001"
+100,0,Control: logistic regression on the validation labels,1.0,0.951541114680638,C by 5-fold CV
+100,1,DANN (Phikon-v2),0.797979797979798,0.8001485036663296,"epochs (1-based) per seed [8, 15, 4]"
+100,1,PLIP zero-shot,0.7987878787878788,0.8068890962515307,pair 1
+100,1,Text anchor (PLIP prompts),0.7987878787878788,0.8068890962515307,text only|pair 1|center=False
+100,1,Oral-refined text anchor,0.808080808080808,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+100,1,"Dual anchor (refined text + DANN), no iteration",0.8791919191919192,0.8635449945348046,mean of z-scores
+100,1,"Ensemble: unrefined text + DANN, no iteration",0.8808080808080808,0.867884509335624,mean of z-scores
+100,1,TACT (full),0.9058585858585858,0.8827043245971313,"dual anchor, frac=0.1,rounds=3,C=0.1"
+100,1,TACT: Phikon-v2 student alone,0.9026262626262626,0.8842454087764,student of the selected TACT run
+100,1,Control: DANN-seeded self-training (Phikon-v2),0.837979797979798,0.8012526432311546,"frac=0.1,rounds=1,C=0.001"
+100,1,Control: logistic regression on the validation labels,1.0,0.955881799533981,C by 5-fold CV
+100,2,DANN (Phikon-v2),0.7486953030911281,0.8178052712786277,"epochs (1-based) per seed [22, 21, 16]"
+100,2,PLIP zero-shot,0.7446808510638299,0.8068890962515307,pair 1
+100,2,Text anchor (PLIP prompts),0.7446808510638299,0.8068890962515307,text only|pair 1|center=False
+100,2,Oral-refined text anchor,0.7482938578883982,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+100,2,"Dual anchor (refined text + DANN), no iteration",0.7972701726214372,0.8669487973315123,mean of z-scores
+100,2,"Ensemble: unrefined text + DANN, no iteration",0.7984745082296267,0.8687351575212211,mean of z-scores
+100,2,TACT (full),0.8518667201926937,0.9104060131259292,"dual anchor, frac=0.1,rounds=3,C=0.001"
+100,2,TACT: Phikon-v2 student alone,0.8562826174227218,0.9212904867299491,student of the selected TACT run
+100,2,Control: DANN-seeded self-training (Phikon-v2),0.8149337615415496,0.8668860345140893,"frac=0.1,rounds=3,C=0.001"
+100,2,Control: logistic regression on the validation labels,1.0,0.9399183929366588,C by 5-fold CV
+100,3,DANN (Phikon-v2),0.8654545454545455,0.8936830574324481,"epochs (1-based) per seed [26, 9, 17]"
+100,3,PLIP zero-shot,0.764040404040404,0.8068890962515307,pair 1
+100,3,Text anchor (PLIP prompts),0.764040404040404,0.8068890962515307,text only|pair 1|center=False
+100,3,Oral-refined text anchor,0.7721212121212121,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,3,"Dual anchor (refined text + DANN), no iteration",0.8703030303030302,0.895334846581263,mean of z-scores
+100,3,"Ensemble: unrefined text + DANN, no iteration",0.8808080808080808,0.8940336581709153,mean of z-scores
+100,3,TACT (full),0.907878787878788,0.9190468760142643,"dual anchor, frac=0.1,rounds=3,C=0.001"
+100,3,TACT: Phikon-v2 student alone,0.9268686868686868,0.9272341685418258,student of the selected TACT run
+100,3,Control: DANN-seeded self-training (Phikon-v2),0.9082828282828282,0.9225939202410796,"frac=0.1,rounds=3,C=0.001"
+100,3,Control: logistic regression on the validation labels,1.0,0.9561770527878996,C by 5-fold CV
+100,4,DANN (Phikon-v2),0.8695303091128062,0.8395791137064144,"epochs (1-based) per seed [9, 15, 4]"
+100,4,PLIP zero-shot,0.7482938578883983,0.8068890962515307,pair 1
+100,4,Text anchor (PLIP prompts),0.7482938578883983,0.8068890962515307,text only|pair 1|center=False
+100,4,Oral-refined text anchor,0.8097149739060618,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+100,4,"Dual anchor (refined text + DANN), no iteration",0.9036531513448415,0.8619595233630037,mean of z-scores
+100,4,"Ensemble: unrefined text + DANN, no iteration",0.8867924528301887,0.8771705261849205,mean of z-scores
+100,4,TACT (full),0.9261340826977117,0.8907033186719752,"dual anchor, frac=0.1,rounds=2,C=0.001"
+100,4,TACT: Phikon-v2 student alone,0.9281413087113609,0.9010010859387477,student of the selected TACT run
+100,4,Control: DANN-seeded self-training (Phikon-v2),0.8847852268165396,0.8481596188852918,"frac=0.1,rounds=1,C=0.001"
+100,4,Control: logistic regression on the validation labels,1.0,0.9452650929500226,C by 5-fold CV
+100,5,DANN (Phikon-v2),0.8051220488195279,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+100,5,PLIP zero-shot,0.6902761104441777,0.8068890962515307,pair 1
+100,5,Text anchor (PLIP prompts),0.6902761104441777,0.8068890962515307,text only|pair 1|center=False
+100,5,Oral-refined text anchor,0.716686674669868,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+100,5,"Dual anchor (refined text + DANN), no iteration",0.8091236494597839,0.8655366539403954,mean of z-scores
+100,5,"Ensemble: unrefined text + DANN, no iteration",0.7987194877951179,0.8827321658469249,mean of z-scores
+100,5,TACT (full),0.865546218487395,0.9053865328014575,"dual anchor, frac=0.1,rounds=2,C=0.001"
+100,5,TACT: Phikon-v2 student alone,0.8991596638655462,0.9241655657922484,student of the selected TACT run
+100,5,Control: DANN-seeded self-training (Phikon-v2),0.849139655862345,0.8916795774962337,"frac=0.1,rounds=2,C=0.001"
+100,5,Control: logistic regression on the validation labels,1.0,0.9294968051115815,C by 5-fold CV
+100,6,DANN (Phikon-v2),0.8667999999999999,0.7755709503799625,"epochs (1-based) per seed [8, 15, 8]"
+100,6,PLIP zero-shot,0.7707999999999999,0.8068890962515307,pair 1
+100,6,Text anchor (PLIP prompts),0.7707999999999999,0.8068890962515307,text only|pair 1|center=False
+100,6,Oral-refined text anchor,0.7968000000000001,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+100,6,"Dual anchor (refined text + DANN), no iteration",0.8676,0.8287151560233539,mean of z-scores
+100,6,"Ensemble: unrefined text + DANN, no iteration",0.8747999999999999,0.8595521052940066,mean of z-scores
+100,6,TACT (full),0.8996000000000001,0.8569994507053421,"dual anchor, frac=0.2,rounds=2,C=0.001"
+100,6,TACT: Phikon-v2 student alone,0.9076,0.8663205641301238,student of the selected TACT run
+100,6,Control: DANN-seeded self-training (Phikon-v2),0.8856,0.7996327405137216,"frac=0.1,rounds=1,C=0.1"
+100,6,Control: logistic regression on the validation labels,1.0,0.9485283944396266,C by 5-fold CV
+100,7,DANN (Phikon-v2),0.7924528301886793,0.8459798060334929,"epochs (1-based) per seed [9, 21, 16]"
+100,7,PLIP zero-shot,0.7647531112003212,0.8068890962515307,pair 1
+100,7,Text anchor (PLIP prompts),0.7647531112003212,0.8068890962515307,text only|pair 1|center=False
+100,7,Oral-refined text anchor,0.788438378161381,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,7,"Dual anchor (refined text + DANN), no iteration",0.8514652749899638,0.8764313680041097,mean of z-scores
+100,7,"Ensemble: unrefined text + DANN, no iteration",0.8438378161380972,0.8745879902548824,mean of z-scores
+100,7,TACT (full),0.8924126856684063,0.9106236228944317,"dual anchor, frac=0.1,rounds=3,C=0.001"
+100,7,TACT: Phikon-v2 student alone,0.9032517061421116,0.9206281669984167,student of the selected TACT run
+100,7,Control: DANN-seeded self-training (Phikon-v2),0.8490566037735848,0.8822799855485514,"frac=0.1,rounds=2,C=0.001"
+100,7,Control: logistic regression on the validation labels,1.0,0.9492395063614406,C by 5-fold CV
+100,8,DANN (Phikon-v2),0.8478084415584415,0.8262372947921632,"epochs (1-based) per seed [9, 9, 7]"
+100,8,PLIP zero-shot,0.8092532467532468,0.8068890962515307,pair 1
+100,8,Text anchor (PLIP prompts),0.8116883116883118,0.806088380307392,text only|pair 1|center=True
+100,8,Oral-refined text anchor,0.8409090909090909,0.8153463608981407,oral-refined|all five pairs|center=True|lam=1.0
+100,8,"Dual anchor (refined text + DANN), no iteration",0.8973214285714286,0.8770555160221142,mean of z-scores
+100,8,"Ensemble: unrefined text + DANN, no iteration",0.880275974025974,0.8765475482194396,mean of z-scores
+100,8,TACT (full),0.9249188311688311,0.9079237316963158,"dual anchor, frac=0.2,rounds=3,C=0.001"
+100,8,TACT: Phikon-v2 student alone,0.9456168831168832,0.9160998587226581,student of the selected TACT run
+100,8,Control: DANN-seeded self-training (Phikon-v2),0.8892045454545454,0.8549367981128673,"frac=0.2,rounds=2,C=0.001"
+100,8,Control: logistic regression on the validation labels,0.9991883116883117,0.9394411765144138,C by 5-fold CV
+100,9,DANN (Phikon-v2),0.8404,0.8872618191830632,"epochs (1-based) per seed [9, 9, 4]"
+100,9,PLIP zero-shot,0.6895999999999999,0.8068890962515307,pair 1
+100,9,Text anchor (PLIP prompts),0.6895999999999999,0.8068890962515307,text only|pair 1|center=False
+100,9,Oral-refined text anchor,0.7396,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+100,9,"Dual anchor (refined text + DANN), no iteration",0.8448,0.8801826163976502,mean of z-scores
+100,9,"Ensemble: unrefined text + DANN, no iteration",0.8176,0.8926520411501273,mean of z-scores
+100,9,TACT (full),0.8956000000000001,0.9130429764992152,"dual anchor, frac=0.1,rounds=2,C=0.001"
+100,9,TACT: Phikon-v2 student alone,0.9272,0.9282097573360067,student of the selected TACT run
+100,9,Control: DANN-seeded self-training (Phikon-v2),0.8764,0.9161222947298104,"frac=0.1,rounds=2,C=0.001"
+100,9,Control: logistic regression on the validation labels,1.0,0.9221982074775337,C by 5-fold CV
+100,10,DANN (Phikon-v2),0.8369565217391304,0.8515179946427794,"epochs (1-based) per seed [9, 9, 8]"
+100,10,PLIP zero-shot,0.785829307568438,0.7722921081927367,all five pairs
+100,10,Text anchor (PLIP prompts),0.7962962962962964,0.78257727489387,text only|all five pairs|center=True
+100,10,Oral-refined text anchor,0.8353462157809984,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,10,"Dual anchor (refined text + DANN), no iteration",0.9013687600644122,0.8873872748147664,mean of z-scores
+100,10,"Ensemble: unrefined text + DANN, no iteration",0.8884863123993558,0.8833122668876606,mean of z-scores
+100,10,TACT (full),0.9247181964573269,0.9149335813684676,"dual anchor, frac=0.2,rounds=2,C=0.001"
+100,10,TACT: Phikon-v2 student alone,0.932769726247987,0.9252761006441579,student of the selected TACT run
+100,10,Control: DANN-seeded self-training (Phikon-v2),0.8735909822866346,0.8903262417449919,"frac=0.1,rounds=3,C=0.001"
+100,10,Control: logistic regression on the validation labels,1.0,0.9491368067512551,C by 5-fold CV
+100,11,DANN (Phikon-v2),0.8641370869033047,0.8773076423400646,"epochs (1-based) per seed [30, 8, 7]"
+100,11,PLIP zero-shot,0.8127294981640146,0.8068890962515307,pair 1
+100,11,Text anchor (PLIP prompts),0.8164014687882496,0.806088380307392,text only|pair 1|center=True
+100,11,Oral-refined text anchor,0.8270093839249286,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,11,"Dual anchor (refined text + DANN), no iteration",0.9024887800897592,0.8941983005617122,mean of z-scores
+100,11,"Ensemble: unrefined text + DANN, no iteration",0.8902488780089759,0.8918593605666958,mean of z-scores
+100,11,TACT (full),0.9375764993880049,0.9176676140991968,"dual anchor, frac=0.1,rounds=3,C=0.001"
+100,11,TACT: Phikon-v2 student alone,0.9322725418196655,0.9255286169796163,student of the selected TACT run
+100,11,Control: DANN-seeded self-training (Phikon-v2),0.9204406364749083,0.9121925483234942,"frac=0.1,rounds=3,C=0.001"
+100,11,Control: logistic regression on the validation labels,1.0,0.9592968828370706,C by 5-fold CV
+100,12,DANN (Phikon-v2),0.8884863123993558,0.8284776603621737,"epochs (1-based) per seed [25, 13, 2]"
+100,12,PLIP zero-shot,0.8490338164251208,0.8068890962515307,pair 1
+100,12,Text anchor (PLIP prompts),0.8490338164251208,0.8068890962515307,text only|pair 1|center=False
+100,12,Oral-refined text anchor,0.8530595813204509,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+100,12,"Dual anchor (refined text + DANN), no iteration",0.9106280193236715,0.8634911271166963,mean of z-scores
+100,12,"Ensemble: unrefined text + DANN, no iteration",0.9094202898550725,0.8611184156056766,mean of z-scores
+100,12,TACT (full),0.9235104669887279,0.8943445621273939,"dual anchor, frac=0.1,rounds=2,C=0.01"
+100,12,TACT: Phikon-v2 student alone,0.9335748792270531,0.9015455703806544,student of the selected TACT run
+100,12,Control: DANN-seeded self-training (Phikon-v2),0.8884863123993558,0.8275451235005941,"frac=0.3,rounds=2,C=0.1"
+100,12,Control: logistic regression on the validation labels,1.0,0.9576415885309091,C by 5-fold CV
+100,13,DANN (Phikon-v2),0.8972300281011641,0.8667715193735046,"epochs (1-based) per seed [9, 18, 4]"
+100,13,PLIP zero-shot,0.7968687274187074,0.8068890962515307,pair 1
+100,13,Text anchor (PLIP prompts),0.8036932958651144,0.78257727489387,text only|all five pairs|center=True
+100,13,Oral-refined text anchor,0.8362103572862304,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,13,"Dual anchor (refined text + DANN), no iteration",0.8996386993175431,0.8879383195511648,mean of z-scores
+100,13,"Ensemble: unrefined text + DANN, no iteration",0.8843837816138097,0.8742574104151536,mean of z-scores
+100,13,TACT (full),0.9241268566840626,0.91536512074027,"dual anchor, frac=0.1,rounds=2,C=0.01"
+100,13,TACT: Phikon-v2 student alone,0.93014853472501,0.9255497029261643,student of the selected TACT run
+100,13,Control: DANN-seeded self-training (Phikon-v2),0.9140907266158169,0.8906111695354005,"frac=0.1,rounds=3,C=0.001"
+100,13,Control: logistic regression on the validation labels,1.0,0.9537365432334257,C by 5-fold CV
+100,14,DANN (Phikon-v2),0.8456565656565657,0.83447848473918,"epochs (1-based) per seed [26, 13, 2]"
+100,14,PLIP zero-shot,0.8161616161616161,0.7623806982695454,pair 4
+100,14,Text anchor (PLIP prompts),0.8169696969696969,0.78257727489387,text only|all five pairs|center=True
+100,14,Oral-refined text anchor,0.8222222222222222,0.7728482131562886,oral-refined|pair 4|center=True|lam=10.0
+100,14,"Dual anchor (refined text + DANN), no iteration",0.871919191919192,0.8445425765162599,mean of z-scores
+100,14,"Ensemble: unrefined text + DANN, no iteration",0.8646464646464647,0.8458186688000424,mean of z-scores
+100,14,TACT (full),0.8872727272727273,0.8565329147625437,"dual anchor, frac=0.3,rounds=2,C=0.01"
+100,14,TACT: Phikon-v2 student alone,0.8868686868686868,0.8577532645440454,student of the selected TACT run
+100,14,Control: DANN-seeded self-training (Phikon-v2),0.8561616161616162,0.8355584132171694,"frac=0.1,rounds=2,C=0.01"
+100,14,Control: logistic regression on the validation labels,1.0,0.9360186278762053,C by 5-fold CV
+100,15,DANN (Phikon-v2),0.8896,0.8366869288762373,"epochs (1-based) per seed [26, 15, 4]"
+100,15,PLIP zero-shot,0.754,0.8068890962515307,pair 1
+100,15,Text anchor (PLIP prompts),0.7555999999999999,0.806088380307392,text only|pair 1|center=True
+100,15,Oral-refined text anchor,0.7595999999999999,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+100,15,"Dual anchor (refined text + DANN), no iteration",0.8879999999999999,0.8650451018746231,mean of z-scores
+100,15,"Ensemble: unrefined text + DANN, no iteration",0.8823999999999999,0.873500896455242,mean of z-scores
+100,15,TACT (full),0.914,0.8947081434485594,"dual anchor, frac=0.1,rounds=2,C=0.001"
+100,15,TACT: Phikon-v2 student alone,0.9284,0.9047343585253542,student of the selected TACT run
+100,15,Control: DANN-seeded self-training (Phikon-v2),0.9004,0.8388730720122026,"frac=0.2,rounds=2,C=0.1"
+100,15,Control: logistic regression on the validation labels,1.0,0.964052076297705,C by 5-fold CV
+100,16,DANN (Phikon-v2),0.8639455782312925,0.8293017523556632,"epochs (1-based) per seed [26, 15, 2]"
+100,16,PLIP zero-shot,0.8515406162464987,0.8068890962515307,pair 1
+100,16,Text anchor (PLIP prompts),0.8515406162464987,0.8068890962515307,text only|pair 1|center=False
+100,16,Oral-refined text anchor,0.8595438175270108,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,16,"Dual anchor (refined text + DANN), no iteration",0.9119647859143657,0.8761804317395808,mean of z-scores
+100,16,"Ensemble: unrefined text + DANN, no iteration",0.9111644657863145,0.8664061879737781,mean of z-scores
+100,16,TACT (full),0.938375350140056,0.9018917859222699,"dual anchor, frac=0.1,rounds=3,C=0.01"
+100,16,TACT: Phikon-v2 student alone,0.9443777511004402,0.9099341719449786,student of the selected TACT run
+100,16,Control: DANN-seeded self-training (Phikon-v2),0.8851540616246498,0.8347680177363161,"frac=0.2,rounds=1,C=0.01"
+100,16,Control: logistic regression on the validation labels,1.0,0.9437662106651968,C by 5-fold CV
+100,17,DANN (Phikon-v2),0.8816425120772946,0.8564434557467284,"epochs (1-based) per seed [9, 9, 16]"
+100,17,PLIP zero-shot,0.8470209339774557,0.7623806982695454,pair 4
+100,17,Text anchor (PLIP prompts),0.8490338164251208,0.78257727489387,text only|all five pairs|center=True
+100,17,Oral-refined text anchor,0.8607085346215781,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,17,"Dual anchor (refined text + DANN), no iteration",0.9001610305958132,0.8828781874018324,mean of z-scores
+100,17,"Ensemble: unrefined text + DANN, no iteration",0.9037842190016103,0.8690450164307876,mean of z-scores
+100,17,TACT (full),0.9537037037037037,0.9112573013402572,"dual anchor, frac=0.1,rounds=3,C=0.001"
+100,17,TACT: Phikon-v2 student alone,0.9597423510466988,0.9191492206085132,student of the selected TACT run
+100,17,Control: DANN-seeded self-training (Phikon-v2),0.9206924315619968,0.882797158764457,"frac=0.1,rounds=3,C=0.001"
+100,17,Control: logistic regression on the validation labels,1.0,0.951427269570131,C by 5-fold CV
+100,18,DANN (Phikon-v2),0.8807378807378807,0.7755709503799625,"epochs (1-based) per seed [8, 15, 8]"
+100,18,PLIP zero-shot,0.74002574002574,0.8068890962515307,pair 1
+100,18,Text anchor (PLIP prompts),0.74002574002574,0.8068890962515307,text only|pair 1|center=False
+100,18,Oral-refined text anchor,0.7696267696267696,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,18,"Dual anchor (refined text + DANN), no iteration",0.8717288717288717,0.8700535167023647,mean of z-scores
+100,18,"Ensemble: unrefined text + DANN, no iteration",0.8554268554268554,0.8595521052940066,mean of z-scores
+100,18,TACT (full),0.9034749034749033,0.8987069029528736,"dual anchor, frac=0.1,rounds=3,C=0.001"
+100,18,TACT: Phikon-v2 student alone,0.9227799227799227,0.9067768102110103,student of the selected TACT run
+100,18,Control: DANN-seeded self-training (Phikon-v2),0.8897468897468898,0.7996327405137216,"frac=0.1,rounds=1,C=0.1"
+100,18,Control: logistic regression on the validation labels,1.0,0.9468189727036846,C by 5-fold CV
+100,19,DANN (Phikon-v2),0.8663187474909675,0.83447848473918,"epochs (1-based) per seed [26, 13, 2]"
+100,19,PLIP zero-shot,0.7896427137695704,0.8068890962515307,pair 1
+100,19,Text anchor (PLIP prompts),0.7896427137695704,0.8068890962515307,text only|pair 1|center=False
+100,19,Oral-refined text anchor,0.7976716178241671,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+100,19,"Dual anchor (refined text + DANN), no iteration",0.8807707747892413,0.8727699486429945,mean of z-scores
+100,19,"Ensemble: unrefined text + DANN, no iteration",0.8803693295865115,0.8638711291749885,mean of z-scores
+100,19,TACT (full),0.9164993978321959,0.8977227087723967,"dual anchor, frac=0.1,rounds=2,C=0.01"
+100,19,TACT: Phikon-v2 student alone,0.9329586511441188,0.9062126948878735,student of the selected TACT run
+100,19,Control: DANN-seeded self-training (Phikon-v2),0.8835808912083501,0.8401631149222288,"frac=0.1,rounds=1,C=0.01"
+100,19,Control: logistic regression on the validation labels,1.0,0.956466420777629,C by 5-fold CV
+200,0,DANN (Phikon-v2),0.8191276510604242,0.8515179946427794,"epochs (1-based) per seed [9, 9, 8]"
+200,0,PLIP zero-shot,0.771608643457383,0.8068890962515307,pair 1
+200,0,Text anchor (PLIP prompts),0.771608643457383,0.8068890962515307,text only|pair 1|center=False
+200,0,Oral-refined text anchor,0.7851140456182473,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+200,0,"Dual anchor (refined text + DANN), no iteration",0.8442376950780313,0.8648336473824311,mean of z-scores
+200,0,"Ensemble: unrefined text + DANN, no iteration",0.8443377350940375,0.8828515962081539,mean of z-scores
+200,0,TACT (full),0.8858543417366946,0.9062633171603074,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,0,TACT: Phikon-v2 student alone,0.9057623049219687,0.9214563191741677,student of the selected TACT run
+200,0,Control: DANN-seeded self-training (Phikon-v2),0.8613445378151261,0.8896521914868758,"frac=0.1,rounds=2,C=0.001"
+200,0,Control: logistic regression on the validation labels,1.0,0.9564242038825123,C by 5-fold CV
+200,1,DANN (Phikon-v2),0.8481633470123111,0.8515386955720443,"epochs (1-based) per seed [26, 13, 8]"
+200,1,PLIP zero-shot,0.7512761485336803,0.8068890962515307,pair 1
+200,1,Text anchor (PLIP prompts),0.7517765989390451,0.806088380307392,text only|pair 1|center=True
+200,1,Oral-refined text anchor,0.7634871384245823,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,1,"Dual anchor (refined text + DANN), no iteration",0.8535682113902512,0.8848710468612935,mean of z-scores
+200,1,"Ensemble: unrefined text + DANN, no iteration",0.8444600140126113,0.8755972205592308,mean of z-scores
+200,1,TACT (full),0.8867981183064759,0.9107126418904945,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,1,TACT: Phikon-v2 student alone,0.903613251926734,0.918766753439562,student of the selected TACT run
+200,1,Control: DANN-seeded self-training (Phikon-v2),0.8683815433890503,0.8652455708736764,"frac=0.1,rounds=1,C=0.01"
+200,1,Control: logistic regression on the validation labels,0.9996997297567811,0.9638120755240704,C by 5-fold CV
+200,2,DANN (Phikon-v2),0.8377637987012987,0.8331523252078786,"epochs (1-based) per seed [26, 15, 8]"
+200,2,PLIP zero-shot,0.7901785714285714,0.8068890962515307,pair 1
+200,2,Text anchor (PLIP prompts),0.7901785714285714,0.8068890962515307,text only|pair 1|center=False
+200,2,Oral-refined text anchor,0.8100649350649352,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,2,"Dual anchor (refined text + DANN), no iteration",0.8791599025974026,0.8834609685628787,mean of z-scores
+200,2,"Ensemble: unrefined text + DANN, no iteration",0.8711444805194806,0.8739996638449099,mean of z-scores
+200,2,TACT (full),0.9004667207792209,0.9075183734997865,"dual anchor, frac=0.1,rounds=2,C=0.001"
+200,2,TACT: Phikon-v2 student alone,0.9029017857142857,0.9147402726908411,student of the selected TACT run
+200,2,Control: DANN-seeded self-training (Phikon-v2),0.8495332792207791,0.8459402392573403,"frac=0.1,rounds=3,C=0.001"
+200,2,Control: logistic regression on the validation labels,0.9996956168831168,0.962723541659785,C by 5-fold CV
+200,3,DANN (Phikon-v2),0.8944243156199678,0.8564434557467284,"epochs (1-based) per seed [9, 9, 16]"
+200,3,PLIP zero-shot,0.78743961352657,0.8068890962515307,pair 1
+200,3,Text anchor (PLIP prompts),0.7927737520128825,0.806088380307392,text only|pair 1|center=True
+200,3,Oral-refined text anchor,0.7999194847020934,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,3,"Dual anchor (refined text + DANN), no iteration",0.8981481481481483,0.8828781874018324,mean of z-scores
+200,3,"Ensemble: unrefined text + DANN, no iteration",0.8928140096618358,0.8819591011440503,mean of z-scores
+200,3,TACT (full),0.9233091787439613,0.9112573013402572,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,3,TACT: Phikon-v2 student alone,0.9348832528180354,0.9191492206085132,student of the selected TACT run
+200,3,Control: DANN-seeded self-training (Phikon-v2),0.9142512077294686,0.8830353994590817,"frac=0.2,rounds=2,C=0.001"
+200,3,Control: logistic regression on the validation labels,1.0,0.9585182678850453,C by 5-fold CV
+200,4,DANN (Phikon-v2),0.8249299719887955,0.8331523252078786,"epochs (1-based) per seed [26, 15, 8]"
+200,4,PLIP zero-shot,0.7310924369747899,0.8068890962515307,pair 1
+200,4,Text anchor (PLIP prompts),0.7321928771508603,0.806088380307392,text only|pair 1|center=True
+200,4,Oral-refined text anchor,0.7919167667066828,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+200,4,"Dual anchor (refined text + DANN), no iteration",0.8587434973989596,0.8601082502593542,mean of z-scores
+200,4,"Ensemble: unrefined text + DANN, no iteration",0.8356342537014806,0.8733702205892022,mean of z-scores
+200,4,TACT (full),0.8865546218487396,0.8932583583677073,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,4,TACT: Phikon-v2 student alone,0.8981592637054823,0.9044663514945186,student of the selected TACT run
+200,4,Control: DANN-seeded self-training (Phikon-v2),0.8386354541816726,0.8411291532876911,"frac=0.1,rounds=2,C=0.1"
+200,4,Control: logistic regression on the validation labels,1.0,0.9494966329038509,C by 5-fold CV
+200,5,DANN (Phikon-v2),0.8550695626063457,0.8588391582898156,"epochs (1-based) per seed [9, 8, 16]"
+200,5,PLIP zero-shot,0.7888099289360424,0.8068890962515307,pair 1
+200,5,Text anchor (PLIP prompts),0.7888099289360424,0.8068890962515307,text only|pair 1|center=False
+200,5,Oral-refined text anchor,0.7933139825843258,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+200,5,"Dual anchor (refined text + DANN), no iteration",0.8813932539285356,0.8824876648712761,mean of z-scores
+200,5,"Ensemble: unrefined text + DANN, no iteration",0.8830947853067761,0.8830156535726889,mean of z-scores
+200,5,TACT (full),0.9151236112501252,0.9107404531389415,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,5,TACT: Phikon-v2 student alone,0.9247322590331298,0.9187799890337078,student of the selected TACT run
+200,5,Control: DANN-seeded self-training (Phikon-v2),0.8928035231708538,0.8861638648958952,"frac=0.2,rounds=2,C=0.001"
+200,5,Control: logistic regression on the validation labels,1.0,0.9709226647184193,C by 5-fold CV
+200,6,DANN (Phikon-v2),0.8371717171717171,0.858565260994566,"epochs (1-based) per seed [9, 9, 17]"
+200,6,PLIP zero-shot,0.7641414141414141,0.8068890962515307,pair 1
+200,6,Text anchor (PLIP prompts),0.7641414141414141,0.8068890962515307,text only|pair 1|center=False
+200,6,Oral-refined text anchor,0.7965656565656566,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,6,"Dual anchor (refined text + DANN), no iteration",0.8645454545454545,0.8842811053788204,mean of z-scores
+200,6,"Ensemble: unrefined text + DANN, no iteration",0.8495959595959597,0.88315636488922,mean of z-scores
+200,6,TACT (full),0.8928282828282829,0.9134609302611595,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,6,TACT: Phikon-v2 student alone,0.9004040404040404,0.9215903801921669,student of the selected TACT run
+200,6,Control: DANN-seeded self-training (Phikon-v2),0.8706060606060606,0.8921217773465852,"frac=0.1,rounds=3,C=0.001"
+200,6,Control: logistic regression on the validation labels,1.0,0.9582407054252665,C by 5-fold CV
+200,7,DANN (Phikon-v2),0.8482828282828283,0.8395791137064144,"epochs (1-based) per seed [9, 15, 4]"
+200,7,PLIP zero-shot,0.8017171717171717,0.8068890962515307,pair 1
+200,7,Text anchor (PLIP prompts),0.804040404040404,0.806088380307392,text only|pair 1|center=True
+200,7,Oral-refined text anchor,0.8395959595959596,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+200,7,"Dual anchor (refined text + DANN), no iteration",0.9030303030303031,0.8619595233630037,mean of z-scores
+200,7,"Ensemble: unrefined text + DANN, no iteration",0.8847474747474748,0.8768095199793519,mean of z-scores
+200,7,TACT (full),0.9208080808080809,0.89477731655374,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,7,TACT: Phikon-v2 student alone,0.9148484848484849,0.9051948141952093,student of the selected TACT run
+200,7,Control: DANN-seeded self-training (Phikon-v2),0.8658585858585859,0.8516477504675185,"frac=0.1,rounds=2,C=0.01"
+200,7,Control: logistic regression on the validation labels,1.0,0.9616265074139178,C by 5-fold CV
+200,8,DANN (Phikon-v2),0.8318181818181819,0.8833890103326738,"epochs (1-based) per seed [26, 8, 8]"
+200,8,PLIP zero-shot,0.6693939393939394,0.8068890962515307,pair 1
+200,8,Text anchor (PLIP prompts),0.6693939393939394,0.8068890962515307,text only|pair 1|center=False
+200,8,Oral-refined text anchor,0.6794949494949495,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+200,8,"Dual anchor (refined text + DANN), no iteration",0.8071717171717172,0.8916898579577237,mean of z-scores
+200,8,"Ensemble: unrefined text + DANN, no iteration",0.8021212121212121,0.8928768862434235,mean of z-scores
+200,8,TACT (full),0.8483838383838384,0.9170926182876349,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,8,TACT: Phikon-v2 student alone,0.8760606060606061,0.9262958614212192,student of the selected TACT run
+200,8,Control: DANN-seeded self-training (Phikon-v2),0.8661616161616161,0.9162642111004364,"frac=0.1,rounds=2,C=0.001"
+200,8,Control: logistic regression on the validation labels,1.0,0.9513809374902839,C by 5-fold CV
+200,9,DANN (Phikon-v2),0.8902255639097744,0.8916537363362241,"epochs (1-based) per seed [30, 9, 17]"
+200,9,PLIP zero-shot,0.8054135338345865,0.8068890962515307,pair 1
+200,9,Text anchor (PLIP prompts),0.8054135338345865,0.8068890962515307,text only|pair 1|center=False
+200,9,Oral-refined text anchor,0.803107769423559,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+200,9,"Dual anchor (refined text + DANN), no iteration",0.8936340852130327,0.893332381690614,mean of z-scores
+200,9,"Ensemble: unrefined text + DANN, no iteration",0.8928320802005013,0.8932573383219173,mean of z-scores
+200,9,TACT (full),0.9242105263157895,0.9189056596750629,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,9,TACT: Phikon-v2 student alone,0.934937343358396,0.9265975749651401,student of the selected TACT run
+200,9,Control: DANN-seeded self-training (Phikon-v2),0.9226065162907268,0.9206453827712326,"frac=0.1,rounds=2,C=0.001"
+200,9,Control: logistic regression on the validation labels,1.0,0.9571374108983753,C by 5-fold CV
+200,10,DANN (Phikon-v2),0.8184365929336402,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+200,10,PLIP zero-shot,0.8185366830147133,0.8068890962515307,pair 1
+200,10,Text anchor (PLIP prompts),0.8185366830147133,0.8068890962515307,text only|pair 1|center=False
+200,10,Oral-refined text anchor,0.8196376739065158,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+200,10,"Dual anchor (refined text + DANN), no iteration",0.866279651686518,0.8806194610076048,mean of z-scores
+200,10,"Ensemble: unrefined text + DANN, no iteration",0.8683815433890502,0.8827321658469249,mean of z-scores
+200,10,TACT (full),0.9091182063857471,0.910919026155084,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,10,TACT: Phikon-v2 student alone,0.9172255029526574,0.9205070415610956,student of the selected TACT run
+200,10,Control: DANN-seeded self-training (Phikon-v2),0.886197577820038,0.8916795774962337,"frac=0.1,rounds=2,C=0.001"
+200,10,Control: logistic regression on the validation labels,1.0,0.9647299117257373,C by 5-fold CV
+200,11,DANN (Phikon-v2),0.8539845241684253,0.8833636591946612,"epochs (1-based) per seed [9, 8, 4]"
+200,11,PLIP zero-shot,0.7726861621947544,0.8068890962515307,pair 1
+200,11,Text anchor (PLIP prompts),0.7726861621947544,0.8068890962515307,text only|pair 1|center=False
+200,11,Oral-refined text anchor,0.792483167520852,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,11,"Dual anchor (refined text + DANN), no iteration",0.8715706964124209,0.8944443716078414,mean of z-scores
+200,11,"Ensemble: unrefined text + DANN, no iteration",0.8647372123404683,0.8914861538134446,mean of z-scores
+200,11,TACT (full),0.9006130037182193,0.9177384922809184,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,11,TACT: Phikon-v2 student alone,0.9064415636619435,0.9260599458309683,student of the selected TACT run
+200,11,Control: DANN-seeded self-training (Phikon-v2),0.8930760727565068,0.9152843671152397,"frac=0.1,rounds=2,C=0.001"
+200,11,Control: logistic regression on the validation labels,1.0,0.9622255393044594,C by 5-fold CV
+200,12,DANN (Phikon-v2),0.8278985507246377,0.8594427053830447,"epochs (1-based) per seed [9, 13, 4]"
+200,12,PLIP zero-shot,0.8079710144927537,0.8068890962515307,pair 1
+200,12,Text anchor (PLIP prompts),0.8079710144927537,0.8068890962515307,text only|pair 1|center=False
+200,12,Oral-refined text anchor,0.816928341384863,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,12,"Dual anchor (refined text + DANN), no iteration",0.8686594202898551,0.8857269102810025,mean of z-scores
+200,12,"Ensemble: unrefined text + DANN, no iteration",0.8700684380032208,0.8784718396008796,mean of z-scores
+200,12,TACT (full),0.8929146537842189,0.9090002300203256,"dual anchor, frac=0.1,rounds=3,C=0.1"
+200,12,TACT: Phikon-v2 student alone,0.8951288244766505,0.9161985081510308,student of the selected TACT run
+200,12,Control: DANN-seeded self-training (Phikon-v2),0.857085346215781,0.876761017802089,"frac=0.1,rounds=2,C=0.1"
+200,12,Control: logistic regression on the validation labels,0.999597423510467,0.9580113601299562,C by 5-fold CV
+200,13,DANN (Phikon-v2),0.8444399839421919,0.8641373361250186,"epochs (1-based) per seed [30, 21, 4]"
+200,13,PLIP zero-shot,0.7037334403853874,0.8068890962515307,pair 1
+200,13,Text anchor (PLIP prompts),0.7037334403853874,0.8068890962515307,text only|pair 1|center=False
+200,13,Oral-refined text anchor,0.7147731834604575,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+200,13,"Dual anchor (refined text + DANN), no iteration",0.8305901244480128,0.8729251456097864,mean of z-scores
+200,13,"Ensemble: unrefined text + DANN, no iteration",0.8358089120835006,0.8797671077454667,mean of z-scores
+200,13,TACT (full),0.8828783621035728,0.9104686109359448,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,13,TACT: Phikon-v2 student alone,0.9015455640305099,0.9239410857153377,student of the selected TACT run
+200,13,Control: DANN-seeded self-training (Phikon-v2),0.8608992372541148,0.8849035433200595,"frac=0.1,rounds=2,C=0.001"
+200,13,Control: logistic regression on the validation labels,1.0,0.9640646168606508,C by 5-fold CV
+200,14,DANN (Phikon-v2),0.8490737928940176,0.8844725339720501,"epochs (1-based) per seed [26, 8, 2]"
+200,14,PLIP zero-shot,0.7696123089381517,0.7623806982695454,pair 4
+200,14,Text anchor (PLIP prompts),0.7696123089381517,0.7623806982695454,text only|pair 4|center=False
+200,14,Oral-refined text anchor,0.7739649762121671,0.7714877570854155,oral-refined|pair 4|center=False|lam=10.0
+200,14,"Dual anchor (refined text + DANN), no iteration",0.857273003340419,0.867163626975215,mean of z-scores
+200,14,"Ensemble: unrefined text + DANN, no iteration",0.8556534062152039,0.8631986239862308,mean of z-scores
+200,14,TACT (full),0.8740763235145258,0.8830535852754429,"dual anchor, frac=0.3,rounds=2,C=0.001"
+200,14,TACT: Phikon-v2 student alone,0.8806559368357121,0.889197216063029,student of the selected TACT run
+200,14,Control: DANN-seeded self-training (Phikon-v2),0.8816681850389716,0.9096130125281324,"frac=0.1,rounds=2,C=0.01"
+200,14,Control: logistic regression on the validation labels,1.0,0.9654518291326097,C by 5-fold CV
+200,15,DANN (Phikon-v2),0.8664191087916501,0.8463452174368107,"epochs (1-based) per seed [9, 21, 17]"
+200,15,PLIP zero-shot,0.8073063026896827,0.8068890962515307,pair 1
+200,15,Text anchor (PLIP prompts),0.8073063026896827,0.8068890962515307,text only|pair 1|center=False
+200,15,Oral-refined text anchor,0.8137294259333601,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+200,15,"Dual anchor (refined text + DANN), no iteration",0.8816740264953833,0.8738044950837842,mean of z-scores
+200,15,"Ensemble: unrefined text + DANN, no iteration",0.881372942593336,0.8744634546644798,mean of z-scores
+200,15,TACT (full),0.9061621838619028,0.9113188391026873,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,15,TACT: Phikon-v2 student alone,0.9173022882376556,0.9215100015839711,student of the selected TACT run
+200,15,Control: DANN-seeded self-training (Phikon-v2),0.8909072661581694,0.8881592194673619,"frac=0.1,rounds=3,C=0.001"
+200,15,Control: logistic regression on the validation labels,1.0,0.9566226827922306,C by 5-fold CV
+200,16,DANN (Phikon-v2),0.8465846584658465,0.8509168676581892,"epochs (1-based) per seed [26, 13, 4]"
+200,16,PLIP zero-shot,0.7843784378437844,0.8068890962515307,pair 1
+200,16,Text anchor (PLIP prompts),0.7843784378437844,0.8068890962515307,text only|pair 1|center=False
+200,16,Oral-refined text anchor,0.7972797279727972,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,16,"Dual anchor (refined text + DANN), no iteration",0.8923892389238924,0.8822915610681763,mean of z-scores
+200,16,"Ensemble: unrefined text + DANN, no iteration",0.887988798879888,0.8746751191660993,mean of z-scores
+200,16,TACT (full),0.9301930193019302,0.9056627251997341,"dual anchor, frac=0.2,rounds=3,C=0.001"
+200,16,TACT: Phikon-v2 student alone,0.9362936293629363,0.9123825468525282,student of the selected TACT run
+200,16,Control: DANN-seeded self-training (Phikon-v2),0.8599859985998599,0.8575112986821978,"frac=0.1,rounds=1,C=0.1"
+200,16,Control: logistic regression on the validation labels,0.9998999899989999,0.9596992809007197,C by 5-fold CV
+200,17,DANN (Phikon-v2),0.8613533834586466,0.8833636591946612,"epochs (1-based) per seed [9, 8, 4]"
+200,17,PLIP zero-shot,0.7772431077694235,0.8068890962515307,pair 1
+200,17,Text anchor (PLIP prompts),0.7772431077694235,0.8068890962515307,text only|pair 1|center=False
+200,17,Oral-refined text anchor,0.7828571428571429,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,17,"Dual anchor (refined text + DANN), no iteration",0.8682706766917294,0.8944443716078414,mean of z-scores
+200,17,"Ensemble: unrefined text + DANN, no iteration",0.8696741854636592,0.8914861538134446,mean of z-scores
+200,17,TACT (full),0.9105764411027568,0.9177384922809184,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,17,TACT: Phikon-v2 student alone,0.9281203007518797,0.9260599458309683,student of the selected TACT run
+200,17,Control: DANN-seeded self-training (Phikon-v2),0.9071679197994988,0.9152843671152397,"frac=0.1,rounds=2,C=0.001"
+200,17,Control: logistic regression on the validation labels,1.0,0.961952362041532,C by 5-fold CV
+200,18,DANN (Phikon-v2),0.8515288220551379,0.8697678288778384,"epochs (1-based) per seed [9, 21, 4]"
+200,18,PLIP zero-shot,0.8441102756892231,0.8068890962515307,pair 1
+200,18,Text anchor (PLIP prompts),0.8441102756892231,0.8068890962515307,text only|pair 1|center=False
+200,18,Oral-refined text anchor,0.8449122807017544,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+200,18,"Dual anchor (refined text + DANN), no iteration",0.9037593984962407,0.8813682846222968,mean of z-scores
+200,18,"Ensemble: unrefined text + DANN, no iteration",0.9011528822055138,0.8821190883258749,mean of z-scores
+200,18,TACT (full),0.9293233082706767,0.9121933033573877,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,18,TACT: Phikon-v2 student alone,0.9385463659147869,0.9209419010819395,student of the selected TACT run
+200,18,Control: DANN-seeded self-training (Phikon-v2),0.8855137844611528,0.8992898891231227,"frac=0.1,rounds=3,C=0.001"
+200,18,Control: logistic regression on the validation labels,1.0,0.9547162672132352,C by 5-fold CV
+200,19,DANN (Phikon-v2),0.9002601040416166,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+200,19,PLIP zero-shot,0.7943177270908364,0.8068890962515307,pair 1
+200,19,Text anchor (PLIP prompts),0.7943177270908364,0.8068890962515307,text only|pair 1|center=False
+200,19,Oral-refined text anchor,0.8015206082432973,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+200,19,"Dual anchor (refined text + DANN), no iteration",0.8967587034813925,0.8867468160645732,mean of z-scores
+200,19,"Ensemble: unrefined text + DANN, no iteration",0.8964585834333733,0.8827321658469249,mean of z-scores
+200,19,TACT (full),0.930172068827531,0.9160105297126788,"dual anchor, frac=0.1,rounds=3,C=0.001"
+200,19,TACT: Phikon-v2 student alone,0.9533813525410164,0.9262424640242101,student of the selected TACT run
+200,19,Control: DANN-seeded self-training (Phikon-v2),0.9328731492597038,0.8916795774962337,"frac=0.1,rounds=2,C=0.001"
+200,19,Control: logistic regression on the validation labels,1.0,0.9553502856743238,C by 5-fold CV
+500,0,DANN (Phikon-v2),0.8362068965517243,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+500,0,PLIP zero-shot,0.7682707153885744,0.8068890962515307,pair 1
+500,0,Text anchor (PLIP prompts),0.7682707153885744,0.8068890962515307,text only|pair 1|center=False
+500,0,Oral-refined text anchor,0.7702811374163664,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+500,0,"Dual anchor (refined text + DANN), no iteration",0.8529657745753989,0.8806194610076048,mean of z-scores
+500,0,"Ensemble: unrefined text + DANN, no iteration",0.853979027277406,0.8827321658469249,mean of z-scores
+500,0,TACT (full),0.8912763767370047,0.910919026155084,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,0,TACT: Phikon-v2 student alone,0.9049472465259908,0.9205070415610956,student of the selected TACT run
+500,0,Control: DANN-seeded self-training (Phikon-v2),0.8833794390118375,0.8916795774962337,"frac=0.1,rounds=2,C=0.001"
+500,0,Control: logistic regression on the validation labels,1.0,0.9641379401521334,C by 5-fold CV
+500,1,DANN (Phikon-v2),0.8055716213610952,0.8366869288762373,"epochs (1-based) per seed [26, 15, 4]"
+500,1,PLIP zero-shot,0.7724599961442067,0.8068890962515307,pair 1
+500,1,Text anchor (PLIP prompts),0.7724599961442067,0.8068890962515307,text only|pair 1|center=False
+500,1,Oral-refined text anchor,0.7990167727009834,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+500,1,"Dual anchor (refined text + DANN), no iteration",0.8588779641411219,0.8650451018746231,mean of z-scores
+500,1,"Ensemble: unrefined text + DANN, no iteration",0.8593117408906883,0.8743073526570609,mean of z-scores
+500,1,TACT (full),0.8858524516419253,0.897721788731096,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,1,TACT: Phikon-v2 student alone,0.8918289313026155,0.9078771596056946,student of the selected TACT run
+500,1,Control: DANN-seeded self-training (Phikon-v2),0.8141186299081036,0.8432764746809484,"frac=0.2,rounds=1,C=0.001"
+500,1,Control: logistic regression on the validation labels,0.9987147355568409,0.9633441845204432,C by 5-fold CV
+500,2,DANN (Phikon-v2),0.8155590480466997,0.8588391582898156,"epochs (1-based) per seed [9, 8, 16]"
+500,2,PLIP zero-shot,0.7637917762524857,0.8068890962515307,pair 1
+500,2,Text anchor (PLIP prompts),0.7637917762524857,0.8068890962515307,text only|pair 1|center=False
+500,2,Oral-refined text anchor,0.7907017768939637,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,2,"Dual anchor (refined text + DANN), no iteration",0.8553146449419462,0.8836270960203404,mean of z-scores
+500,2,"Ensemble: unrefined text + DANN, no iteration",0.8463339534286998,0.8830156535726889,mean of z-scores
+500,2,TACT (full),0.8796587337224966,0.9113492304669556,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,2,TACT: Phikon-v2 student alone,0.88294630829431,0.9194199927634753,student of the selected TACT run
+500,2,Control: DANN-seeded self-training (Phikon-v2),0.8417313490281609,0.8861638648958952,"frac=0.2,rounds=2,C=0.001"
+500,2,Control: logistic regression on the validation labels,1.0,0.967432278034961,C by 5-fold CV
+500,3,DANN (Phikon-v2),0.8659179168210897,0.8833890103326738,"epochs (1-based) per seed [26, 8, 8]"
+500,3,PLIP zero-shot,0.7802574968981131,0.8068890962515307,pair 1
+500,3,Text anchor (PLIP prompts),0.7802574968981131,0.8068890962515307,text only|pair 1|center=False
+500,3,Oral-refined text anchor,0.79772474580641,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+500,3,"Dual anchor (refined text + DANN), no iteration",0.8866240190786188,0.8805480578023146,mean of z-scores
+500,3,"Ensemble: unrefined text + DANN, no iteration",0.874232585120611,0.8928768862434235,mean of z-scores
+500,3,TACT (full),0.9153225156705715,0.9156074066164831,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,3,TACT: Phikon-v2 student alone,0.9290836139802446,0.9297116047539374,student of the selected TACT run
+500,3,Control: DANN-seeded self-training (Phikon-v2),0.9065727775181682,0.9162642111004364,"frac=0.1,rounds=2,C=0.001"
+500,3,Control: logistic regression on the validation labels,0.9995004753540986,0.9629020546732343,C by 5-fold CV
+500,4,DANN (Phikon-v2),0.8191857115421547,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+500,4,PLIP zero-shot,0.749263811535753,0.8068890962515307,pair 1
+500,4,Text anchor (PLIP prompts),0.749263811535753,0.8068890962515307,text only|pair 1|center=False
+500,4,Oral-refined text anchor,0.7798956532872414,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+500,4,"Dual anchor (refined text + DANN), no iteration",0.8442801357147429,0.8655366539403954,mean of z-scores
+500,4,"Ensemble: unrefined text + DANN, no iteration",0.8397349721528712,0.8827321658469249,mean of z-scores
+500,4,TACT (full),0.8908520581268804,0.9076678152082247,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,4,TACT: Phikon-v2 student alone,0.9098969336150055,0.9234156121268283,student of the selected TACT run
+500,4,Control: DANN-seeded self-training (Phikon-v2),0.8700467319633826,0.8916795774962337,"frac=0.1,rounds=2,C=0.001"
+500,4,Control: logistic regression on the validation labels,0.9991997951475577,0.9549043356556275,C by 5-fold CV
+500,5,DANN (Phikon-v2),0.8452897217199277,0.8526166089595762,"epochs (1-based) per seed [9, 15, 17]"
+500,5,PLIP zero-shot,0.7893296634715399,0.8068890962515307,pair 1
+500,5,Text anchor (PLIP prompts),0.7893296634715399,0.8068890962515307,text only|pair 1|center=False
+500,5,Oral-refined text anchor,0.7991390760269478,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,5,"Dual anchor (refined text + DANN), no iteration",0.8800147221199852,0.887136213544626,mean of z-scores
+500,5,"Ensemble: unrefined text + DANN, no iteration",0.8774223488182298,0.8823429183736058,mean of z-scores
+500,5,TACT (full),0.909554975916532,0.9203060675393719,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,5,TACT: Phikon-v2 student alone,0.9149637547806884,0.930053385096457,student of the selected TACT run
+500,5,Control: DANN-seeded self-training (Phikon-v2),0.885503512505801,0.8919889913858232,"frac=0.1,rounds=3,C=0.001"
+500,5,Control: logistic regression on the validation labels,0.9982877534364949,0.9661809218615823,C by 5-fold CV
+500,6,DANN (Phikon-v2),0.8602435576119787,0.8872618191830632,"epochs (1-based) per seed [9, 9, 4]"
+500,6,PLIP zero-shot,0.7990810359231412,0.8068890962515307,pair 1
+500,6,Text anchor (PLIP prompts),0.7990810359231412,0.8068890962515307,text only|pair 1|center=False
+500,6,Oral-refined text anchor,0.818070818070818,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,6,"Dual anchor (refined text + DANN), no iteration",0.8886479018057964,0.8959581395608849,mean of z-scores
+500,6,"Ensemble: unrefined text + DANN, no iteration",0.8790887475098002,0.8926520411501273,mean of z-scores
+500,6,TACT (full),0.9238159501317397,0.9188593725972359,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,6,TACT: Phikon-v2 student alone,0.9324111560953666,0.9273532038853225,student of the selected TACT run
+500,6,Control: DANN-seeded self-training (Phikon-v2),0.9048261679840628,0.9161222947298104,"frac=0.1,rounds=2,C=0.001"
+500,6,Control: logistic regression on the validation labels,0.9993573677784204,0.9635424184191629,C by 5-fold CV
+500,7,DANN (Phikon-v2),0.8255312968969357,0.8564434557467284,"epochs (1-based) per seed [9, 9, 16]"
+500,7,PLIP zero-shot,0.7933872295105775,0.8068890962515307,pair 1
+500,7,Text anchor (PLIP prompts),0.7933872295105775,0.8068890962515307,text only|pair 1|center=False
+500,7,Oral-refined text anchor,0.7996320859756982,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,7,"Dual anchor (refined text + DANN), no iteration",0.8634361233480177,0.8828781874018324,mean of z-scores
+500,7,"Ensemble: unrefined text + DANN, no iteration",0.8634038501879912,0.8822692950686556,mean of z-scores
+500,7,TACT (full),0.8985977311968502,0.9112573013402572,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,7,TACT: Phikon-v2 student alone,0.9119749560278194,0.9191492206085132,student of the selected TACT run
+500,7,Control: DANN-seeded self-training (Phikon-v2),0.8668893514708493,0.882797158764457,"frac=0.1,rounds=3,C=0.001"
+500,7,Control: logistic regression on the validation labels,0.9980797469784254,0.9658329762423035,C by 5-fold CV
+500,8,DANN (Phikon-v2),0.8259017233647254,0.8602339359013828,"epochs (1-based) per seed [9, 8, 17]"
+500,8,PLIP zero-shot,0.7782849638029342,0.8068890962515307,pair 1
+500,8,Text anchor (PLIP prompts),0.7782849638029342,0.8068890962515307,text only|pair 1|center=False
+500,8,Oral-refined text anchor,0.801941187776283,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,8,"Dual anchor (refined text + DANN), no iteration",0.8710039080017938,0.8847306855604747,mean of z-scores
+500,8,"Ensemble: unrefined text + DANN, no iteration",0.8592799026202831,0.8836526471673313,mean of z-scores
+500,8,TACT (full),0.9145364853610098,0.9129830238079387,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,8,TACT: Phikon-v2 student alone,0.9218880133256455,0.9212620104516492,student of the selected TACT run
+500,8,Control: DANN-seeded self-training (Phikon-v2),0.8809981420975078,0.8915214353972349,"frac=0.1,rounds=3,C=0.001"
+500,8,Control: logistic regression on the validation labels,0.9988788519443911,0.9672332190992055,C by 5-fold CV
+500,9,DANN (Phikon-v2),0.8594357587492599,0.8730894079835244,"epochs (1-based) per seed [26, 13, 16]"
+500,9,PLIP zero-shot,0.7880334768206623,0.8068890962515307,pair 1
+500,9,Text anchor (PLIP prompts),0.7880334768206623,0.8068890962515307,text only|pair 1|center=False
+500,9,Oral-refined text anchor,0.7960826358995694,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,9,"Dual anchor (refined text + DANN), no iteration",0.8724456321710325,0.8866636123295574,mean of z-scores
+500,9,"Ensemble: unrefined text + DANN, no iteration",0.8702853210862365,0.8828079042468217,mean of z-scores
+500,9,TACT (full),0.8951849066265543,0.9132803821563551,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,9,TACT: Phikon-v2 student alone,0.9015858283592837,0.9213801257538451,student of the selected TACT run
+500,9,Control: DANN-seeded self-training (Phikon-v2),0.8799027059896625,0.899890896102326,"frac=0.1,rounds=3,C=0.001"
+500,9,Control: logistic regression on the validation labels,0.9998399769566818,0.9739462304462849,C by 5-fold CV
+500,10,DANN (Phikon-v2),0.8387587222328916,0.8366869288762373,"epochs (1-based) per seed [26, 15, 4]"
+500,10,PLIP zero-shot,0.767396453492094,0.8068890962515307,pair 1
+500,10,Text anchor (PLIP prompts),0.767396453492094,0.8068890962515307,text only|pair 1|center=False
+500,10,Oral-refined text anchor,0.7744382561935855,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,10,"Dual anchor (refined text + DANN), no iteration",0.8622527367005954,0.8829249695018809,mean of z-scores
+500,10,"Ensemble: unrefined text + DANN, no iteration",0.8618366301773255,0.8743073526570609,mean of z-scores
+500,10,TACT (full),0.8864029191473016,0.9061471219443041,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,10,TACT: Phikon-v2 student alone,0.8956852954356316,0.9125067874296877,student of the selected TACT run
+500,10,Control: DANN-seeded self-training (Phikon-v2),0.8486812624031752,0.8434435721819551,"frac=0.2,rounds=2,C=0.001"
+500,10,Control: logistic regression on the validation labels,0.9994398566032905,0.9637012955511574,C by 5-fold CV
+500,11,DANN (Phikon-v2),0.8798634155725484,0.8916537363362241,"epochs (1-based) per seed [30, 9, 17]"
+500,11,PLIP zero-shot,0.7756777120505298,0.8068890962515307,pair 1
+500,11,Text anchor (PLIP prompts),0.7756777120505298,0.8068890962515307,text only|pair 1|center=False
+500,11,Oral-refined text anchor,0.8021289215922025,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+500,11,"Dual anchor (refined text + DANN), no iteration",0.8920149409256319,0.8816276162636941,mean of z-scores
+500,11,"Ensemble: unrefined text + DANN, no iteration",0.8838872056300998,0.8932573383219173,mean of z-scores
+500,11,TACT (full),0.9380079834559708,0.9202276690200624,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,11,TACT: Phikon-v2 student alone,0.9466166498340788,0.9333162065645128,student of the selected TACT run
+500,11,Control: DANN-seeded self-training (Phikon-v2),0.9227464371022299,0.9206453827712326,"frac=0.1,rounds=2,C=0.001"
+500,11,Control: logistic regression on the validation labels,0.9993587585565655,0.9640651868862393,C by 5-fold CV
+500,12,DANN (Phikon-v2),0.8571908602150538,0.8515179946427794,"epochs (1-based) per seed [9, 9, 8]"
+500,12,PLIP zero-shot,0.7971550179211468,0.8068890962515307,pair 1
+500,12,Text anchor (PLIP prompts),0.7971550179211468,0.8068890962515307,text only|pair 1|center=False
+500,12,Oral-refined text anchor,0.7993631592421915,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+500,12,"Dual anchor (refined text + DANN), no iteration",0.8764400921658986,0.8803522490124582,mean of z-scores
+500,12,"Ensemble: unrefined text + DANN, no iteration",0.8769201228878647,0.8828515962081539,mean of z-scores
+500,12,TACT (full),0.9088581669226831,0.9100781684089798,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,12,TACT: Phikon-v2 student alone,0.9195468509984639,0.9196197217293084,student of the selected TACT run
+500,12,Control: DANN-seeded self-training (Phikon-v2),0.8978654633896569,0.8896521914868758,"frac=0.1,rounds=2,C=0.001"
+500,12,Control: logistic regression on the validation labels,0.9984639016897081,0.9579528925053445,C by 5-fold CV
+500,13,DANN (Phikon-v2),0.8440821430289039,0.8509168676581892,"epochs (1-based) per seed [26, 13, 4]"
+500,13,PLIP zero-shot,0.7671011077445934,0.8068890962515307,pair 1
+500,13,Text anchor (PLIP prompts),0.7671011077445934,0.8068890962515307,text only|pair 1|center=False
+500,13,Oral-refined text anchor,0.7770884432260856,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,13,"Dual anchor (refined text + DANN), no iteration",0.8514724506644865,0.8822915610681763,mean of z-scores
+500,13,"Ensemble: unrefined text + DANN, no iteration",0.8510235816540823,0.8746751191660993,mean of z-scores
+500,13,TACT (full),0.8894179130797223,0.9049397727463986,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,13,TACT: Phikon-v2 student alone,0.9119415187803588,0.9108971001708266,student of the selected TACT run
+500,13,Control: DANN-seeded self-training (Phikon-v2),0.8624857724554738,0.8575112986821978,"frac=0.1,rounds=1,C=0.1"
+500,13,Control: logistic regression on the validation labels,1.0,0.9634357736318783,C by 5-fold CV
+500,14,DANN (Phikon-v2),0.8591230687779757,0.8833636591946612,"epochs (1-based) per seed [9, 8, 4]"
+500,14,PLIP zero-shot,0.7694886974378721,0.8068890962515307,pair 1
+500,14,Text anchor (PLIP prompts),0.7694886974378721,0.8068890962515307,text only|pair 1|center=False
+500,14,Oral-refined text anchor,0.7720877252089651,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+500,14,"Dual anchor (refined text + DANN), no iteration",0.8583208997128234,0.8906696621611343,mean of z-scores
+500,14,"Ensemble: unrefined text + DANN, no iteration",0.8584171600006416,0.8914861538134446,mean of z-scores
+500,14,TACT (full),0.8921884776435481,0.9158640081353252,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,14,TACT: Phikon-v2 student alone,0.9015738557058285,0.9241768762999771,student of the selected TACT run
+500,14,Control: DANN-seeded self-training (Phikon-v2),0.8942901605942468,0.9152843671152397,"frac=0.1,rounds=2,C=0.001"
+500,14,Control: logistic regression on the validation labels,0.9995668287048178,0.9646699640346856,C by 5-fold CV
+500,15,DANN (Phikon-v2),0.8582532051282051,0.851003616552347,"epochs (1-based) per seed [30, 13, 4]"
+500,15,PLIP zero-shot,0.8193589743589745,0.8068890962515307,pair 1
+500,15,Text anchor (PLIP prompts),0.8193589743589745,0.8068890962515307,text only|pair 1|center=False
+500,15,Oral-refined text anchor,0.8367467948717948,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,15,"Dual anchor (refined text + DANN), no iteration",0.898878205128205,0.8822223529614245,mean of z-scores
+500,15,"Ensemble: unrefined text + DANN, no iteration",0.8948878205128206,0.8747023653891823,mean of z-scores
+500,15,TACT (full),0.9220192307692308,0.90593716751945,"dual anchor, frac=0.1,rounds=2,C=0.1"
+500,15,TACT: Phikon-v2 student alone,0.9296314102564102,0.9173856014396485,student of the selected TACT run
+500,15,Control: DANN-seeded self-training (Phikon-v2),0.871073717948718,0.8580249767412059,"frac=0.1,rounds=1,C=0.01"
+500,15,Control: logistic regression on the validation labels,0.9995032051282052,0.9663552946891785,C by 5-fold CV
+500,16,DANN (Phikon-v2),0.82621575315047,0.8360626808537435,"epochs (1-based) per seed [30, 15, 4]"
+500,16,PLIP zero-shot,0.7806760500232182,0.8068890962515307,pair 1
+500,16,Text anchor (PLIP prompts),0.7806760500232182,0.8068890962515307,text only|pair 1|center=False
+500,16,Oral-refined text anchor,0.7844870378376647,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+500,16,"Dual anchor (refined text + DANN), no iteration",0.8702342636627116,0.8731873673809217,mean of z-scores
+500,16,"Ensemble: unrefined text + DANN, no iteration",0.8675601671710621,0.8741044935507155,mean of z-scores
+500,16,TACT (full),0.8925717762725978,0.8999603392196275,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,16,TACT: Phikon-v2 student alone,0.8960144753486734,0.9054295697333853,student of the selected TACT run
+500,16,Control: DANN-seeded self-training (Phikon-v2),0.8371843525323854,0.8422970107128109,"frac=0.2,rounds=3,C=0.001"
+500,16,Control: logistic regression on the validation labels,0.9996317112616292,0.9636470931180101,C by 5-fold CV
+500,17,DANN (Phikon-v2),0.8454757125652349,0.8971590134681147,"epochs (1-based) per seed [30, 9, 4]"
+500,17,PLIP zero-shot,0.750927338418306,0.8068890962515307,pair 1
+500,17,Text anchor (PLIP prompts),0.750927338418306,0.8068890962515307,text only|pair 1|center=False
+500,17,Oral-refined text anchor,0.7797992773986351,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+500,17,"Dual anchor (refined text + DANN), no iteration",0.8617101565636291,0.8865158656972112,mean of z-scores
+500,17,"Ensemble: unrefined text + DANN, no iteration",0.8489120835006021,0.895301230072218,mean of z-scores
+500,17,TACT (full),0.9014211160176636,0.916442469102438,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,17,TACT: Phikon-v2 student alone,0.9112003211561622,0.928081721588482,student of the selected TACT run
+500,17,Control: DANN-seeded self-training (Phikon-v2),0.8755841027699719,0.9147601685839678,"frac=0.1,rounds=2,C=0.01"
+500,17,Control: logistic regression on the validation labels,0.9993576876756323,0.9650834125943912,C by 5-fold CV
+500,18,DANN (Phikon-v2),0.8232179814217644,0.8366869288762373,"epochs (1-based) per seed [26, 15, 4]"
+500,18,PLIP zero-shot,0.801591503425262,0.8068890962515307,pair 1
+500,18,Text anchor (PLIP prompts),0.801591503425262,0.8068890962515307,text only|pair 1|center=False
+500,18,Oral-refined text anchor,0.8036450562320515,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+500,18,"Dual anchor (refined text + DANN), no iteration",0.8737225457637452,0.8734744702689704,mean of z-scores
+500,18,"Ensemble: unrefined text + DANN, no iteration",0.8719417304391073,0.8743073526570609,mean of z-scores
+500,18,TACT (full),0.8982047456321895,0.8996721412824222,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,18,TACT: Phikon-v2 student alone,0.9026648056344355,0.9045803116101883,student of the selected TACT run
+500,18,Control: DANN-seeded self-training (Phikon-v2),0.8376570245945034,0.8434435721819551,"frac=0.2,rounds=2,C=0.001"
+500,18,Control: logistic regression on the validation labels,0.9986202692079382,0.9591100644507932,C by 5-fold CV
+500,19,DANN (Phikon-v2),0.8605670762928829,0.8588391582898156,"epochs (1-based) per seed [9, 8, 16]"
+500,19,PLIP zero-shot,0.7990591397849462,0.8068890962515307,pair 1
+500,19,Text anchor (PLIP prompts),0.8012032770097286,0.806088380307392,text only|pair 1|center=True
+500,19,Oral-refined text anchor,0.8180523553507424,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+500,19,"Dual anchor (refined text + DANN), no iteration",0.8944092421915003,0.8836270960203404,mean of z-scores
+500,19,"Ensemble: unrefined text + DANN, no iteration",0.8912090373783923,0.8823947807017057,mean of z-scores
+500,19,TACT (full),0.9260592677931387,0.9113492304669556,"dual anchor, frac=0.1,rounds=3,C=0.001"
+500,19,TACT: Phikon-v2 student alone,0.932171658986175,0.9194199927634753,student of the selected TACT run
+500,19,Control: DANN-seeded self-training (Phikon-v2),0.8931771633384538,0.8861638648958952,"frac=0.2,rounds=2,C=0.001"
+500,19,Control: logistic regression on the validation labels,1.0,0.9644988063514172,C by 5-fold CV

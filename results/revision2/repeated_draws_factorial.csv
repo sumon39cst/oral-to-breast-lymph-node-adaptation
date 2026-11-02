@@ -1,0 +1,253 @@
+budget,draw,method,val_auroc,eval_auroc,setting
+25,0,DANN (Phikon-v2),0.9930555555555555,0.8270582866464875,"epochs (1-based) per seed [23, 18, 17]"
+25,0,PLIP zero-shot,0.8819444444444444,0.8068890962515307,pair 1
+25,0,Text anchor (PLIP prompts),0.8819444444444444,0.8068890962515307,text only|pair 1|center=False
+25,0,Oral-refined text anchor,0.8402777777777778,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,0,"Dual anchor (refined text + DANN), no iteration",0.9583333333333333,0.8685652498940677,mean of z-scores
+25,0,"Ensemble: unrefined text + DANN, no iteration",0.9583333333333333,0.8691267450995874,mean of z-scores
+25,0,TACT (full),0.9583333333333334,0.8965606166060794,"dual anchor, frac=0.3,rounds=3,C=0.01"
+25,0,TACT: Phikon-v2 student alone,0.9583333333333333,0.9032320110849776,student of the selected TACT run
+25,0,Control: DANN-seeded self-training (Phikon-v2),0.986111111111111,0.859547915105909,"frac=0.1,rounds=1,C=0.1"
+25,0,Control: logistic regression on the validation labels,1.0,0.8507414347830075,C by 5-fold CV
+25,0,"Control C2: DANN-seeded two-view retraining, no text",0.9722222222222223,0.8594894224801751,"frac=0.3,rounds=2,C=0.1"
+25,0,"Dual anchor, single-view retraining (Phikon-v2)",0.9652777777777779,0.8972112158114779,"frac=0.2,rounds=2,C=0.1"
+25,1,DANN (Phikon-v2),0.9545454545454545,0.8558330283446425,"epochs (1-based) per seed [28, 15, 15]"
+25,1,PLIP zero-shot,0.6558441558441559,0.8068890962515307,pair 1
+25,1,Text anchor (PLIP prompts),0.6558441558441559,0.8068890962515307,text only|pair 1|center=False
+25,1,Oral-refined text anchor,0.7792207792207793,0.5738377745777008,oral-refined|pair 2|center=True|lam=0.1
+25,1,"Dual anchor (refined text + DANN), no iteration",0.9155844155844155,0.7611437077410406,mean of z-scores
+25,1,"Ensemble: unrefined text + DANN, no iteration",0.8831168831168831,0.8806679331835205,mean of z-scores
+25,1,TACT (full),0.8961038961038961,0.7660287920324743,"dual anchor, frac=0.2,rounds=1,C=0.1"
+25,1,TACT: Phikon-v2 student alone,0.8701298701298701,0.7621419425518011,student of the selected TACT run
+25,1,Control: DANN-seeded self-training (Phikon-v2),0.9805194805194806,0.8791539352201522,"frac=0.1,rounds=2,C=0.001"
+25,1,Control: logistic regression on the validation labels,1.0,0.9304900246972087,C by 5-fold CV
+25,1,"Control C2: DANN-seeded two-view retraining, no text",0.9805194805194806,0.8774241925720044,"frac=0.1,rounds=1,C=0.001"
+25,1,"Dual anchor, single-view retraining (Phikon-v2)",0.9155844155844156,0.7651256064884753,"frac=0.3,rounds=3,C=0.1"
+25,2,DANN (Phikon-v2),0.8076923076923076,0.8709482118652306,"epochs (1-based) per seed [8, 8, 4]"
+25,2,PLIP zero-shot,0.8333333333333334,0.8068890962515307,pair 1
+25,2,Text anchor (PLIP prompts),0.8333333333333334,0.8068890962515307,text only|pair 1|center=False
+25,2,Oral-refined text anchor,0.8910256410256411,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+25,2,"Dual anchor (refined text + DANN), no iteration",0.8782051282051282,0.8936051239340134,mean of z-scores
+25,2,"Ensemble: unrefined text + DANN, no iteration",0.8717948717948718,0.890536336176131,mean of z-scores
+25,2,TACT (full),0.9038461538461539,0.9172628659300517,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,2,TACT: Phikon-v2 student alone,0.8717948717948718,0.9311735503806766,student of the selected TACT run
+25,2,Control: DANN-seeded self-training (Phikon-v2),0.8717948717948718,0.9049242670503479,"frac=0.1,rounds=3,C=0.001"
+25,2,Control: logistic regression on the validation labels,1.0,0.853670316260497,C by 5-fold CV
+25,2,"Control C2: DANN-seeded two-view retraining, no text",0.9102564102564104,0.9102429408056127,"frac=0.2,rounds=2,C=0.001"
+25,2,"Dual anchor, single-view retraining (Phikon-v2)",0.8910256410256411,0.9201093387082147,"frac=0.1,rounds=3,C=0.01"
+25,3,DANN (Phikon-v2),0.8888888888888888,0.831589550054902,"epochs (1-based) per seed [28, 15, 8]"
+25,3,PLIP zero-shot,0.7638888888888888,0.8068890962515307,pair 1
+25,3,Text anchor (PLIP prompts),0.7777777777777778,0.7001579150888083,text only|pair 2|center=True
+25,3,Oral-refined text anchor,0.7986111111111112,0.7110715850034509,oral-refined|pair 2|center=True|lam=10.0
+25,3,"Dual anchor (refined text + DANN), no iteration",0.9513888888888888,0.8357084649529918,mean of z-scores
+25,3,"Ensemble: unrefined text + DANN, no iteration",0.9652777777777778,0.8338968286286371,mean of z-scores
+25,3,TACT (full),0.9722222222222222,0.891040503808216,"dual anchor, frac=0.1,rounds=2,C=0.001"
+25,3,TACT: Phikon-v2 student alone,0.9513888888888888,0.9089579531225156,student of the selected TACT run
+25,3,Control: DANN-seeded self-training (Phikon-v2),0.9166666666666666,0.842827969547553,"frac=0.2,rounds=3,C=0.001"
+25,3,Control: logistic regression on the validation labels,1.0,0.9216139162487004,C by 5-fold CV
+25,3,"Control C2: DANN-seeded two-view retraining, no text",0.9305555555555556,0.8422820700421241,"frac=0.1,rounds=3,C=0.001"
+25,3,"Dual anchor, single-view retraining (Phikon-v2)",0.9722222222222222,0.8865302513429829,"frac=0.1,rounds=2,C=0.001"
+25,4,DANN (Phikon-v2),0.9415584415584415,0.8067409646019009,"epochs (1-based) per seed [11, 13, 2]"
+25,4,PLIP zero-shot,0.7727272727272727,0.6310756539861073,pair 0
+25,4,Text anchor (PLIP prompts),0.7727272727272727,0.6310756539861073,text only|pair 0|center=False
+25,4,Oral-refined text anchor,0.8051948051948052,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+25,4,"Dual anchor (refined text + DANN), no iteration",0.948051948051948,0.8587507793224838,mean of z-scores
+25,4,"Ensemble: unrefined text + DANN, no iteration",0.9090909090909091,0.7459507107274046,mean of z-scores
+25,4,TACT (full),0.9740259740259741,0.8806903891915707,"dual anchor, frac=0.3,rounds=3,C=0.1"
+25,4,TACT: Phikon-v2 student alone,0.9675324675324675,0.885199576608994,student of the selected TACT run
+25,4,Control: DANN-seeded self-training (Phikon-v2),0.9545454545454545,0.7921157430757066,"frac=0.1,rounds=1,C=0.001"
+25,4,Control: logistic regression on the validation labels,0.987012987012987,0.7365827401992076,C by 5-fold CV
+25,4,"Control C2: DANN-seeded two-view retraining, no text",0.9610389610389611,0.8032736889558972,"frac=0.1,rounds=1,C=0.01"
+25,4,"Dual anchor, single-view retraining (Phikon-v2)",0.9805194805194806,0.8942175114240877,"frac=0.1,rounds=1,C=0.001"
+25,5,DANN (Phikon-v2),0.8529411764705882,0.830324258255953,"epochs (1-based) per seed [22, 8, 11]"
+25,5,PLIP zero-shot,0.786764705882353,0.8068890962515307,pair 1
+25,5,Text anchor (PLIP prompts),0.786764705882353,0.8068890962515307,text only|pair 1|center=False
+25,5,Oral-refined text anchor,0.8014705882352942,0.7760028397674772,oral-refined|pair 0|center=False|lam=1.0
+25,5,"Dual anchor (refined text + DANN), no iteration",0.875,0.84908101024655,mean of z-scores
+25,5,"Ensemble: unrefined text + DANN, no iteration",0.8602941176470589,0.8819432004302673,mean of z-scores
+25,5,TACT (full),0.9338235294117647,0.8734841757046473,"dual anchor, frac=0.2,rounds=2,C=0.1"
+25,5,TACT: Phikon-v2 student alone,0.9338235294117647,0.8792611800343718,student of the selected TACT run
+25,5,Control: DANN-seeded self-training (Phikon-v2),0.8897058823529411,0.834338708464623,"frac=0.1,rounds=1,C=0.01"
+25,5,Control: logistic regression on the validation labels,1.0,0.8535458056712166,C by 5-fold CV
+25,5,"Control C2: DANN-seeded two-view retraining, no text",0.8970588235294117,0.8334774898045174,"frac=0.1,rounds=3,C=0.001"
+25,5,"Dual anchor, single-view retraining (Phikon-v2)",0.9338235294117646,0.8734439638995395,"frac=0.1,rounds=1,C=0.001"
+25,6,DANN (Phikon-v2),0.7573529411764706,0.8445350911802431,"epochs (1-based) per seed [18, 21, 16]"
+25,6,PLIP zero-shot,0.9264705882352942,0.7068285845351597,pair 2
+25,6,Text anchor (PLIP prompts),0.9264705882352942,0.7068285845351597,text only|pair 2|center=False
+25,6,Oral-refined text anchor,0.9411764705882353,0.721350631429845,oral-refined|pair 2|center=False|lam=10.0
+25,6,"Dual anchor (refined text + DANN), no iteration",0.9191176470588236,0.8277190563084378,mean of z-scores
+25,6,"Ensemble: unrefined text + DANN, no iteration",0.8970588235294118,0.8212221796636451,mean of z-scores
+25,6,TACT (full),0.926470588235294,0.8752555452214249,"dual anchor, frac=0.2,rounds=2,C=0.001"
+25,6,TACT: Phikon-v2 student alone,0.8823529411764706,0.8942713088390537,student of the selected TACT run
+25,6,Control: DANN-seeded self-training (Phikon-v2),0.8602941176470588,0.8864348320596112,"frac=0.1,rounds=2,C=0.001"
+25,6,Control: logistic regression on the validation labels,1.0,0.9179991189804512,C by 5-fold CV
+25,6,"Control C2: DANN-seeded two-view retraining, no text",0.9191176470588235,0.8973643426853432,"frac=0.1,rounds=3,C=0.01"
+25,6,"Dual anchor, single-view retraining (Phikon-v2)",0.9044117647058824,0.8751583958603901,"frac=0.1,rounds=2,C=0.001"
+25,7,DANN (Phikon-v2),0.9,0.7755709503799625,"epochs (1-based) per seed [8, 15, 8]"
+25,7,PLIP zero-shot,0.8133333333333332,0.8068890962515307,pair 1
+25,7,Text anchor (PLIP prompts),0.8133333333333332,0.8068890962515307,text only|pair 1|center=False
+25,7,Oral-refined text anchor,0.8266666666666667,0.7636192288671839,oral-refined|pair 1|center=False|lam=1.0
+25,7,"Dual anchor (refined text + DANN), no iteration",0.8800000000000001,0.8042625683466931,mean of z-scores
+25,7,"Ensemble: unrefined text + DANN, no iteration",0.8866666666666667,0.8595521052940066,mean of z-scores
+25,7,TACT (full),0.9000000000000001,0.8141199958466135,"dual anchor, frac=0.3,rounds=1,C=0.001"
+25,7,TACT: Phikon-v2 student alone,0.9,0.818790340498385,student of the selected TACT run
+25,7,Control: DANN-seeded self-training (Phikon-v2),0.9466666666666668,0.7777313823617542,"frac=0.2,rounds=3,C=0.1"
+25,7,Control: logistic regression on the validation labels,1.0,0.9173550150666263,C by 5-fold CV
+25,7,"Control C2: DANN-seeded two-view retraining, no text",0.9333333333333333,0.7725166232712186,"frac=0.2,rounds=3,C=0.1"
+25,7,"Dual anchor, single-view retraining (Phikon-v2)",0.9066666666666667,0.8172841078836028,"frac=0.1,rounds=3,C=0.1"
+25,8,DANN (Phikon-v2),0.909090909090909,0.8554866277947217,"epochs (1-based) per seed [9, 8, 2]"
+25,8,PLIP zero-shot,0.7467532467532467,0.7019453503267762,pair 3
+25,8,Text anchor (PLIP prompts),0.7467532467532467,0.7019453503267762,text only|pair 3|center=False
+25,8,Oral-refined text anchor,0.7467532467532467,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+25,8,"Dual anchor (refined text + DANN), no iteration",0.8961038961038961,0.8448027781967132,mean of z-scores
+25,8,"Ensemble: unrefined text + DANN, no iteration",0.8831168831168831,0.8376850936838555,mean of z-scores
+25,8,TACT (full),0.8961038961038961,0.8599985953369447,"dual anchor, frac=0.3,rounds=1,C=0.1"
+25,8,TACT: Phikon-v2 student alone,0.8831168831168831,0.8651498265757148,student of the selected TACT run
+25,8,Control: DANN-seeded self-training (Phikon-v2),0.9155844155844155,0.8883833795299071,"frac=0.1,rounds=1,C=0.1"
+25,8,Control: logistic regression on the validation labels,1.0,0.8572754780962117,C by 5-fold CV
+25,8,"Control C2: DANN-seeded two-view retraining, no text",0.9155844155844155,0.8832693849626909,"frac=0.2,rounds=1,C=0.1"
+25,8,"Dual anchor, single-view retraining (Phikon-v2)",0.9025974025974026,0.8663228742338243,"frac=0.2,rounds=3,C=0.1"
+25,9,DANN (Phikon-v2),0.9191176470588236,0.848714913812481,"epochs (1-based) per seed [9, 7, 2]"
+25,9,PLIP zero-shot,0.9191176470588235,0.7722921081927367,all five pairs
+25,9,Text anchor (PLIP prompts),0.926470588235294,0.78257727489387,text only|all five pairs|center=True
+25,9,Oral-refined text anchor,0.926470588235294,0.7877332613461017,oral-refined|all five pairs|center=True|lam=10.0
+25,9,"Dual anchor (refined text + DANN), no iteration",0.9705882352941176,0.8594489356627218,mean of z-scores
+25,9,"Ensemble: unrefined text + DANN, no iteration",0.9705882352941176,0.8570627985490268,mean of z-scores
+25,9,TACT (full),1.0,0.8475687373606201,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,9,TACT: Phikon-v2 student alone,1.0,0.837136284047791,student of the selected TACT run
+25,9,Control: DANN-seeded self-training (Phikon-v2),0.9926470588235294,0.8728799735820142,"frac=0.1,rounds=1,C=0.001"
+25,9,Control: logistic regression on the validation labels,1.0,0.8641614122057939,C by 5-fold CV
+25,9,"Control C2: DANN-seeded two-view retraining, no text",1.0,0.8823454234860604,"frac=0.1,rounds=1,C=0.001"
+25,9,"Dual anchor, single-view retraining (Phikon-v2)",1.0,0.8568948610103108,"frac=0.1,rounds=1,C=0.001"
+25,10,DANN (Phikon-v2),0.8333333333333334,0.7925969796784178,"epochs (1-based) per seed [18, 19, 2]"
+25,10,PLIP zero-shot,0.74,0.8068890962515307,pair 1
+25,10,Text anchor (PLIP prompts),0.7466666666666666,0.806088380307392,text only|pair 1|center=True
+25,10,Oral-refined text anchor,0.7266666666666667,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,10,"Dual anchor (refined text + DANN), no iteration",0.8400000000000001,0.8452754544151486,mean of z-scores
+25,10,"Ensemble: unrefined text + DANN, no iteration",0.86,0.8397120846754811,mean of z-scores
+25,10,TACT (full),0.8666666666666667,0.8787270260561997,"dual anchor, frac=0.1,rounds=3,C=0.001"
+25,10,TACT: Phikon-v2 student alone,0.8933333333333333,0.8853494683376337,student of the selected TACT run
+25,10,Control: DANN-seeded self-training (Phikon-v2),0.8533333333333335,0.7934383824489881,"frac=0.3,rounds=3,C=0.001"
+25,10,Control: logistic regression on the validation labels,1.0,0.8581134557130269,C by 5-fold CV
+25,10,"Control C2: DANN-seeded two-view retraining, no text",0.86,0.7876935995656845,"frac=0.3,rounds=3,C=0.001"
+25,10,"Dual anchor, single-view retraining (Phikon-v2)",0.88,0.8693451549040038,"frac=0.1,rounds=2,C=0.001"
+25,11,DANN (Phikon-v2),0.9545454545454546,0.8734419188077354,"epochs (1-based) per seed [18, 9, 7]"
+25,11,PLIP zero-shot,0.922077922077922,0.8068890962515307,pair 1
+25,11,Text anchor (PLIP prompts),0.935064935064935,0.806088380307392,text only|pair 1|center=True
+25,11,Oral-refined text anchor,0.935064935064935,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,11,"Dual anchor (refined text + DANN), no iteration",0.9610389610389611,0.8872357380122793,mean of z-scores
+25,11,"Ensemble: unrefined text + DANN, no iteration",0.9610389610389611,0.8877698619891046,mean of z-scores
+25,11,TACT (full),0.9805194805194806,0.9072391509654869,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,11,TACT: Phikon-v2 student alone,0.9805194805194806,0.9201875772203415,student of the selected TACT run
+25,11,Control: DANN-seeded self-training (Phikon-v2),0.9740259740259741,0.8940983360743064,"frac=0.1,rounds=3,C=0.001"
+25,11,Control: logistic regression on the validation labels,1.0,0.9391869751033124,C by 5-fold CV
+25,11,"Control C2: DANN-seeded two-view retraining, no text",0.9740259740259741,0.8939172129436891,"frac=0.1,rounds=3,C=0.01"
+25,11,"Dual anchor, single-view retraining (Phikon-v2)",0.9805194805194806,0.9131965733941797,"frac=0.1,rounds=1,C=0.001"
+25,12,DANN (Phikon-v2),0.9375,0.7979637355920908,"epochs (1-based) per seed [18, 22, 2]"
+25,12,PLIP zero-shot,0.9583333333333333,0.7722921081927367,all five pairs
+25,12,Text anchor (PLIP prompts),0.9722222222222222,0.78257727489387,text only|all five pairs|center=True
+25,12,Oral-refined text anchor,0.9652777777777779,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+25,12,"Dual anchor (refined text + DANN), no iteration",1.0,0.7931657202091802,mean of z-scores
+25,12,"Ensemble: unrefined text + DANN, no iteration",0.9722222222222222,0.8138668194815266,mean of z-scores
+25,12,TACT (full),1.0,0.8019439692647803,"dual anchor, frac=0.2,rounds=1,C=0.001"
+25,12,TACT: Phikon-v2 student alone,1.0,0.8081766740508982,student of the selected TACT run
+25,12,Control: DANN-seeded self-training (Phikon-v2),0.9722222222222222,0.7910125485533046,"frac=0.1,rounds=2,C=0.001"
+25,12,Control: logistic regression on the validation labels,1.0,0.8180402218255577,C by 5-fold CV
+25,12,"Control C2: DANN-seeded two-view retraining, no text",0.9722222222222222,0.8120651536047454,"frac=0.1,rounds=1,C=0.001"
+25,12,"Dual anchor, single-view retraining (Phikon-v2)",1.0,0.80624231721762,"frac=0.2,rounds=1,C=0.001"
+25,13,DANN (Phikon-v2),0.8205128205128205,0.8514352109266186,"epochs (1-based) per seed [9, 8, 8]"
+25,13,PLIP zero-shot,0.7564102564102564,0.8068890962515307,pair 1
+25,13,Text anchor (PLIP prompts),0.7564102564102564,0.8068890962515307,text only|pair 1|center=False
+25,13,Oral-refined text anchor,0.8333333333333334,0.7760028397674772,oral-refined|pair 0|center=False|lam=1.0
+25,13,"Dual anchor (refined text + DANN), no iteration",0.9230769230769231,0.8660678277847893,mean of z-scores
+25,13,"Ensemble: unrefined text + DANN, no iteration",0.8974358974358975,0.8827321658469249,mean of z-scores
+25,13,TACT (full),0.9423076923076923,0.9002429119043154,"dual anchor, frac=0.1,rounds=1,C=0.1"
+25,13,TACT: Phikon-v2 student alone,0.9230769230769231,0.920808270083244,student of the selected TACT run
+25,13,Control: DANN-seeded self-training (Phikon-v2),0.8525641025641026,0.8837388560372474,"frac=0.1,rounds=3,C=0.01"
+25,13,Control: logistic regression on the validation labels,0.9935897435897436,0.8944088850148483,C by 5-fold CV
+25,13,"Control C2: DANN-seeded two-view retraining, no text",0.8782051282051283,0.9064994677611078,"frac=0.1,rounds=3,C=0.001"
+25,13,"Dual anchor, single-view retraining (Phikon-v2)",0.9423076923076923,0.9053624817218047,"frac=0.1,rounds=1,C=0.001"
+25,14,DANN (Phikon-v2),0.922077922077922,0.8833636591946612,"epochs (1-based) per seed [9, 8, 4]"
+25,14,PLIP zero-shot,0.8636363636363635,0.7623806982695454,pair 4
+25,14,Text anchor (PLIP prompts),0.8766233766233766,0.7658415736282402,text only|pair 4|center=True
+25,14,Oral-refined text anchor,0.8896103896103896,0.7728482131562886,oral-refined|pair 4|center=True|lam=10.0
+25,14,"Dual anchor (refined text + DANN), no iteration",0.9415584415584415,0.8771270442330156,mean of z-scores
+25,14,"Ensemble: unrefined text + DANN, no iteration",0.9415584415584415,0.8749620170449451,mean of z-scores
+25,14,TACT (full),0.974025974025974,0.8964027745205482,"dual anchor, frac=0.2,rounds=1,C=0.001"
+25,14,TACT: Phikon-v2 student alone,0.948051948051948,0.9063282850767171,student of the selected TACT run
+25,14,Control: DANN-seeded self-training (Phikon-v2),0.961038961038961,0.9130236606321258,"frac=0.1,rounds=1,C=0.001"
+25,14,Control: logistic regression on the validation labels,1.0,0.9434168799837426,C by 5-fold CV
+25,14,"Control C2: DANN-seeded two-view retraining, no text",0.987012987012987,0.9177381822670021,"frac=0.1,rounds=1,C=0.001"
+25,14,"Dual anchor, single-view retraining (Phikon-v2)",0.974025974025974,0.8985106391425911,"frac=0.2,rounds=1,C=0.001"
+25,15,DANN (Phikon-v2),0.8866666666666667,0.7052565039644629,"epochs (1-based) per seed [22, 1, 11]"
+25,15,PLIP zero-shot,0.76,0.8068890962515307,pair 1
+25,15,Text anchor (PLIP prompts),0.7666666666666667,0.806088380307392,text only|pair 1|center=True
+25,15,Oral-refined text anchor,0.9133333333333333,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+25,15,"Dual anchor (refined text + DANN), no iteration",0.9466666666666668,0.7991789651437453,mean of z-scores
+25,15,"Ensemble: unrefined text + DANN, no iteration",0.9266666666666667,0.8384348423400727,mean of z-scores
+25,15,TACT (full),0.9666666666666666,0.8271481906822796,"dual anchor, frac=0.1,rounds=1,C=0.1"
+25,15,TACT: Phikon-v2 student alone,0.9466666666666665,0.8291748766602132,student of the selected TACT run
+25,15,Control: DANN-seeded self-training (Phikon-v2),0.9066666666666667,0.7136630763354967,"frac=0.1,rounds=1,C=0.1"
+25,15,Control: logistic regression on the validation labels,1.0,0.7599229579415819,C by 5-fold CV
+25,15,"Control C2: DANN-seeded two-view retraining, no text",0.9199999999999999,0.713687012409987,"frac=0.1,rounds=1,C=0.01"
+25,15,"Dual anchor, single-view retraining (Phikon-v2)",0.9466666666666665,0.8200019298866326,"frac=0.1,rounds=1,C=0.1"
+25,16,DANN (Phikon-v2),0.8194444444444444,0.8079497188628797,"epochs (1-based) per seed [26, 15, 9]"
+25,16,PLIP zero-shot,0.8055555555555556,0.7722921081927367,all five pairs
+25,16,Text anchor (PLIP prompts),0.8055555555555556,0.7722921081927367,text only|all five pairs|center=False
+25,16,Oral-refined text anchor,0.8194444444444444,0.7927871132135121,oral-refined|pair 4|center=False|lam=1.0
+25,16,"Dual anchor (refined text + DANN), no iteration",0.8472222222222222,0.8567294735860693,mean of z-scores
+25,16,"Ensemble: unrefined text + DANN, no iteration",0.8194444444444444,0.840581198690009,mean of z-scores
+25,16,TACT (full),0.8611111111111112,0.8910194478630146,"dual anchor, frac=0.1,rounds=1,C=0.001"
+25,16,TACT: Phikon-v2 student alone,0.8888888888888888,0.9027042623943388,student of the selected TACT run
+25,16,Control: DANN-seeded self-training (Phikon-v2),0.8402777777777778,0.811382242948886,"frac=0.2,rounds=3,C=0.001"
+25,16,Control: logistic regression on the validation labels,1.0,0.8753402040217585,C by 5-fold CV
+25,16,"Control C2: DANN-seeded two-view retraining, no text",0.8402777777777778,0.8010081322550571,"frac=0.1,rounds=3,C=0.1"
+25,16,"Dual anchor, single-view retraining (Phikon-v2)",0.8680555555555556,0.8937939124087281,"frac=0.1,rounds=1,C=0.001"
+25,17,DANN (Phikon-v2),0.8974358974358976,0.8507580255277659,"epochs (1-based) per seed [18, 12, 16]"
+25,17,PLIP zero-shot,0.8012820512820512,0.8068890962515307,pair 1
+25,17,Text anchor (PLIP prompts),0.8076923076923076,0.806088380307392,text only|pair 1|center=True
+25,17,Oral-refined text anchor,0.8141025641025641,0.819907270637379,oral-refined|all five pairs|center=False|lam=1.0
+25,17,"Dual anchor (refined text + DANN), no iteration",0.9230769230769231,0.8713652555863232,mean of z-scores
+25,17,"Ensemble: unrefined text + DANN, no iteration",0.9358974358974359,0.8681161797353083,mean of z-scores
+25,17,TACT (full),0.9551282051282052,0.8912796895452637,"dual anchor, frac=0.3,rounds=2,C=0.01"
+25,17,TACT: Phikon-v2 student alone,0.9487179487179487,0.8963828086242791,student of the selected TACT run
+25,17,Control: DANN-seeded self-training (Phikon-v2),0.9166666666666667,0.8780103488845615,"frac=0.1,rounds=2,C=0.01"
+25,17,Control: logistic regression on the validation labels,1.0,0.8712445101660614,C by 5-fold CV
+25,17,"Control C2: DANN-seeded two-view retraining, no text",0.935897435897436,0.8805483328146599,"frac=0.2,rounds=1,C=0.01"
+25,17,"Dual anchor, single-view retraining (Phikon-v2)",0.9423076923076923,0.8992031652300871,"frac=0.1,rounds=1,C=0.001"
+25,18,DANN (Phikon-v2),0.782051282051282,0.8366869288762373,"epochs (1-based) per seed [26, 15, 4]"
+25,18,PLIP zero-shot,0.7243589743589745,0.7019453503267762,pair 3
+25,18,Text anchor (PLIP prompts),0.7243589743589745,0.7019453503267762,text only|pair 3|center=False
+25,18,Oral-refined text anchor,0.7179487179487181,0.7221298064070096,oral-refined|pair 3|center=False|lam=10.0
+25,18,"Dual anchor (refined text + DANN), no iteration",0.8141025641025641,0.8401743254254682,mean of z-scores
+25,18,"Ensemble: unrefined text + DANN, no iteration",0.826923076923077,0.8322677705002177,mean of z-scores
+25,18,TACT (full),0.8717948717948718,0.8662270949342916,"dual anchor, frac=0.1,rounds=2,C=0.1"
+25,18,TACT: Phikon-v2 student alone,0.8589743589743591,0.8733493746534283,student of the selected TACT run
+25,18,Control: DANN-seeded self-training (Phikon-v2),0.8012820512820514,0.8361189233784705,"frac=0.1,rounds=2,C=0.001"
+25,18,Control: logistic regression on the validation labels,1.0,0.708957570105322,C by 5-fold CV
+25,18,"Control C2: DANN-seeded two-view retraining, no text",0.8141025641025642,0.8418078287534327,"frac=0.1,rounds=2,C=0.001"
+25,18,"Dual anchor, single-view retraining (Phikon-v2)",0.858974358974359,0.8639578930698198,"frac=0.1,rounds=3,C=0.001"
+25,19,DANN (Phikon-v2),0.8461538461538461,0.8274055072332196,"epochs (1-based) per seed [8, 9, 8]"
+25,19,PLIP zero-shot,0.8974358974358974,0.8068890962515307,pair 1
+25,19,Text anchor (PLIP prompts),0.8974358974358974,0.8068890962515307,text only|pair 1|center=False
+25,19,Oral-refined text anchor,0.8910256410256411,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+25,19,"Dual anchor (refined text + DANN), no iteration",0.9294871794871795,0.8743013223863619,mean of z-scores
+25,19,"Ensemble: unrefined text + DANN, no iteration",0.9230769230769231,0.8785810245021899,mean of z-scores
+25,19,TACT (full),0.9487179487179488,0.9010081462556855,"dual anchor, frac=0.1,rounds=3,C=0.01"
+25,19,TACT: Phikon-v2 student alone,0.9294871794871795,0.9086883310191795,student of the selected TACT run
+25,19,Control: DANN-seeded self-training (Phikon-v2),0.8205128205128205,0.847064774737738,"frac=0.2,rounds=1,C=0.01"
+25,19,Control: logistic regression on the validation labels,1.0,0.8963610626481022,C by 5-fold CV
+25,19,"Control C2: DANN-seeded two-view retraining, no text",0.8461538461538461,0.8684127630489332,"frac=0.2,rounds=3,C=0.001"
+25,19,"Dual anchor, single-view retraining (Phikon-v2)",0.9294871794871794,0.8980875901519219,"frac=0.3,rounds=2,C=0.001"
+50,0,DANN (Phikon-v2),0.9496753246753247,0.8515179946427794,"epochs (1-based) per seed [9, 9, 8]"
+50,0,PLIP zero-shot,0.8766233766233766,0.8068890962515307,pair 1
+50,0,Text anchor (PLIP prompts),0.8766233766233766,0.8068890962515307,text only|pair 1|center=False
+50,0,Oral-refined text anchor,0.8847402597402597,0.8070000762334222,oral-refined|pair 1|center=False|lam=10.0
+50,0,"Dual anchor (refined text + DANN), no iteration",0.9529220779220778,0.8803522490124582,mean of z-scores
+50,0,"Ensemble: unrefined text + DANN, no iteration",0.9561688311688311,0.8828515962081539,mean of z-scores
+50,0,TACT (full),0.9659090909090909,0.9048658094261851,"dual anchor, frac=0.3,rounds=3,C=0.001"
+50,0,TACT: Phikon-v2 student alone,0.9577922077922078,0.9107602790289256,student of the selected TACT run
+50,0,Control: DANN-seeded self-training (Phikon-v2),0.974025974025974,0.8896521914868758,"frac=0.1,rounds=2,C=0.001"
+50,0,Control: logistic regression on the validation labels,1.0,0.9107645692215124,C by 5-fold CV
+50,0,"Control C2: DANN-seeded two-view retraining, no text",0.9805194805194806,0.8849068784697744,"frac=0.3,rounds=2,C=0.001"
+50,0,"Dual anchor, single-view retraining (Phikon-v2)",0.9756493506493507,0.9114693308582622,"frac=0.1,rounds=2,C=0.001"

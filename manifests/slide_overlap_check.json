@@ -1,0 +1,13 @@
+{
+ "slides": {
+  "adaptation": 108,
+  "evaluation": 108,
+  "fresh": 129
+ },
+ "shared_slides": {
+  "adaptation_evaluation": [],
+  "adaptation_fresh": [],
+  "evaluation_fresh": []
+ },
+ "shared_pcam_train_indices_adaptation_evaluation": 0
+}
