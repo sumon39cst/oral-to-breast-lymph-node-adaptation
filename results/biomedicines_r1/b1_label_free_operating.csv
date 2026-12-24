@@ -1,0 +1,9 @@
+set,method,sensitivity,specificity
+evaluation pool,TACT (label-free),0.814244561438363,0.8365045806906272
+evaluation pool,C1 (label-free),0.7705373994238601,0.7987516359609382
+evaluation pool,C2 (label-free),0.7796761696632561,0.8125440451021846
+evaluation pool,DANN (label-free),0.8853680341710539,0.5082049733212524
+fresh split (128 slides),TACT (label-free),0.7607400049664763,0.8631682801997903
+fresh split (128 slides),C1 (label-free),0.6262726595480507,0.8103225010791145
+fresh split (128 slides),C2 (label-free),0.6409237645890241,0.8373928593451316
+fresh split (128 slides),DANN (label-free),0.8276011919543084,0.5210581488561387

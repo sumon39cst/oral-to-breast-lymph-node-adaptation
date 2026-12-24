@@ -1,0 +1,13 @@
+{
+ "encoders": {
+  "Phikon-v2 (ViT-L/16)": {
+   "params_million": 303.4,
+   "images_per_second": 50.4
+  },
+  "PLIP image encoder (ViT-B/32)": {
+   "params_million": 87.8,
+   "images_per_second": 665.2
+  }
+ },
+ "dann_seconds_per_seed": 13.549544799917689
+}

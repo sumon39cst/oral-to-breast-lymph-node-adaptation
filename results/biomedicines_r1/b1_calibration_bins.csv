@@ -1,0 +1,81 @@
+set,method,score,bin,n,n_pos,mean_pred
+evaluation pool,TACT (full),prediction score (validation-threshold map),0,5891,396,0.03003769118414153
+evaluation pool,TACT (full),prediction score (validation-threshold map),1,1306,239,0.1451376746916722
+evaluation pool,TACT (full),prediction score (validation-threshold map),2,789,198,0.2441273438063727
+evaluation pool,TACT (full),prediction score (validation-threshold map),3,668,189,0.3500932499452407
+evaluation pool,TACT (full),prediction score (validation-threshold map),4,526,187,0.44946343878371203
+evaluation pool,TACT (full),prediction score (validation-threshold map),5,552,232,0.5509720304345035
+evaluation pool,TACT (full),prediction score (validation-threshold map),6,579,291,0.6502475758439613
+evaluation pool,TACT (full),prediction score (validation-threshold map),7,730,412,0.7515833248827616
+evaluation pool,TACT (full),prediction score (validation-threshold map),8,1008,663,0.853892744355401
+evaluation pool,TACT (full),prediction score (validation-threshold map),9,7951,7260,0.982583012746497
+evaluation pool,TACT (full),Platt-scaled on validation fold,0,2964,124,0.06081557553954332
+evaluation pool,TACT (full),Platt-scaled on validation fold,1,2684,245,0.14520748988184215
+evaluation pool,TACT (full),Platt-scaled on validation fold,2,1599,275,0.2477537121895427
+evaluation pool,TACT (full),Platt-scaled on validation fold,3,1153,308,0.34717432081297095
+evaluation pool,TACT (full),Platt-scaled on validation fold,4,1027,359,0.44775684424591766
+evaluation pool,TACT (full),Platt-scaled on validation fold,5,1005,485,0.5507624322959844
+evaluation pool,TACT (full),Platt-scaled on validation fold,6,1057,625,0.6513665389110791
+evaluation pool,TACT (full),Platt-scaled on validation fold,7,1229,892,0.7537864932419283
+evaluation pool,TACT (full),Platt-scaled on validation fold,8,1995,1685,0.8554095640907391
+evaluation pool,TACT (full),Platt-scaled on validation fold,9,5287,5069,0.959701265824961
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),0,9956,657,0.030895723525500796
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),1,2315,449,0.1447675604630371
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),2,1425,364,0.24751615430584245
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),3,1086,343,0.34789933200056994
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),4,949,367,0.4490121948243611
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),5,988,466,0.5506542485683701
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),6,963,556,0.6507073987977968
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),7,1221,791,0.7517690728198273
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),8,1888,1416,0.8545254840155311
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),9,11534,10699,0.9778098802706872
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,0,4798,154,0.06013562878034854
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,1,4736,440,0.1453814318354232
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,2,2818,526,0.24749038196371134
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,3,2077,584,0.3485153335664249
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,4,1759,697,0.45023059856161135
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,5,1662,899,0.5494642701198758
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,6,1854,1270,0.6513905340379592
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,7,2418,1938,0.7538290914197595
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,8,3595,3194,0.854786629463573
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,9,6608,6406,0.9527966705952284
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),0,6695,677,0.0226088389499337
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),1,1120,260,0.14589291988793188
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),2,754,248,0.24893483473426914
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),3,630,241,0.34724033725670145
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),4,614,294,0.4499871285462299
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),5,651,331,0.5482215979694092
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),6,791,473,0.6515645778213621
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),7,995,648,0.7513422845972643
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),8,1449,1098,0.8546482310224237
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),9,6301,5797,0.9728109266575219
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,0,2294,102,0.06563490360898873
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,1,2581,245,0.1460181616303185
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,2,1600,279,0.24756964933482375
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,3,1203,282,0.35070041108111333
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,4,1161,393,0.45163864475268206
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,5,1217,542,0.5532675867065218
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,6,1542,897,0.6533635997644783
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,7,1927,1397,0.7515646008648077
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,8,2784,2417,0.8522594317145489
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,9,3691,3513,0.9483984784136901
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),0,11110,1161,0.02554358735939278
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),1,2218,662,0.14608699259555671
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),2,1595,639,0.2491521380645416
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),3,1300,595,0.3485934744250328
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),4,1219,692,0.4496892941451031
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),5,1250,733,0.5494583800157947
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),6,1406,943,0.6512901651066576
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),7,1870,1405,0.7527916706955015
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),8,2707,2239,0.8554050137837137
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),9,7650,7039,0.9655894927253936
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,0,3128,99,0.06852969680727189
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,1,4455,424,0.14604252633597725
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,2,3025,518,0.2469245654178231
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,3,2426,689,0.349388034146928
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,4,2389,960,0.45047487499837097
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,5,2448,1316,0.5506646771468567
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,6,2857,1884,0.6523244180233676
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,7,3653,2920,0.7524733303269007
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,8,4430,3962,0.8505049359205354
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,9,3514,3336,0.942921258634052

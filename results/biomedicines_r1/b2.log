@@ -1,0 +1,28 @@
+===== repro
+{'dann_repro_max_abs_diff': 0.0, 'dann_repro_eval_auroc_new_old_epoch30': [0.8694933215552045, 0.8694933215552045]}
+===== encoders
+Phikon-v2 (ViT-L/16) {'params_million': 303.4, 'images_per_second': 50.4}
+Traceback (most recent call last):
+  File "E:\JOURNAL WORK MDPI\second paper\paper\biomedicines_r1\code\b2_retrain.py", line 211, in <module>
+    globals()[w]()
+  File "E:\JOURNAL WORK MDPI\second paper\paper\biomedicines_r1\code\b2_retrain.py", line 190, in encoders
+    m = load().to(dev).eval()
+        ^^^^^^
+  File "E:\JOURNAL WORK MDPI\second paper\paper\biomedicines_r1\code\b2_retrain.py", line 188, in <lambda>
+    ("PLIP image encoder (ViT-B/32)", lambda: CLIPModel.from_pretrained("vinid/plip"),
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Imtiyaj\AppData\Roaming\Python\Python312\site-packages\transformers\modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Imtiyaj\AppData\Roaming\Python\Python312\site-packages\transformers\modeling_utils.py", line 5048, in from_pretrained
+    ) = cls._load_pretrained_model(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Imtiyaj\AppData\Roaming\Python\Python312\site-packages\transformers\modeling_utils.py", line 5316, in _load_pretrained_model
+    load_state_dict(checkpoint_files[0], map_location="meta", weights_only=weights_only).keys()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Imtiyaj\AppData\Roaming\Python\Python312\site-packages\transformers\modeling_utils.py", line 508, in load_state_dict
+    check_torch_load_is_safe()
+  File "C:\Users\Imtiyaj\AppData\Roaming\Python\Python312\site-packages\transformers\utils\import_utils.py", line 1647, in check_torch_load_is_safe
+    raise ValueError(
+ValueError: Due to a serious vulnerability issue in `torch.load`, even with `weights_only=True`, we now require users to upgrade torch to at least v2.6 in order to use the function. This version restriction does not apply when loading files with safetensors.
+See the vulnerability report here https://nvd.nist.gov/vuln/detail/CVE-2025-32434

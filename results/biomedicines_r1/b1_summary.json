@@ -1,0 +1,67 @@
+{
+ "text_angles": {
+  "table": [
+   {
+    "lam": 0.01,
+    "scale_a": 1214.9798583984375,
+    "bias_b": 0.13367439806461334,
+    "delta_norm": 1.0649734735488892,
+    "cos_to_text": 0.12582692503929138,
+    "angle_to_text_deg": 82.771484375,
+    "cos_to_oral_classifier": 0.382421612739563
+   },
+   {
+    "lam": 0.1,
+    "scale_a": 938.2894287109375,
+    "bias_b": -0.021095631644129753,
+    "delta_norm": 0.8618137836456299,
+    "cos_to_text": 0.5072251558303833,
+    "angle_to_text_deg": 59.52082061767578,
+    "cos_to_oral_classifier": 0.42067599296569824
+   },
+   {
+    "lam": 1.0,
+    "scale_a": 38.553611755371094,
+    "bias_b": -0.010459285229444504,
+    "delta_norm": 0.19286376237869263,
+    "cos_to_text": 0.9812256097793579,
+    "angle_to_text_deg": 11.119937896728516,
+    "cos_to_oral_classifier": 0.13172192871570587
+   },
+   {
+    "lam": 10.0,
+    "scale_a": 21.798023223876953,
+    "bias_b": -0.15696130692958832,
+    "delta_norm": 0.019714798778295517,
+    "cos_to_text": 0.9998056888580322,
+    "angle_to_text_deg": 1.1295188665390015,
+    "cos_to_oral_classifier": 0.011129763908684254
+   }
+  ],
+  "cos_text_vs_oral_classifier": -0.001107173040509224
+ },
+ "nontext_settings": {
+  "NT1 setting": "C=1.0",
+  "NT1 two views": "(0.1, 2, 0.1)",
+  "NT1 one view": "(0.1, 2, 0.1)",
+  "NT2 two views": "(0.2, 3, 0.001)",
+  "NT2 one view": "(0.2, 3, 0.001)"
+ },
+ "label_free_spread": "       eval_auroc                 fresh128_auroc                \n              min  median     max            min  median     max\nmethod                                                          \nC1         0.8401  0.8533  0.8773         0.7633  0.7895  0.8266\nC2         0.8506  0.8717  0.8942         0.7768  0.8184  0.8663\nTACT       0.8853  0.9012  0.9083         0.8588  0.8805  0.8913",
+ "pixel_dedup": {
+  "adapt_removed": 1763,
+  "eval_removed": 877,
+  "fresh_removed": 3385,
+  "fresh128_removed": 3383,
+  "val_fold_duplicates": 41,
+  "pool_after": 17778,
+  "tact_round2_pseudo_labels_that_are_repeats": 0.06923076923076923,
+  "tact_dedup_reselected_setting": "(0.2, 2, 0.001)"
+ },
+ "timing_seconds_cpu": {
+  "TACT retraining (two views, 2 rounds)": 0.18336870009079576,
+  "C1 retraining (one view, 2 rounds)": 0.10079649975523353,
+  "TACT grid search (27 settings, two views)": 4.878096799831837,
+  "C1 grid search (27 settings, one view)": 3.0009014001116157
+ }
+}

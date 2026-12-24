@@ -1,0 +1,86 @@
+===== encoders
+Phikon-v2 (ViT-L/16) {'params_million': 303.4, 'images_per_second': 50.4}
+PLIP image encoder (ViT-B/32) {'params_million': 87.8, 'images_per_second': 665.2}
+===== imbalance
+                       analysis                     method  val_auroc  eval_auroc  fresh128_auroc epochs       setting
+pool prevalence 50% (n = 19500)                       DANN      0.880       0.897           0.886   main           NaN
+pool prevalence 50% (n = 19500) Dual anchor, no retraining      0.884       0.899           0.901    NaN           NaN
+pool prevalence 50% (n = 19500)        TACT, main settings      0.903       0.920           0.922    NaN           NaN
+pool prevalence 50% (n = 19500)          TACT, re-selected      0.903       0.920           0.922    NaN (0.1, 2, 0.1)
+pool prevalence 50% (n = 19500)          C1, main settings      0.901       0.918           0.916    NaN           NaN
+pool prevalence 50% (n = 19500)            C1, re-selected      0.901       0.918           0.916    NaN (0.1, 2, 0.1)
+                       analysis                     method  val_auroc  eval_auroc  fresh128_auroc     epochs         setting
+pool prevalence 20% (n = 12182)                       DANN      0.836       0.877           0.837 [1, 13, 3]             NaN
+pool prevalence 20% (n = 12182) Dual anchor, no retraining      0.849       0.881           0.876        NaN             NaN
+pool prevalence 20% (n = 12182)        TACT, main settings      0.852       0.880           0.854        NaN             NaN
+pool prevalence 20% (n = 12182)          TACT, re-selected      0.857       0.885           0.874        NaN  (0.3, 3, 0.01)
+pool prevalence 20% (n = 12182)          C1, main settings      0.818       0.863           0.799        NaN             NaN
+pool prevalence 20% (n = 12182)            C1, re-selected      0.837       0.880           0.834        NaN (0.3, 1, 0.001)
+                       analysis                     method  val_auroc  eval_auroc  fresh128_auroc      epochs         setting
+pool prevalence 10% (n = 10829)                       DANN      0.819       0.813           0.798 [29, 4, 21]             NaN
+pool prevalence 10% (n = 10829) Dual anchor, no retraining      0.858       0.869           0.869         NaN             NaN
+pool prevalence 10% (n = 10829)        TACT, main settings      0.874       0.883           0.886         NaN             NaN
+pool prevalence 10% (n = 10829)          TACT, re-selected      0.883       0.891           0.895         NaN (0.1, 1, 0.001)
+pool prevalence 10% (n = 10829)          C1, main settings      0.844       0.834           0.839         NaN             NaN
+pool prevalence 10% (n = 10829)            C1, re-selected      0.846       0.835           0.845         NaN (0.1, 1, 0.001)
+                      analysis                     method  val_auroc  eval_auroc  fresh128_auroc     epochs       setting
+pool prevalence 5% (n = 10259)                       DANN      0.808       0.835           0.786 [21, 4, 4]           NaN
+pool prevalence 5% (n = 10259) Dual anchor, no retraining      0.844       0.867           0.864        NaN           NaN
+pool prevalence 5% (n = 10259)        TACT, main settings      0.842       0.867           0.856        NaN           NaN
+pool prevalence 5% (n = 10259)          TACT, re-selected      0.849       0.868           0.863        NaN (0.2, 1, 0.1)
+pool prevalence 5% (n = 10259)          C1, main settings      0.808       0.835           0.789        NaN           NaN
+pool prevalence 5% (n = 10259)            C1, re-selected      0.811       0.838           0.793        NaN (0.1, 1, 0.1)
+                       analysis method  round  n_per_class  precision_pseudo_positive  precision_pseudo_negative
+pool prevalence 50% (n = 19500)   TACT      1         1950                      0.974                      0.938
+pool prevalence 50% (n = 19500)   TACT      2         3900                      0.963                      0.934
+pool prevalence 50% (n = 19500)   TACT      3         5850                      0.937                      0.912
+pool prevalence 50% (n = 19500)     C1      1         1950                      0.971                      0.949
+pool prevalence 50% (n = 19500)     C1      2         3900                      0.971                      0.933
+pool prevalence 50% (n = 19500)     C1      3         5850                      0.944                      0.902
+pool prevalence 20% (n = 12182)   TACT      1         1218                      0.759                      0.989
+pool prevalence 20% (n = 12182)   TACT      2         2436                      0.625                      0.973
+pool prevalence 20% (n = 12182)   TACT      3         3654                      0.488                      0.953
+pool prevalence 20% (n = 12182)     C1      1         1218                      0.697                      0.969
+pool prevalence 20% (n = 12182)     C1      2         2436                      0.586                      0.956
+pool prevalence 20% (n = 12182)     C1      3         3654                      0.468                      0.942
+pool prevalence 10% (n = 10829)   TACT      1         1082                      0.496                      0.991
+pool prevalence 10% (n = 10829)   TACT      2         2165                      0.366                      0.993
+pool prevalence 10% (n = 10829)   TACT      3         3248                      0.276                      0.990
+pool prevalence 10% (n = 10829)     C1      1         1082                      0.374                      0.989
+pool prevalence 10% (n = 10829)     C1      2         2165                      0.321                      0.990
+pool prevalence 10% (n = 10829)     C1      3         3248                      0.250                      0.988
+ pool prevalence 5% (n = 10259)   TACT      1         1025                      0.281                      0.995
+ pool prevalence 5% (n = 10259)   TACT      2         2051                      0.175                      0.991
+ pool prevalence 5% (n = 10259)   TACT      3         3077                      0.128                      0.991
+ pool prevalence 5% (n = 10259)     C1      1         1025                      0.227                      0.994
+ pool prevalence 5% (n = 10259)     C1      2         2051                      0.154                      0.992
+ pool prevalence 5% (n = 10259)     C1      3         3077                      0.117                      0.988
+===== indep_dann
+set 1 [6, 2, 3] {'analysis': 'DANN set 1', 'method': 'DANN', 'val_auroc': 0.8638458450421517, 'eval_auroc': 0.8700733125910022, 'fresh128_auroc': 0.8800990926403709}
+set 2 [6, 14, 18] {'analysis': 'DANN set 2', 'method': 'DANN', 'val_auroc': 0.815680449618627, 'eval_auroc': 0.842976811229056, 'fresh128_auroc': 0.7420260695904789}
+set 3 [13, 26, 27] {'analysis': 'DANN set 3', 'method': 'DANN', 'val_auroc': 0.780537936571658, 'eval_auroc': 0.7637678055367905, 'fresh128_auroc': 0.7497198834793676}
+===== collections
+   analysis                   method  val_auroc  eval_auroc  fresh128_auroc      epochs  n_images  malignant_share                                                   composition         setting
+without DS1                     DANN      0.862       0.875           0.866 [10, 14, 4]   14155.0            0.661 {0: {'ds2': 4000, 'ds3': 793}, 1: {'ds2': 4000, 'ds3': 5362}}             NaN
+without DS1 Oral-refined text anchor      0.799       0.819           0.834         NaN       NaN              NaN                                                           NaN             NaN
+without DS1        TACT, re-selected      0.904       0.915           0.918         NaN       NaN              NaN                                                           NaN (0.1, 3, 0.001)
+without DS1          C1, re-selected      0.890       0.899           0.898         NaN       NaN              NaN                                                           NaN   (0.1, 1, 0.1)
+without DS1          C2, re-selected      0.893       0.900           0.911         NaN       NaN              NaN                                                           NaN (0.2, 2, 0.001)
+   analysis                   method  val_auroc  eval_auroc  fresh128_auroc       epochs  n_images  malignant_share                                                   composition         setting
+without DS2                     DANN      0.812       0.806           0.804 [22, 20, 16]   11101.0            0.709 {0: {'ds1': 2435, 'ds3': 793}, 1: {'ds1': 2511, 'ds3': 5362}}             NaN
+without DS2 Oral-refined text anchor      0.789       0.815           0.826          NaN       NaN              NaN                                                           NaN             NaN
+without DS2        TACT, re-selected      0.890       0.903           0.912          NaN       NaN              NaN                                                           NaN (0.1, 3, 0.001)
+without DS2          C1, re-selected      0.851       0.844           0.864          NaN       NaN              NaN                                                           NaN (0.2, 2, 0.001)
+without DS2          C2, re-selected      0.858       0.854           0.885          NaN       NaN              NaN                                                           NaN (0.2, 3, 0.001)
+   analysis                   method  val_auroc  eval_auroc  fresh128_auroc    epochs  n_images  malignant_share                                                    composition         setting
+without DS3                     DANN      0.883       0.882           0.830 [2, 6, 3]   12946.0            0.503 {0: {'ds1': 2435, 'ds2': 4000}, 1: {'ds1': 2511, 'ds2': 4000}}             NaN
+without DS3 Oral-refined text anchor      0.808       0.824           0.840       NaN       NaN              NaN                                                            NaN             NaN
+without DS3        TACT, re-selected      0.914       0.917           0.910       NaN       NaN              NaN                                                            NaN (0.1, 2, 0.001)
+without DS3          C1, re-selected      0.917       0.921           0.894       NaN       NaN              NaN                                                            NaN (0.1, 3, 0.001)
+without DS3          C2, re-selected      0.918       0.922           0.910       NaN       NaN              NaN                                                            NaN (0.1, 3, 0.001)
+                             analysis                   method  val_auroc  eval_auroc  fresh128_auroc      epochs  n_images  malignant_share                                                                            composition         setting
+class-balanced within each collection                     DANN      0.871       0.888           0.865 [29, 5, 18]   14456.0              0.5 {0: {'ds1': 2435, 'ds2': 4000, 'ds3': 793}, 1: {'ds1': 2435, 'ds2': 4000, 'ds3': 793}}             NaN
+class-balanced within each collection Oral-refined text anchor      0.802       0.819           0.844         NaN       NaN              NaN                                                                                    NaN             NaN
+class-balanced within each collection        TACT, re-selected      0.911       0.922           0.923         NaN       NaN              NaN                                                                                    NaN (0.1, 2, 0.001)
+class-balanced within each collection          C1, re-selected      0.897       0.915           0.904         NaN       NaN              NaN                                                                                    NaN (0.1, 2, 0.001)
+class-balanced within each collection          C2, re-selected      0.904       0.918           0.916         NaN       NaN              NaN                                                                                    NaN (0.1, 3, 0.001)

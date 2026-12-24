@@ -1,0 +1,39 @@
+set,method,auroc,lo,hi,analysis
+evaluation pool,TACT (full),0.919844026798363,0.895412230277243,0.9407876780024909,complete
+evaluation pool,DANN (Phikon-v2),0.897216066029204,0.8617596304784899,0.9261964052108296,complete
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),0.9182212589523143,0.8832396689208005,0.9461042171421631,complete
+evaluation pool,"Control: DANN-seeded two-view training, no text",0.9195294326762329,0.8866016077771558,0.9465904957841326,complete
+evaluation pool,Reference: LR on the 500 validation labels (Phikon-v2),0.9591253501369676,0.9420441561287186,0.9748353109650086,complete
+fresh split (128 slides),TACT (full),0.922357155963602,0.9020461884834234,0.9410085966003098,complete
+fresh split (128 slides),DANN (Phikon-v2),0.8863882048469801,0.8569056244924728,0.91190432426543,complete
+fresh split (128 slides),Control: DANN-seeded self-training (Phikon-v2),0.9155196224430644,0.8906955028999847,0.936603783530484,complete
+fresh split (128 slides),"Control: DANN-seeded two-view training, no text",0.9203054621791286,0.8953990482784444,0.9411925960804721,complete
+fresh split (128 slides),Reference: LR on the 500 validation labels (Phikon-v2),0.9399993287738547,0.9172968128367134,0.9598190278681847,complete
+evaluation pool,TACT (full),0.9202022361814346,0.8944265983183672,0.9420886004438747,test repeats removed
+evaluation pool,DANN (Phikon-v2),0.8991888635108706,0.8634118379037178,0.9287385108079268,test repeats removed
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),0.9191953866579318,0.8836260400689283,0.9480196818633638,test repeats removed
+evaluation pool,"Control: DANN-seeded two-view training, no text",0.9198377383052476,0.8854038197305336,0.9479448129294077,test repeats removed
+evaluation pool,Reference: LR on the 500 validation labels (Phikon-v2),0.9637406607141288,0.9484693161818658,0.9769819581623085,test repeats removed
+fresh split (128 slides),TACT (full),0.9201675518922346,0.8991744447850029,0.9399760294073453,test repeats removed
+fresh split (128 slides),DANN (Phikon-v2),0.8821661228452693,0.850987841961011,0.9096833355370888,test repeats removed
+fresh split (128 slides),Control: DANN-seeded self-training (Phikon-v2),0.9110874002672067,0.883541451874211,0.9350188096534379,test repeats removed
+fresh split (128 slides),"Control: DANN-seeded two-view training, no text",0.9151560119660818,0.8882265122461649,0.938415281355543,test repeats removed
+fresh split (128 slides),Reference: LR on the 500 validation labels (Phikon-v2),0.9450523712931596,0.9285211926687087,0.9607545752884142,test repeats removed
+evaluation pool,TACT (full),0.9202022361814346,0.8944265983183672,0.9420886004438747,"test repeats removed, pool de-duplicated"
+evaluation pool,DANN (Phikon-v2),0.8991888635108706,0.8634118379037178,0.9287385108079268,"test repeats removed, pool de-duplicated"
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),0.9191953866579318,0.8836260400689283,0.9480196818633638,"test repeats removed, pool de-duplicated"
+evaluation pool,"Control: DANN-seeded two-view training, no text",0.9198377383052476,0.8854038197305336,0.9479448129294077,"test repeats removed, pool de-duplicated"
+evaluation pool,Reference: LR on the 500 validation labels (Phikon-v2),0.9637406607141288,0.9484693161818658,0.9769819581623085,"test repeats removed, pool de-duplicated"
+evaluation pool,"TACT, adaptation pool de-duplicated (settings fixed)",0.9192946886128406,0.8931880443465834,0.941671976417116,"test repeats removed, pool de-duplicated"
+evaluation pool,"C1, adaptation pool de-duplicated (settings fixed)",0.9179202684940826,0.8825314259851063,0.9466376715691357,"test repeats removed, pool de-duplicated"
+evaluation pool,"C2, adaptation pool de-duplicated (settings fixed)",0.9198035878535733,0.8854903322573288,0.9476938294856204,"test repeats removed, pool de-duplicated"
+evaluation pool,"TACT, adaptation pool de-duplicated (re-selected)",0.918337796790977,0.8902022684456471,0.9414645476527356,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),TACT (full),0.9201675518922346,0.8991744447850029,0.9399760294073453,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),DANN (Phikon-v2),0.8821661228452693,0.850987841961011,0.9096833355370888,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),Control: DANN-seeded self-training (Phikon-v2),0.9110874002672067,0.883541451874211,0.9350188096534379,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),"Control: DANN-seeded two-view training, no text",0.9151560119660818,0.8882265122461649,0.938415281355543,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),Reference: LR on the 500 validation labels (Phikon-v2),0.9450523712931596,0.9285211926687087,0.9607545752884142,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),"TACT, adaptation pool de-duplicated (settings fixed)",0.9190524484852458,0.8977284595272318,0.9393257228650627,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),"C1, adaptation pool de-duplicated (settings fixed)",0.9100280636602602,0.8814299903133528,0.9345236325936715,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),"C2, adaptation pool de-duplicated (settings fixed)",0.9149202150979532,0.887739518164166,0.9384055689429328,"test repeats removed, pool de-duplicated"
+fresh split (128 slides),"TACT, adaptation pool de-duplicated (re-selected)",0.9174906388846873,0.8956748085877927,0.9384671509335125,"test repeats removed, pool de-duplicated"

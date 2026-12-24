@@ -1,0 +1,9 @@
+set,method,auroc,lo,hi
+evaluation pool,TACT (full),0.919844026798363,0.895412230277243,0.9407876780024909
+evaluation pool,Reference: LR on the 500 validation labels (Phikon-v2),0.9591253501369676,0.9420441561287186,0.9748353109650086
+evaluation pool,SSL-ST: reference self-trained on labels + pool,0.9570684078008261,0.9400603731257668,0.9724711193063532
+evaluation pool,TACT+L: TACT with the labels added to the students,0.9603903119211021,0.9440653880484747,0.9743003232328306
+fresh split (128 slides),TACT (full),0.922357155963602,0.9020461884834234,0.9410085966003098
+fresh split (128 slides),Reference: LR on the 500 validation labels (Phikon-v2),0.9399993287738547,0.9172968128367134,0.9598190278681847
+fresh split (128 slides),SSL-ST: reference self-trained on labels + pool,0.9403746741161463,0.9186650510950416,0.9599396731947328
+fresh split (128 slides),TACT+L: TACT with the labels added to the students,0.955916206538222,0.9437668959786897,0.9673810963194153

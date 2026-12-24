@@ -1,0 +1,210 @@
+===== nontext_anchor
+{'NT1 setting': np.str_('C=1.0'), 'NT1 two views': (0.1, 2, 0.1), 'NT1 one view': (0.1, 2, 0.1), 'NT2 two views': (0.2, 3, 0.001), 'NT2 one view': (0.2, 3, 0.001)} 
+                      set                                          method  auroc    lo    hi  val_auroc
+         evaluation pool                                     TACT (full)  0.920 0.895 0.941      0.903
+         evaluation pool Control: DANN-seeded two-view training, no text  0.920 0.887 0.947      0.905
+         evaluation pool  Control: DANN-seeded self-training (Phikon-v2)  0.918 0.883 0.946      0.901
+         evaluation pool Dual anchor (refined text + DANN), no iteration  0.899 0.873 0.921      0.884
+         evaluation pool                                DANN (Phikon-v2)  0.897 0.862 0.926      0.880
+         evaluation pool              NT1 anchor alone (oral LR on PLIP)  0.619 0.567 0.670      0.593
+         evaluation pool        NT2 anchor alone (PLIP DANN, last epoch)  0.711 0.652 0.765      0.694
+         evaluation pool                       NT1 + DANN, no retraining  0.831 0.786 0.872      0.825
+         evaluation pool               NT1 + DANN, retraining, two views  0.851 0.803 0.894      0.850
+         evaluation pool                NT1 + DANN, retraining, one view  0.856 0.809 0.898      0.855
+         evaluation pool                       NT2 + DANN, no retraining  0.856 0.816 0.893      0.850
+         evaluation pool               NT2 + DANN, retraining, two views  0.876 0.836 0.911      0.879
+         evaluation pool                NT2 + DANN, retraining, one view  0.877 0.838 0.913      0.881
+fresh split (128 slides)                                     TACT (full)  0.922 0.902 0.941      0.903
+fresh split (128 slides) Control: DANN-seeded two-view training, no text  0.920 0.895 0.941      0.905
+fresh split (128 slides)  Control: DANN-seeded self-training (Phikon-v2)  0.916 0.891 0.937      0.901
+fresh split (128 slides) Dual anchor (refined text + DANN), no iteration  0.901 0.877 0.923      0.884
+fresh split (128 slides)                                DANN (Phikon-v2)  0.886 0.857 0.912      0.880
+fresh split (128 slides)              NT1 anchor alone (oral LR on PLIP)  0.620 0.574 0.660      0.593
+fresh split (128 slides)        NT2 anchor alone (PLIP DANN, last epoch)  0.712 0.666 0.756      0.694
+fresh split (128 slides)                       NT1 + DANN, no retraining  0.831 0.797 0.863      0.825
+fresh split (128 slides)               NT1 + DANN, retraining, two views  0.864 0.831 0.894      0.850
+fresh split (128 slides)                NT1 + DANN, retraining, one view  0.863 0.831 0.893      0.855
+fresh split (128 slides)                       NT2 + DANN, no retraining  0.863 0.833 0.891      0.850
+fresh split (128 slides)               NT2 + DANN, retraining, two views  0.900 0.874 0.925      0.879
+fresh split (128 slides)                NT2 + DANN, retraining, one view  0.896 0.869 0.921      0.881 
+                      set           a                                 b  diff    lo    hi  lo90  hi90     p
+         evaluation pool TACT (full) NT1 + DANN, retraining, two views 0.069 0.035 0.109 0.039 0.101 0.001
+         evaluation pool TACT (full)  NT1 + DANN, retraining, one view 0.064 0.030 0.103 0.035 0.096 0.001
+         evaluation pool TACT (full) NT2 + DANN, retraining, two views 0.044 0.019 0.072 0.023 0.068 0.001
+         evaluation pool TACT (full)  NT2 + DANN, retraining, one view 0.043 0.017 0.071 0.021 0.066 0.001
+fresh split (128 slides) TACT (full) NT1 + DANN, retraining, two views 0.059 0.032 0.087 0.037 0.083 0.001
+fresh split (128 slides) TACT (full)  NT1 + DANN, retraining, one view 0.060 0.034 0.088 0.038 0.084 0.001
+fresh split (128 slides) TACT (full) NT2 + DANN, retraining, two views 0.022 0.004 0.041 0.007 0.038 0.019
+fresh split (128 slides) TACT (full)  NT2 + DANN, retraining, one view 0.027 0.008 0.047 0.012 0.043 0.005
+===== label_free
+       eval_auroc               fresh128_auroc              
+              min median    max            min median    max
+method                                                      
+C1          0.840  0.853  0.877          0.763  0.790  0.827
+C2          0.851  0.872  0.894          0.777  0.818  0.866
+TACT        0.885  0.901  0.908          0.859  0.881  0.891
+                     set                                          method  auroc    lo    hi
+         evaluation pool                               DANN (label-free)  0.827 0.779 0.872
+         evaluation pool         Dual anchor (label-free), no retraining  0.869 0.836 0.901
+         evaluation pool PLIP zero-shot (label-free, five-pair ensemble)  0.772 0.731 0.812
+         evaluation pool                               TACT (label-free)  0.902 0.873 0.928
+         evaluation pool                                 C1 (label-free)  0.853 0.804 0.896
+         evaluation pool                                 C2 (label-free)  0.872 0.830 0.911
+         evaluation pool                                     TACT (full)  0.920 0.895 0.941
+         evaluation pool                                DANN (Phikon-v2)  0.897 0.862 0.926
+fresh split (128 slides)                               DANN (label-free)  0.755 0.704 0.800
+fresh split (128 slides)         Dual anchor (label-free), no retraining  0.848 0.810 0.885
+fresh split (128 slides) PLIP zero-shot (label-free, five-pair ensemble)  0.762 0.722 0.804
+fresh split (128 slides)                               TACT (label-free)  0.883 0.853 0.912
+fresh split (128 slides)                                 C1 (label-free)  0.790 0.736 0.836
+fresh split (128 slides)                                 C2 (label-free)  0.817 0.772 0.859
+fresh split (128 slides)                                     TACT (full)  0.922 0.902 0.941
+fresh split (128 slides)                                DANN (Phikon-v2)  0.886 0.857 0.912 
+                      set                 a                 b   diff     lo     hi   lo90   hi90     p
+         evaluation pool TACT (label-free) DANN (label-free)  0.075  0.049  0.105  0.052  0.100 0.001
+         evaluation pool TACT (label-free)   C1 (label-free)  0.049  0.024  0.079  0.027  0.074 0.001
+         evaluation pool TACT (label-free)   C2 (label-free)  0.030  0.011  0.053  0.013  0.049 0.001
+         evaluation pool TACT (label-free)       TACT (full) -0.018 -0.031 -0.007 -0.029 -0.009 0.001
+fresh split (128 slides) TACT (label-free) DANN (label-free)  0.128  0.098  0.160  0.103  0.155 0.001
+fresh split (128 slides) TACT (label-free)   C1 (label-free)  0.093  0.064  0.127  0.068  0.122 0.001
+fresh split (128 slides) TACT (label-free)   C2 (label-free)  0.065  0.043  0.090  0.047  0.086 0.001
+fresh split (128 slides) TACT (label-free)       TACT (full) -0.039 -0.057 -0.023 -0.054 -0.025 0.001 
+                      set            method  sensitivity  specificity
+         evaluation pool TACT (label-free)        0.814        0.837
+         evaluation pool   C1 (label-free)        0.771        0.799
+         evaluation pool   C2 (label-free)        0.780        0.813
+         evaluation pool DANN (label-free)        0.885        0.508
+fresh split (128 slides) TACT (label-free)        0.761        0.863
+fresh split (128 slides)   C1 (label-free)        0.626        0.810
+fresh split (128 slides)   C2 (label-free)        0.641        0.837
+fresh split (128 slides) DANN (label-free)        0.828        0.521
+===== semi_supervised
+                     set                                                 method  auroc    lo    hi
+         evaluation pool                                            TACT (full)  0.920 0.895 0.941
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)  0.959 0.942 0.975
+         evaluation pool        SSL-ST: reference self-trained on labels + pool  0.957 0.940 0.972
+         evaluation pool     TACT+L: TACT with the labels added to the students  0.960 0.944 0.974
+fresh split (128 slides)                                            TACT (full)  0.922 0.902 0.941
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)  0.940 0.917 0.960
+fresh split (128 slides)        SSL-ST: reference self-trained on labels + pool  0.940 0.919 0.960
+fresh split (128 slides)     TACT+L: TACT with the labels added to the students  0.956 0.944 0.967 
+                      set                                                      a                                                      b   diff     lo     hi   lo90   hi90     p
+         evaluation pool        SSL-ST: reference self-trained on labels + pool Reference: LR on the 500 validation labels (Phikon-v2) -0.002 -0.004 -0.000 -0.003 -0.000 0.038
+         evaluation pool     TACT+L: TACT with the labels added to the students Reference: LR on the 500 validation labels (Phikon-v2)  0.001 -0.003  0.006 -0.003  0.005 0.610
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)                                            TACT (full)  0.039  0.021  0.057  0.024  0.054 0.001
+         evaluation pool        SSL-ST: reference self-trained on labels + pool                                            TACT (full)  0.037  0.019  0.055  0.022  0.052 0.001
+         evaluation pool     TACT+L: TACT with the labels added to the students                                            TACT (full)  0.041  0.026  0.056  0.028  0.053 0.001
+fresh split (128 slides)        SSL-ST: reference self-trained on labels + pool Reference: LR on the 500 validation labels (Phikon-v2)  0.000 -0.002  0.003 -0.002  0.002 0.763
+fresh split (128 slides)     TACT+L: TACT with the labels added to the students Reference: LR on the 500 validation labels (Phikon-v2)  0.016  0.003  0.033  0.004  0.029 0.010
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)                                            TACT (full)  0.018 -0.010  0.041 -0.005  0.038 0.181
+fresh split (128 slides)        SSL-ST: reference self-trained on labels + pool                                            TACT (full)  0.018 -0.008  0.040 -0.003  0.038 0.163
+fresh split (128 slides)     TACT+L: TACT with the labels added to the students                                            TACT (full)  0.034  0.019  0.048  0.021  0.045 0.001
+===== pixel_dedup
+{
+ "adapt_removed": 1763,
+ "eval_removed": 877,
+ "fresh_removed": 3385,
+ "fresh128_removed": 3383,
+ "val_fold_duplicates": 41,
+ "pool_after": 17778,
+ "tact_round2_pseudo_labels_that_are_repeats": 0.06923076923076923,
+ "tact_dedup_reselected_setting": "(0.2, 2, 0.001)"
+} 
+                      set                                                 method  auroc    lo    hi                                 analysis
+         evaluation pool                                            TACT (full)  0.920 0.894 0.942                     test repeats removed
+         evaluation pool                                       DANN (Phikon-v2)  0.899 0.863 0.929                     test repeats removed
+         evaluation pool         Control: DANN-seeded self-training (Phikon-v2)  0.919 0.884 0.948                     test repeats removed
+         evaluation pool        Control: DANN-seeded two-view training, no text  0.920 0.885 0.948                     test repeats removed
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)  0.964 0.948 0.977                     test repeats removed
+fresh split (128 slides)                                            TACT (full)  0.920 0.899 0.940                     test repeats removed
+fresh split (128 slides)                                       DANN (Phikon-v2)  0.882 0.851 0.910                     test repeats removed
+fresh split (128 slides)         Control: DANN-seeded self-training (Phikon-v2)  0.911 0.884 0.935                     test repeats removed
+fresh split (128 slides)        Control: DANN-seeded two-view training, no text  0.915 0.888 0.938                     test repeats removed
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)  0.945 0.929 0.961                     test repeats removed
+         evaluation pool                                            TACT (full)  0.920 0.894 0.942 test repeats removed, pool de-duplicated
+         evaluation pool                                       DANN (Phikon-v2)  0.899 0.863 0.929 test repeats removed, pool de-duplicated
+         evaluation pool         Control: DANN-seeded self-training (Phikon-v2)  0.919 0.884 0.948 test repeats removed, pool de-duplicated
+         evaluation pool        Control: DANN-seeded two-view training, no text  0.920 0.885 0.948 test repeats removed, pool de-duplicated
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)  0.964 0.948 0.977 test repeats removed, pool de-duplicated
+         evaluation pool   TACT, adaptation pool de-duplicated (settings fixed)  0.919 0.893 0.942 test repeats removed, pool de-duplicated
+         evaluation pool     C1, adaptation pool de-duplicated (settings fixed)  0.918 0.883 0.947 test repeats removed, pool de-duplicated
+         evaluation pool     C2, adaptation pool de-duplicated (settings fixed)  0.920 0.885 0.948 test repeats removed, pool de-duplicated
+         evaluation pool      TACT, adaptation pool de-duplicated (re-selected)  0.918 0.890 0.941 test repeats removed, pool de-duplicated
+fresh split (128 slides)                                            TACT (full)  0.920 0.899 0.940 test repeats removed, pool de-duplicated
+fresh split (128 slides)                                       DANN (Phikon-v2)  0.882 0.851 0.910 test repeats removed, pool de-duplicated
+fresh split (128 slides)         Control: DANN-seeded self-training (Phikon-v2)  0.911 0.884 0.935 test repeats removed, pool de-duplicated
+fresh split (128 slides)        Control: DANN-seeded two-view training, no text  0.915 0.888 0.938 test repeats removed, pool de-duplicated
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)  0.945 0.929 0.961 test repeats removed, pool de-duplicated
+fresh split (128 slides)   TACT, adaptation pool de-duplicated (settings fixed)  0.919 0.898 0.939 test repeats removed, pool de-duplicated
+fresh split (128 slides)     C1, adaptation pool de-duplicated (settings fixed)  0.910 0.881 0.935 test repeats removed, pool de-duplicated
+fresh split (128 slides)     C2, adaptation pool de-duplicated (settings fixed)  0.915 0.888 0.938 test repeats removed, pool de-duplicated
+fresh split (128 slides)      TACT, adaptation pool de-duplicated (re-selected)  0.917 0.896 0.938 test repeats removed, pool de-duplicated 
+                      set                                                      a                                               b   diff     lo     hi   lo90   hi90     p                                 analysis
+         evaluation pool                                            TACT (full)                                DANN (Phikon-v2)  0.023  0.006  0.043  0.008  0.040 0.006                                 complete
+         evaluation pool                                            TACT (full)  Control: DANN-seeded self-training (Phikon-v2)  0.002 -0.012  0.019 -0.011  0.016 0.870                                 complete
+         evaluation pool                                            TACT (full) Control: DANN-seeded two-view training, no text  0.000 -0.011  0.015 -0.010  0.012 0.994                                 complete
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)                                     TACT (full)  0.039  0.021  0.057  0.024  0.054 0.001                                 complete
+fresh split (128 slides)                                            TACT (full)                                DANN (Phikon-v2)  0.036  0.018  0.056  0.021  0.053 0.001                                 complete
+fresh split (128 slides)                                            TACT (full)  Control: DANN-seeded self-training (Phikon-v2)  0.007 -0.007  0.021 -0.004  0.018 0.280                                 complete
+fresh split (128 slides)                                            TACT (full) Control: DANN-seeded two-view training, no text  0.002 -0.009  0.014 -0.007  0.012 0.691                                 complete
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)                                     TACT (full)  0.018 -0.010  0.041 -0.005  0.038 0.181                                 complete
+         evaluation pool                                            TACT (full)                                DANN (Phikon-v2)  0.021  0.005  0.041  0.008  0.037 0.006                     test repeats removed
+         evaluation pool                                            TACT (full)  Control: DANN-seeded self-training (Phikon-v2)  0.001 -0.012  0.018 -0.010  0.015 0.935                     test repeats removed
+         evaluation pool                                            TACT (full) Control: DANN-seeded two-view training, no text  0.000 -0.011  0.014 -0.009  0.012 0.986                     test repeats removed
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)                                     TACT (full)  0.044  0.029  0.059  0.031  0.056 0.001                     test repeats removed
+fresh split (128 slides)                                            TACT (full)                                DANN (Phikon-v2)  0.038  0.020  0.058  0.023  0.055 0.001                     test repeats removed
+fresh split (128 slides)                                            TACT (full)  Control: DANN-seeded self-training (Phikon-v2)  0.009 -0.003  0.023 -0.001  0.020 0.150                     test repeats removed
+fresh split (128 slides)                                            TACT (full) Control: DANN-seeded two-view training, no text  0.005 -0.006  0.016 -0.003  0.015 0.337                     test repeats removed
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)                                     TACT (full)  0.025  0.005  0.044  0.009  0.041 0.013                     test repeats removed
+         evaluation pool   TACT, adaptation pool de-duplicated (settings fixed)                                     TACT (full) -0.001 -0.001 -0.000 -0.001 -0.000 0.003 test repeats removed, pool de-duplicated
+         evaluation pool     C1, adaptation pool de-duplicated (settings fixed)                                     TACT (full) -0.002 -0.020  0.012 -0.017  0.010 0.803 test repeats removed, pool de-duplicated
+         evaluation pool     C2, adaptation pool de-duplicated (settings fixed)                                     TACT (full) -0.000 -0.014  0.011 -0.012  0.010 0.988 test repeats removed, pool de-duplicated
+         evaluation pool      TACT, adaptation pool de-duplicated (re-selected)                                     TACT (full) -0.002 -0.004  0.000 -0.004 -0.000 0.064 test repeats removed, pool de-duplicated
+fresh split (128 slides)   TACT, adaptation pool de-duplicated (settings fixed)                                     TACT (full) -0.001 -0.002 -0.001 -0.002 -0.001 0.001 test repeats removed, pool de-duplicated
+fresh split (128 slides)     C1, adaptation pool de-duplicated (settings fixed)                                     TACT (full) -0.010 -0.025  0.003 -0.022  0.001 0.132 test repeats removed, pool de-duplicated
+fresh split (128 slides)     C2, adaptation pool de-duplicated (settings fixed)                                     TACT (full) -0.005 -0.017  0.006 -0.015  0.003 0.313 test repeats removed, pool de-duplicated
+fresh split (128 slides)      TACT, adaptation pool de-duplicated (re-selected)                                     TACT (full) -0.003 -0.004 -0.001 -0.004 -0.001 0.002 test repeats removed, pool de-duplicated
+===== equivalence_and_gain
+                     set                                                 a                                                 b   diff     lo    hi   lo90  hi90     p  within_+-0.01  within_+-0.02  within_+-0.03
+         evaluation pool                                       TACT (full)    Control: DANN-seeded self-training (Phikon-v2)  0.002 -0.012 0.019 -0.011 0.016 0.870          False           True           True
+         evaluation pool                                       TACT (full)   Control: DANN-seeded two-view training, no text  0.000 -0.011 0.015 -0.010 0.012 0.994          False           True           True
+         evaluation pool                                       TACT (full) Control: DANN-seeded self-training, student alone -0.006 -0.018 0.010 -0.016 0.007 0.398          False           True           True
+         evaluation pool    Control: DANN-seeded self-training (Phikon-v2)                                  DANN (Phikon-v2)  0.021  0.016 0.026  0.017 0.025 0.001          False          False           True
+         evaluation pool   Control: DANN-seeded two-view training, no text                                  DANN (Phikon-v2)  0.022  0.015 0.031  0.016 0.030 0.001          False          False           True
+         evaluation pool Control: DANN-seeded self-training, student alone                                  DANN (Phikon-v2)  0.028  0.020 0.038  0.021 0.036 0.001          False          False          False
+fresh split (128 slides)                                       TACT (full)    Control: DANN-seeded self-training (Phikon-v2)  0.007 -0.007 0.021 -0.004 0.018 0.280          False           True           True
+fresh split (128 slides)                                       TACT (full)   Control: DANN-seeded two-view training, no text  0.002 -0.009 0.014 -0.007 0.012 0.691          False           True           True
+fresh split (128 slides)                                       TACT (full) Control: DANN-seeded self-training, student alone -0.005 -0.015 0.004 -0.013 0.003 0.321          False           True           True
+fresh split (128 slides)    Control: DANN-seeded self-training (Phikon-v2)                                  DANN (Phikon-v2)  0.029  0.022 0.037  0.023 0.036 0.001          False          False          False
+fresh split (128 slides)   Control: DANN-seeded two-view training, no text                                  DANN (Phikon-v2)  0.034  0.023 0.046  0.025 0.044 0.001          False          False          False
+fresh split (128 slides) Control: DANN-seeded self-training, student alone                                  DANN (Phikon-v2)  0.041  0.029 0.055  0.031 0.053 0.001          False          False          False
+fresh split (129 slides)                                       TACT (full)    Control: DANN-seeded self-training (Phikon-v2)  0.007 -0.007 0.021 -0.004 0.018 0.307          False           True           True
+fresh split (129 slides)                                       TACT (full)   Control: DANN-seeded two-view training, no text  0.002 -0.009 0.013 -0.008 0.011 0.681          False           True           True
+fresh split (129 slides)                                       TACT (full) Control: DANN-seeded self-training, student alone -0.005 -0.015 0.005 -0.014 0.003 0.315          False           True           True
+fresh split (129 slides)    Control: DANN-seeded self-training (Phikon-v2)                                  DANN (Phikon-v2)  0.029  0.022 0.037  0.023 0.036 0.001          False          False          False
+fresh split (129 slides)   Control: DANN-seeded two-view training, no text                                  DANN (Phikon-v2)  0.034  0.024 0.045  0.025 0.043 0.001          False          False          False
+fresh split (129 slides) Control: DANN-seeded self-training, student alone                                  DANN (Phikon-v2)  0.041  0.029 0.054  0.031 0.052 0.001          False          False          False
+===== calibration
+                     set                                                 method                                       score   ece  brier  slope  intercept  share_extreme
+         evaluation pool                                            TACT (full) prediction score (validation-threshold map) 0.071  0.120  0.607     -0.420          0.577
+         evaluation pool                                            TACT (full)             Platt-scaled on validation fold 0.035  0.114  1.107     -0.309          0.226
+fresh split (128 slides)                                            TACT (full) prediction score (validation-threshold map) 0.050  0.113  0.681     -0.218          0.532
+fresh split (128 slides)                                            TACT (full)             Platt-scaled on validation fold 0.037  0.111  1.242     -0.093          0.168
+         evaluation pool                                       DANN (Phikon-v2) prediction score (validation-threshold map) 0.068  0.133  0.573      0.059          0.530
+         evaluation pool                                       DANN (Phikon-v2)             Platt-scaled on validation fold 0.046  0.131  1.151     -0.329          0.115
+fresh split (128 slides)                                       DANN (Phikon-v2) prediction score (validation-threshold map) 0.069  0.142  0.621      0.304          0.445
+fresh split (128 slides)                                       DANN (Phikon-v2)             Platt-scaled on validation fold 0.040  0.137  1.247     -0.116          0.064
+         evaluation pool         Control: DANN-seeded self-training (Phikon-v2) prediction score (validation-threshold map) 0.105  0.132  0.630     -0.724          0.573
+         evaluation pool         Control: DANN-seeded self-training (Phikon-v2)             Platt-scaled on validation fold 0.047  0.116  1.168     -0.326          0.172
+fresh split (128 slides)         Control: DANN-seeded self-training (Phikon-v2) prediction score (validation-threshold map) 0.072  0.123  0.722     -0.510          0.487
+fresh split (128 slides)         Control: DANN-seeded self-training (Phikon-v2)             Platt-scaled on validation fold 0.051  0.118  1.339     -0.053          0.098
+         evaluation pool        Control: DANN-seeded two-view training, no text prediction score (validation-threshold map) 0.071  0.119  0.624     -0.329          0.578
+         evaluation pool        Control: DANN-seeded two-view training, no text             Platt-scaled on validation fold 0.039  0.114  1.142     -0.284          0.200
+fresh split (128 slides)        Control: DANN-seeded two-view training, no text prediction score (validation-threshold map) 0.041  0.112  0.715     -0.078          0.507
+fresh split (128 slides)        Control: DANN-seeded two-view training, no text             Platt-scaled on validation fold 0.046  0.113  1.308     -0.025          0.121
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2) prediction score (validation-threshold map) 0.027  0.073  0.935     -0.204          0.564
+         evaluation pool Reference: LR on the 500 validation labels (Phikon-v2)             Platt-scaled on validation fold 0.085  0.089  0.211     -0.059          0.950
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2) prediction score (validation-threshold map) 0.057  0.100  0.943      0.608          0.487
+fresh split (128 slides) Reference: LR on the 500 validation labels (Phikon-v2)             Platt-scaled on validation fold 0.120  0.125  0.197      0.593          0.943
+===== timing
+{'TACT retraining (two views, 2 rounds)': 0.18336870009079576, 'C1 retraining (one view, 2 rounds)': 0.10079649975523353, 'TACT grid search (27 settings, two views)': 4.878096799831837, 'C1 grid search (27 settings, one view)': 3.0009014001116157}

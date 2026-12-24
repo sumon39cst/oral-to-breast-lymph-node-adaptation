@@ -1,0 +1,21 @@
+set,method,score,ece,brier,slope,intercept,share_extreme
+evaluation pool,TACT (full),prediction score (validation-threshold map),0.07063444493114404,0.11974351663969375,0.6073301020851809,-0.41980597878270237,0.57665
+evaluation pool,TACT (full),Platt-scaled on validation fold,0.03540938372647301,0.11380551598644843,1.1069596778223565,-0.30939997669825725,0.2258
+fresh split (128 slides),TACT (full),prediction score (validation-threshold map),0.05013076365251542,0.11278374307751204,0.6814173512812904,-0.21818115856490305,0.5321268368136117
+fresh split (128 slides),TACT (full),Platt-scaled on validation fold,0.037495485435013715,0.11117231822715266,1.241901355809056,-0.09329036457607942,0.1682907965970611
+evaluation pool,DANN (Phikon-v2),prediction score (validation-threshold map),0.06817078641482813,0.13323632839146876,0.5728946803050917,0.05909467411671303,0.5303
+evaluation pool,DANN (Phikon-v2),Platt-scaled on validation fold,0.04593225560389732,0.13142822901240328,1.15123117418002,-0.32872196030669165,0.1153
+fresh split (128 slides),DANN (Phikon-v2),prediction score (validation-threshold map),0.06938820841560689,0.14209802500478821,0.6209680929750708,0.30383712939186047,0.44532095901005414
+fresh split (128 slides),DANN (Phikon-v2),Platt-scaled on validation fold,0.039787038723927005,0.13725655621027646,1.2474996909063467,-0.11612917537308162,0.06391337973704563
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),prediction score (validation-threshold map),0.10468981104817814,0.13221256482736307,0.6300882373887622,-0.7236359942544915,0.5734
+evaluation pool,Control: DANN-seeded self-training (Phikon-v2),Platt-scaled on validation fold,0.04746810257597923,0.1159548740930883,1.1678163562525798,-0.3258714537459086,0.17195
+fresh split (128 slides),Control: DANN-seeded self-training (Phikon-v2),prediction score (validation-threshold map),0.07200067918092502,0.12308397787731606,0.7224500412639909,-0.5097775689578874,0.4867440061871616
+fresh split (128 slides),Control: DANN-seeded self-training (Phikon-v2),Platt-scaled on validation fold,0.05120151702684893,0.11750846445685509,1.3387057615405276,-0.053279962239591194,0.09797370456303171
+evaluation pool,"Control: DANN-seeded two-view training, no text",prediction score (validation-threshold map),0.07109600427955787,0.11943995167273073,0.6237078051246933,-0.32918609231179513,0.578
+evaluation pool,"Control: DANN-seeded two-view training, no text",Platt-scaled on validation fold,0.03851841701886294,0.11432182235688187,1.1417832675142412,-0.28381150964751856,0.2001
+fresh split (128 slides),"Control: DANN-seeded two-view training, no text",prediction score (validation-threshold map),0.0412928206535085,0.11248449927358299,0.7149371157894802,-0.07836470472660736,0.5071616395978344
+fresh split (128 slides),"Control: DANN-seeded two-view training, no text",Platt-scaled on validation fold,0.046337970690720424,0.1130501216653967,1.3081268748266444,-0.025351111031851645,0.12120649651972158
+evaluation pool,Reference: LR on the 500 validation labels (Phikon-v2),prediction score (validation-threshold map),0.02669980680885987,0.07304829715773131,0.9349740357462942,-0.20414802075532995,0.5638
+evaluation pool,Reference: LR on the 500 validation labels (Phikon-v2),Platt-scaled on validation fold,0.08517120158408659,0.08926942724694067,0.21149533172125998,-0.05930830627901387,0.9502
+fresh split (128 slides),Reference: LR on the 500 validation labels (Phikon-v2),prediction score (validation-threshold map),0.05734160241664907,0.10037138548781509,0.9425780840442882,0.6081830473760663,0.4869605568445476
+fresh split (128 slides),Reference: LR on the 500 validation labels (Phikon-v2),Platt-scaled on validation fold,0.1200665957852077,0.12482577161238166,0.1973087215972249,0.592883485366707,0.942737819025522
