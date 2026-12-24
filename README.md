@@ -1,8 +1,7 @@
-# Oral cancer to breast cancer lymph-node metastases: code, data splits, predictions and supplementary materials
+# Adapting Oral Cancer Histopathology Models to Breast Cancer Lymph-Node Metastases Using Unlabeled Target Patches and a Small Labeled Selection Set
 
-Code, split manifests, per-patch predictions, result tables and supplementary materials for the article
-*"Adapting Oral Cancer Histopathology Models to Breast Cancer Lymph-Node Metastases Using Unlabeled Target Patches
-and a Small Labeled Selection Set"* (*Biomedicines*, manuscript biomedicines-4787842).
+Code, data splits, per-patch predictions, result tables and supplementary materials for the article of the same title
+(*Biomedicines*, manuscript biomedicines-4787842).
 
 ## Contents
 
@@ -25,9 +24,17 @@ and a Small Labeled Selection Set"* (*Biomedicines*, manuscript biomedicines-478
 
 ## Data
 
-All images are public and are not redistributed here: the oral collections on Kaggle
-(ashenafifasilkebede/dataset; maestroalert/cancer; mohitkumarhalder/oralnew) and PatchCamelyon on Zenodo
-(record 2546921). `pcam_train_index` and `pcam_test_index` refer to rows of the official PatchCamelyon training and test
+All images are public and are not redistributed here. Download them from the original sources:
+
+| Dataset | Role in the study | Link |
+|:--|:--|:--|
+| Oral cancer histopathology (ashenafifasilkebede/dataset) | Labeled source domain (oral squamous cell carcinoma vs. normal) | https://www.kaggle.com/datasets/ashenafifasilkebede/dataset |
+| Oral cancer histopathology (maestroalert/cancer) | Labeled source domain | https://www.kaggle.com/datasets/maestroalert/cancer |
+| Oral cancer histopathology (mohitkumarhalder/oralnew) | Labeled source domain | https://www.kaggle.com/datasets/mohitkumarhalder/oralnew |
+| PatchCamelyon (PCam) | Target domain: unlabeled adaptation pool, evaluation pool and fresh split (official test split) | https://zenodo.org/records/2546921 (description: https://github.com/basveeling/pcam) |
+| CAMELYON16 | Source whole-slide images of PatchCamelyon (slide identifiers used in the overlap checks) | https://camelyon16.grand-challenge.org/ |
+
+`pcam_train_index` and `pcam_test_index` refer to rows of the official PatchCamelyon training and test
 files; `row` is the position used in the code and in `predictions`.
 
 ## Reproducing
